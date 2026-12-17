@@ -7,27 +7,38 @@
 // Stage (github.io, localhost) dostane noindex, ať se testovací web nedostane do Googlu.
 // <base> = kořen webu, aby obrázky a soubory s relativní cestou fungovaly i na /spoluprace/…
 // (Netlify je díky _redirects obslouží tímhle index.html; na stage to dělá 404.html.)
-(function(){try{var p=location.pathname,d=decodeURIComponent(p),m=d.match(/^(.*\/)(?:spoluprace\/(ridic|řidič|firma)|produkt\/[^\/]+|objednavka\/[^\/]+)\/?$/i);var root=m?m[1]:p.replace(/[^\/]*$/,'');window.HV_ROOT=root;var b=document.createElement('base');b.href=root;(document.head||document.documentElement).appendChild(b);var h=document.head||document.documentElement,st=/(\.github\.io|^localhost|^127\.0\.0\.1)$/.test(location.hostname),sb=st?'bdjoiegnyfzdirrjwycj':'jaktgczqpwxhxxtqfvam';['https://'+sb+'.supabase.co','https://cdn.jsdelivr.net','https://fonts.gstatic.com'].forEach(function(u){var l=document.createElement('link');l.rel='preconnect';l.href=u;l.crossOrigin='';h.appendChild(l)});if(st){var r=document.createElement('meta');r.name='robots';r.content='noindex,nofollow';r.id='hvRobots';h.appendChild(r)}if(m&&m[2]){var t=/firma/i.test(m[2])?'firma':'ridic',u=root+'spoluprace/'+t;if(p!==u&&!location.hash)history.replaceState(null,'',u+location.search)}}catch(e){}})();
+(function(){try{var p=location.pathname,d=decodeURIComponent(p),m=d.match(/^(.*\/)(?:spoluprace\/(ridic|řidič|firma)|produkt\/[^\/]+|objednavka\/[^\/]+|odstoupeni)\/?$/i);var root=m?m[1]:p.replace(/[^\/]*$/,'');window.HV_ROOT=root;var b=document.createElement('base');b.href=root;(document.head||document.documentElement).appendChild(b);var h=document.head||document.documentElement,st=/(\.github\.io|^localhost|^127\.0\.0\.1)$/.test(location.hostname),sb=st?'bdjoiegnyfzdirrjwycj':'jaktgczqpwxhxxtqfvam';['https://'+sb+'.supabase.co','https://cdn.jsdelivr.net','https://fonts.gstatic.com'].forEach(function(u){var l=document.createElement('link');l.rel='preconnect';l.href=u;l.crossOrigin='';h.appendChild(l)});if(st){var r=document.createElement('meta');r.name='robots';r.content='noindex,nofollow';r.id='hvRobots';h.appendChild(r)}if(m&&m[2]){var t=/firma/i.test(m[2])?'firma':'ridic',u=root+'spoluprace/'+t;if(p!==u&&!location.hash)history.replaceState(null,'',u+location.search)}}catch(e){}})();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!--seo-->
-<title>HOPI VIRTUAL – oficiální merch e-shop</title>
-<meta name="description" content="Oficiální merch HOPI VIRTUAL. Prémiové materiály, poctivá práce a rychlé doručení po celé ČR a SR.">
+<title>HOPI VIRTUAL merch – trička, kšiltovky a doplňky | e-shop</title>
+<meta name="description" content="Oficiální merch HOPI VIRTUAL – trička, kšiltovky a doplňky virtuální kamionové firmy z ETS2. Prémiové materiály a rychlé doručení po ČR a SR.">
 <link rel="canonical" href="https://eshophopivirtual.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HOPI VIRTUAL">
 <meta property="og:locale" content="cs_CZ">
-<meta property="og:title" content="HOPI VIRTUAL – oficiální merch e-shop">
-<meta property="og:description" content="Oficiální merch HOPI VIRTUAL. Prémiové materiály, poctivá práce a rychlé doručení po celé ČR a SR.">
+<meta property="og:title" content="HOPI VIRTUAL merch – trička, kšiltovky a doplňky | e-shop">
+<meta property="og:description" content="Oficiální merch HOPI VIRTUAL – trička, kšiltovky a doplňky virtuální kamionové firmy z ETS2. Prémiové materiály a rychlé doručení po ČR a SR.">
 <meta property="og:url" content="https://eshophopivirtual.com/">
 <meta property="og:image" content="https://eshophopivirtual.com/logo-hero.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json" id="hvLdSite">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://eshophopivirtual.com/#org","name":"HOPI VIRTUAL","url":"https://eshophopivirtual.com/","logo":"https://eshophopivirtual.com/logo-hero.png","email":"eshophopivirtual@gmail.com"},{"@type":"WebSite","@id":"https://eshophopivirtual.com/#web","name":"HOPI VIRTUAL","url":"https://eshophopivirtual.com/","inLanguage":"cs","publisher":{"@id":"https://eshophopivirtual.com/#org"}}]}</script>
+<script type="application/ld+json" id="hvLdSite">{"@context":"https://schema.org","@graph":[{"@type":["Organization","OnlineStore"],"@id":"https://eshophopivirtual.com/#org","name":"HOPI VIRTUAL","url":"https://eshophopivirtual.com/","logo":"https://eshophopivirtual.com/logo-hero.png","image":"https://eshophopivirtual.com/logo-hero.png","description":"HOPI VIRTUAL je česká virtuální kamionová firma (VTC) v Euro Truck Simulator 2. Jezdíme společné konvoje, pořádáme eventy a nabíráme nové řidiče. V oficiálním e-shopu prodáváme merch firmy: trička, kšiltovky, samolepky a další doplňky – pro řidiče, fanoušky i jako dárek pro hráče ETS2.","email":"eshophopivirtual@gmail.com","areaServed":["CZ","SK"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"eshophopivirtual@gmail.com","availableLanguage":["cs","sk"]}},{"@type":"WebSite","@id":"https://eshophopivirtual.com/#web","name":"HOPI VIRTUAL","url":"https://eshophopivirtual.com/","inLanguage":"cs","publisher":{"@id":"https://eshophopivirtual.com/#org"}}]}</script>
 <!--/seo-->
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preload" as="script" href="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<script>
+// Rychlejší start: spojení na databázi předem a logo na úvodní stránce se začne stahovat hned
+(function(){try{var st=/(\.github\.io|^localhost|^127\.0\.0\.1)$/.test(location.hostname),h=document.head;
+var l=document.createElement('link');l.rel='preconnect';l.crossOrigin='anonymous';l.href=st?'https://bdjoiegnyfzdirrjwycj.supabase.co':'https://jaktgczqpwxhxxtqfvam.supabase.co';h.appendChild(l);
+var r=window.HV_ROOT||'/',p=decodeURIComponent(location.pathname).slice(r.length);
+if(!p||p==='index.html'){var i=document.createElement('link');i.rel='preload';i.as='image';i.href='logo-hero.webp';i.setAttribute('fetchpriority','high');h.appendChild(i)}}catch(e){}})();
+</script>
 <script>
 // ============== SNIPCART LOADER ==============
 // Načte Snipcart pokud je v adminu uložený API klíč
@@ -67,7 +78,7 @@
 })();
 </script>
 <style>
-:root{--green:#008a3f;--green-glow:#00c853;--black:#000;--off-black:#0a0a0a;--card:#111;--border:#1f1f1f;--text:#fff;--muted:#9a9a9a;--red:#e53935;--orange:#ff9800;--blue:#0099ff}
+:root{--green-btn:#007a37;--green:#008a3f;--green-glow:#00c853;--black:#000;--off-black:#0a0a0a;--card:#111;--border:#1f1f1f;--text:#fff;--muted:#9a9a9a;--red:#e53935;--orange:#ff9800;--blue:#0099ff}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:'Archivo',-apple-system,sans-serif;background:var(--black);color:var(--text);overflow-x:hidden;line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh}
@@ -128,7 +139,7 @@ nav a:hover::after{width:100%}
 .mobile-toggle{display:none;width:40px;height:40px;background:transparent;border:1px solid var(--border);color:#fff;cursor:pointer;align-items:center;justify-content:center}
 
 .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 32px;font-size:14px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:none;transition:all .25s;font-family:'Archivo',sans-serif;justify-content:center}
-.btn-primary{background:var(--green);color:#fff}
+.btn-primary{background:var(--green-btn);color:#fff}
 .btn-primary:hover{background:var(--green-glow);transform:translateY(-2px)}
 .btn-ghost{background:transparent;color:#fff;border:1px solid #fff}
 .btn-ghost:hover{background:#fff;color:#000}
@@ -168,20 +179,23 @@ nav a:hover::after{width:100%}
 footer{background:#000;padding:80px 40px 110px;border-top:1px solid var(--border);position:relative;z-index:2}
 .footer-inner{max-width:1400px;margin:0 auto}
 .footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:60px;padding-bottom:60px;border-bottom:1px solid var(--border)}
-.footer-brand h3{font-family:'Archivo Black',sans-serif;font-size:clamp(36px,5vw,56px);line-height:0.95;text-transform:uppercase;letter-spacing:-0.02em;margin-bottom:20px}
-.footer-brand h3 .g{color:var(--green-glow)}
+.footer-top>*{min-width:0}
+.footer-col a,.footer-col li{overflow-wrap:anywhere}
+@media(max-width:400px){.footer-top{gap:28px 20px!important}}
+.footer-brand h3,.footer-brand h2{font-family:'Archivo Black',sans-serif;font-size:clamp(36px,5vw,56px);line-height:0.95;text-transform:uppercase;letter-spacing:-0.02em;margin-bottom:20px}
+.footer-brand h3 .g,.footer-brand h2 .g{color:var(--green-glow)}
 .footer-brand p{color:var(--muted);font-size:14px;max-width:360px;margin-bottom:24px}
 .socials{display:flex;gap:10px}
 .socials a{width:40px;height:40px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;transition:all .2s}
 .socials a:hover{background:var(--green);border-color:var(--green)}
-.footer-col h4{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--green-glow);letter-spacing:0.15em;text-transform:uppercase;margin-bottom:20px}
+.footer-col h4,.footer-col h3{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--green-glow);letter-spacing:0.15em;text-transform:uppercase;margin-bottom:20px}
 .footer-col ul{list-style:none}
 .footer-col li{margin-bottom:10px}
 .footer-col a{color:var(--muted);text-decoration:none;font-size:14px;cursor:pointer}
 .footer-col a:hover{color:var(--green-glow)}
 .partners-bar{border-bottom:1px solid var(--border);padding:50px 40px}
 .partners-bar-inner{max-width:1400px;margin:0 auto}
-.partners-bar h5{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);letter-spacing:0.15em;text-transform:uppercase;text-align:center;margin-bottom:36px}
+.partners-bar h5,.partners-bar h2{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);letter-spacing:0.15em;text-transform:uppercase;text-align:center;margin-bottom:36px}
 .partners-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:60px}
 .partners-logos a{display:flex;align-items:center;justify-content:center;opacity:0.6;transition:opacity .2s,filter .2s;filter:grayscale(1)}
 .partners-logos a:hover{opacity:1;filter:grayscale(0)}
@@ -209,6 +223,7 @@ footer{background:#000;padding:80px 40px 110px;border-top:1px solid var(--border
 .mock-beanie{background:#0d1f14}
 .mock-photo{background:#111;overflow:hidden}
 .mock-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.mock-photo img[data-hvsrc]{visibility:hidden}
 
 .toast{position:fixed;bottom:30px;right:30px;background:var(--green);color:#fff;padding:14px 22px;font-family:'Archivo',sans-serif;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,138,63,0.3);transform:translateY(100px);opacity:0;transition:all .3s;z-index:2000}
 .toast.show{transform:translateY(0);opacity:1}
@@ -244,7 +259,7 @@ h2.section-title{font-family:'Archivo Black',sans-serif;font-size:clamp(40px,5vw
 .shop{padding:120px 40px;max-width:1400px;margin:0 auto}
 .filter-bar{display:flex;gap:12px;margin-bottom:40px;flex-wrap:wrap}
 .filter{padding:10px 20px;background:transparent;border:1px solid var(--border);color:var(--muted);font-size:13px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;cursor:pointer;transition:all .2s;font-family:'Archivo',sans-serif}
-.filter:hover,.filter.active{border-color:var(--green);color:#fff;background:var(--green)}
+.filter:hover,.filter.active{border-color:var(--green-btn);color:#fff;background:var(--green-btn)}
 .product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
 .product{background:var(--card);border:1px solid var(--border);overflow:hidden;cursor:pointer;transition:all .3s;text-decoration:none;color:inherit;display:block}
 .product:hover{border-color:var(--green);transform:translateY(-4px)}
@@ -312,7 +327,7 @@ h2.section-title{font-family:'Archivo Black',sans-serif;font-size:clamp(40px,5vw
 
 .faq{padding:120px 40px;max-width:900px;margin:0 auto}
 .faq-item{border-bottom:1px solid var(--border);padding:24px 0;cursor:pointer}
-.faq-q{display:flex;justify-content:space-between;align-items:center;font-family:'Archivo Black',sans-serif;font-size:18px;text-transform:uppercase}
+.faq-q{margin:0;display:flex;justify-content:space-between;align-items:center;font-family:'Archivo Black',sans-serif;font-size:18px;text-transform:uppercase}
 .faq-toggle{color:var(--green-glow);font-size:24px;font-weight:300;transition:transform .3s}
 .faq-item.open .faq-toggle{transform:rotate(45deg)}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .4s,padding .3s;color:var(--muted);font-size:15px;line-height:1.7}
@@ -665,7 +680,7 @@ h2.section-title{font-family:'Archivo Black',sans-serif;font-size:clamp(40px,5vw
 .phone-prefix .flag{font-size:20px;line-height:1}
 .phone-prefix .code{font-weight:700}
 .phone-prefix .arrow-down{margin-left:auto;font-size:10px;color:var(--muted)}
-.phone-input{flex:1;padding:14px 16px;background:transparent;border:none;color:#fff;font-family:'Archivo',sans-serif;font-size:14px;outline:none;letter-spacing:0.5px}
+.phone-input{flex:1;min-width:0;padding:14px 16px;background:transparent;border:none;color:#fff;font-family:'Archivo',sans-serif;font-size:14px;outline:none;letter-spacing:0.5px}
 .phone-input::placeholder{color:#555}
 .phone-dropdown{position:absolute;top:calc(100% + 4px);left:0;background:#111;border:1px solid var(--border);min-width:180px;z-index:50;display:none;box-shadow:0 10px 30px rgba(0,0,0,0.5)}
 .phone-dropdown.open{display:block}
@@ -699,7 +714,7 @@ h2.section-title{font-family:'Archivo Black',sans-serif;font-size:clamp(40px,5vw
 .cookie-text a{color:var(--green-glow);text-decoration:underline;cursor:pointer}
 .cookie-btns{display:flex;gap:10px;flex-wrap:wrap}
 .cookie-btn{padding:12px 22px;font-family:'Archivo',sans-serif;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;cursor:pointer;border:1px solid;transition:all .2s;white-space:nowrap}
-.cookie-btn-accept{background:var(--green);color:#fff;border-color:var(--green)}
+.cookie-btn-accept{background:var(--green-btn);color:#fff;border-color:var(--green-btn)}
 .cookie-btn-accept:hover{background:var(--green-glow)}
 .cookie-btn-reject{background:transparent;color:#fff;border-color:#444}
 .cookie-btn-reject:hover{border-color:#fff}
@@ -1096,6 +1111,188 @@ body.ac-lock{overflow:hidden}
 .fs-bar{height:8px;background:#1f1f1f;border-radius:999px;overflow:hidden}
 .fs-bar i{display:block;height:100%;background:var(--green-glow);border-radius:999px;transition:width .4s cubic-bezier(.32,.72,0,1)}
 .fs-box.sm{margin:8px 0}
+@media(min-width:700px) and (max-width:900px){.product-detail{grid-template-columns:1fr 1fr!important;gap:28px!important}}
+
+/* ===== KOŠÍK + POKLADNA v2 (prosinec 2026) – hranaté, čitelné, mobil s lištou dole ===== */
+.checkout-main.ck-col{background:none;border:0;padding:0}
+.checkout-main.ck-col>.ac-cobar{margin:0}
+.co-steps{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0 14px;font-size:13px;color:var(--muted)}
+.co-steps .st{display:flex;align-items:center;gap:7px}
+.co-steps .n{width:24px;height:24px;border:1px solid #333;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#bbb}
+.co-steps .on{color:#fff}.co-steps .on .n{background:var(--green-glow);border-color:var(--green-glow);color:#000}
+.co-steps .ok .n{background:rgba(0,200,83,.12);border-color:rgba(0,200,83,.45);color:var(--green-glow)}
+.co-steps i{width:18px;height:1px;background:#333}
+.ck-wrap{display:grid;gap:18px;align-items:start}
+@media(min-width:901px){.ck-wrap{grid-template-columns:minmax(0,1fr) 400px}.ck-side{position:sticky;top:96px}}
+.ck-col{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0}
+.ck-wrap>*{min-width:0}
+.ck-side{min-width:0}
+.ck-promo .promo-form button{flex-shrink:0}
+.ck-card{background:var(--card);border:1px solid var(--border);padding:20px}
+@media(min-width:901px){.ck-card{padding:24px 26px}}
+.ck-h{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.ck-h h2,.ck-h h3{font-family:'Archivo Black',sans-serif;font-size:18px;text-transform:uppercase;flex:1;margin:0;padding:0;border:0;letter-spacing:.01em}
+.ck-h a{color:var(--green-glow);font-size:13px;font-weight:700;cursor:pointer;text-decoration:none}
+.ck-top .fs-box{margin:0;border-color:rgba(0,200,83,.3);background:linear-gradient(135deg,rgba(0,138,63,.14),#0d0d0d 70%)}
+.ck-item{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--border)}
+.ck-item:first-child{border-top:0;padding-top:0}.ck-item:last-child{padding-bottom:0}
+.ck-img{width:84px;height:84px;background:#1a1a1a;border:1px solid var(--border);overflow:hidden;display:block}
+.ck-img .mock{width:100%;height:100%}
+.ck-name{display:flex;gap:10px;align-items:flex-start}
+.ck-name a{flex:1;font-weight:800;font-size:15.5px;line-height:1.3;color:#fff;text-decoration:none;cursor:pointer}
+.ck-name a:hover{color:var(--green-glow)}
+.ck-x{width:32px;height:32px;margin:-6px 0 0 0;border:0;background:none;color:#777;font-size:20px;line-height:1;cursor:pointer;flex-shrink:0}
+.ck-x:hover{color:#fff}
+.ck-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.ck-chip{font-size:12px;color:#ccc;border:1px solid #2a2a2a;background:#161616;padding:3px 9px}
+.ck-chip.warn{color:var(--orange);border-color:rgba(255,152,0,.4)}
+.ck-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;flex-wrap:wrap}
+.ck-qty{display:inline-flex;align-items:center;border:1px solid #2a2a2a;background:#141414;height:38px}
+.ck-qty button{width:38px;height:100%;border:0;background:none;color:var(--green-glow);font-size:19px;font-weight:700;cursor:pointer}
+.ck-qty button:disabled{color:#444;cursor:default}
+.ck-qty b{min-width:26px;text-align:center;font-size:14.5px}
+.ck-price{font-family:'Archivo Black',sans-serif;font-size:17px;text-align:right;white-space:nowrap}
+.ck-price small{display:block;font-family:Archivo,sans-serif;font-size:12px;color:var(--muted);font-weight:500}
+.ck-ups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(min-width:901px){.ck-ups{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ck-up{position:relative;border:1px solid var(--border);background:#0d0d0d;padding:8px;cursor:pointer;transition:border-color .15s,transform .15s}
+.ck-up:hover{border-color:rgba(0,200,83,.5)}
+.ck-up .ck-img{width:100%;height:auto;aspect-ratio:1/1}
+.ck-up b{display:block;font-size:12.5px;line-height:1.3;margin-top:8px;font-weight:700;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.ck-up span{display:block;font-family:'Archivo Black',sans-serif;font-size:13px;margin-top:3px}
+.ck-up button{position:absolute;top:14px;right:14px;width:32px;height:32px;border:0;background:var(--green-btn);color:#fff;font-size:20px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.5)}
+.ck-up button:hover{background:var(--green-glow);color:#000}
+.ck-note{font-size:12.5px;color:var(--muted);margin-top:10px}
+.ck-note b{color:var(--green-glow)}
+.ck-promo{border:1px dashed #333;margin:12px 0}
+.ck-promo summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:12px 14px;font-size:14px;color:#ddd;min-height:44px}
+.ck-promo summary::-webkit-details-marker{display:none}
+.ck-promo summary span{margin-left:auto;color:var(--green-glow);font-weight:700;font-size:13px}
+.ck-promo[open] summary span{display:none}
+.ck-promo .promo-box{margin:0;padding:0 14px 14px;border:0;background:none}
+.ck-promo .promo-box .promo-k{display:none}
+.ck-side .summary{position:static;top:auto}
+.ck-side .summary-row.total,.co-total{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.co-total-v{display:inline-block;font-variant-numeric:tabular-nums;white-space:nowrap}
+.co-total-v.bump{animation:coBump .55s cubic-bezier(.2,.9,.3,1.25)}
+@keyframes coBump{0%{transform:scale(1)}35%{transform:scale(1.09);color:var(--green-glow);text-shadow:0 0 22px rgba(0,200,83,.55)}100%{transform:scale(1)}}
+.co-sub{display:block;font-family:Archivo,sans-serif;font-size:12px;color:var(--muted);font-weight:500;text-transform:none;letter-spacing:0}
+.ck-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.ck-trust div{border:1px solid var(--border);background:#0d0d0d;padding:10px 6px;text-align:center;font-size:11.5px;line-height:1.35;color:#bbb}
+.ck-trust svg{display:block;margin:0 auto 4px;color:var(--green-glow)}
+.ck-cont{display:block;text-align:center;margin-top:14px;color:var(--muted);font-size:13px;cursor:pointer}
+.ck-cont:hover{color:#fff}
+.co-mbar{display:none}
+@media(max-width:900px){
+  .co-mbar{display:flex;align-items:center;gap:12px;position:sticky;bottom:0;z-index:40;margin:18px -20px 0;padding:12px 20px calc(12px + env(safe-area-inset-bottom));background:rgba(8,8,8,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid #222}
+  .co-mbar .t{font-size:12px;color:var(--muted);line-height:1.2;flex-shrink:0;white-space:nowrap}
+  body:has(.co-mbar) .hv-stage-badge{bottom:calc(84px + env(safe-area-inset-bottom))!important}
+  .co-mbar .t b{display:block;color:#fff;font-family:'Archivo Black',sans-serif;font-size:20px}
+  .co-mbar .btn{flex:1;min-width:0;margin:0;min-height:50px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ck-side .ck-hide-m{display:none!important}
+  .ck-item{grid-template-columns:72px minmax(0,1fr)}.ck-img{width:72px;height:72px}
+}
+/* pokladna */
+.co-card .form-label{font-family:Archivo,sans-serif;font-size:13px;letter-spacing:0;text-transform:none;color:#c9c9c9;font-weight:600}
+.co-card .form-input,.co-card .form-select{min-height:48px;font-size:16px}
+.co-card h2.ck-hh{font-family:Archivo,sans-serif;font-size:14px;font-weight:800;color:#fff;text-transform:none;margin:18px 0 10px;padding:0;border:0}
+.co-num{width:26px;height:26px;border:1.5px solid #3a3a3a;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#bbb;flex-shrink:0;transition:all .25s}
+.co-num.ok{background:var(--green-glow);border-color:var(--green-glow);color:#000}
+.co-who{display:none;align-items:center;gap:12px;border:1px solid var(--border);background:#0d0d0d;padding:12px 14px}
+.co-av{width:44px;height:44px;background:var(--green);display:flex;align-items:center;justify-content:center;font-weight:900;flex-shrink:0}
+.co-who div{font-size:13px;color:#aaa;line-height:1.45;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.co-who div b{color:#fff;font-size:15px}
+.co-card.co-collapsed .co-who{display:flex}
+.co-card.co-collapsed .co-fields{display:none}
+.co-card .option{gap:12px;padding:13px 14px;background:#0d0d0d;min-height:64px;margin-bottom:10px}
+.co-card .option.selected{border-color:var(--green-glow);background:linear-gradient(135deg,rgba(0,138,63,.16),#0d0d0d 70%);box-shadow:0 0 0 1px var(--green-glow) inset}
+.co-card .option input[type=radio]{width:18px;height:18px;flex-shrink:0}
+.co-card .option-text strong{font-size:14.5px}
+.co-card .option-text span{font-family:Archivo,sans-serif;font-size:12.5px}
+.co-ico{width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:#1a1a1a;color:#ddd}
+.co-card .option.selected .co-ico{background:rgba(0,200,83,.14);color:var(--green-glow)}
+.co-ico.brand{background:none!important;padding:0;overflow:hidden}.co-ico.brand svg{width:100%;height:100%;display:block}
+.co-card .option-price{white-space:nowrap}
+.co-card .tip-box{margin-top:6px}
+.co-card #tipHead{font-family:Archivo,sans-serif;font-size:14px;font-weight:800;text-transform:none;margin:18px 0 8px;padding:0;border:0}
+.co-card #tipHead .num{display:none}
+.co-items{max-height:none}
+.co-mini{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--border);font-size:13.5px}
+.co-mini .ck-img{width:50px;height:50px;position:relative;overflow:visible}
+.co-mini .ck-img .mock{overflow:hidden}
+.co-mini .q{position:absolute;top:-7px;right:-7px;background:#333;color:#fff;font-size:10.5px;font-weight:800;min-width:19px;height:19px;padding:0 5px;display:flex;align-items:center;justify-content:center;border-radius:10px}
+.co-mini div{flex:1;min-width:0}.co-mini div b{display:block;font-weight:700}.co-mini div small{color:var(--muted);font-size:12px}
+.co-mini .p{font-family:'Archivo Black',sans-serif;white-space:nowrap}
+.co-acc{display:none}
+body.hv-nochat #chat-application,body.hv-nochat #smartsupp-widget-container,body.hv-nochat iframe[id^="chat-application"],body.hv-nochat div[id^="smartsupp"],body.hv-nochat [id*="smartsupp" i]{display:none!important}
+.co-top-items{display:none}
+.co-top-items .co-mini:last-child{border-bottom:0}
+@media(max-width:900px){.co-top-items{display:block}.ck-side .co-items-side{display:none}}
+@media(max-width:900px){
+  .co-acc{display:block;background:var(--card);border:1px solid var(--border);margin-bottom:14px}
+  .co-acc summary{list-style:none;display:flex;align-items:center;gap:10px;padding:14px 16px;font-weight:700;font-size:14.5px;cursor:pointer;min-height:52px}
+  .co-acc summary::-webkit-details-marker{display:none}
+  .co-acc summary b{margin-left:auto;font-family:'Archivo Black',sans-serif;font-size:16px}
+  .co-acc summary .chev{transition:transform .2s;color:var(--muted)}
+  .co-acc[open] summary .chev{transform:rotate(180deg)}
+  .co-acc .co-items{padding:0 16px 10px}
+}
+.co-terms{margin:16px 0 4px;display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);line-height:1.5}
+.co-terms input{width:20px;height:20px;accent-color:var(--green);margin-top:1px;flex-shrink:0}
+.co-terms a{color:var(--green-glow);cursor:pointer}
+.co-pay-btn{width:100%;min-height:56px;font-size:15px;gap:8px;line-height:1.25;text-align:center;padding-top:10px;padding-bottom:10px}
+.co-pay-btn svg{flex-shrink:0}
+.co-secure{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:10px;font-size:12px;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){.co-total-v.bump{animation:none}}
+
+/* ===== v3 (12. 12.): malé zaoblení 4 px, dlaždice 2 vedle sebe, slevový kód v pokladně, animace ===== */
+.ck-card,.ck-up,.ck-img,.ck-qty,.ck-trust div,.ck-promo,.co-who,.co-acc,.co-pay-btn,.co-mbar .btn,.ck-top .fs-box,.ck-side .fs-box,.co-card .form-input,.co-card .form-select,.co-card .option,.co-ico,.co-promo,.co-promo input,.co-promo button,.ck-chip,.co-steps .n,.co-num,.co-card .tip-chip{border-radius:4px}
+.co-steps .n,.co-num{border-radius:50%}
+.co-av{border-radius:50%}
+.co-opts{display:grid;gap:10px;margin-bottom:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.co-opts .option{margin:0;align-items:center}
+.co-opts .option .option-text{min-width:0}
+.co-logos{display:flex;align-items:center;gap:6px;margin-top:6px;flex-wrap:wrap}
+.co-logos img,.co-logos svg{max-height:18px;width:auto}
+.co-card .option-text strong,.co-card .option-text span{overflow-wrap:anywhere}
+.co-card .option{transition:border-color .2s,background .2s,box-shadow .2s,transform .1s}
+.co-card .option:active{transform:scale(.985)}
+.co-card .option.selected{box-shadow:0 0 0 3px rgba(0,200,83,.12)}
+.co-card .option>div:last-child img,.co-card .option>div:last-child svg{max-height:24px;width:auto}
+.co-card [id$="Picker"]{border-radius:4px;animation:coIn .3s ease}
+@keyframes coIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+#wantInvoice{appearance:none;-webkit-appearance:none;width:40px!important;height:24px!important;border-radius:12px;background:#2a2a2a;position:relative;cursor:pointer;transition:background .2s;flex-shrink:0}
+#wantInvoice:after{content:'';position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#888;transition:all .2s}
+#wantInvoice:checked{background:var(--green)}#wantInvoice:checked:after{left:19px;background:#fff}
+.co-inv{border-top:1px solid var(--border);margin-top:6px;padding-top:6px}
+.co-promo{border:1px dashed #333;margin:12px 0;transition:border-color .2s,background .2s}
+.co-promo .row{background:none;border:0;color:#ddd;font-family:inherit;display:flex;align-items:center;gap:8px;padding:11px 13px;font-size:14px;color:#ddd;cursor:pointer;min-height:44px;width:100%;text-align:left}
+.co-promo .row span:last-child{margin-left:auto;color:var(--green-glow);font-weight:700;font-size:13px}
+.co-promo .frm{display:none;gap:8px;padding:0 10px 10px}
+.co-promo.open .frm{display:flex}.co-promo.open .row span:last-child{display:none}
+.co-promo input{flex:1;min-width:0;height:44px;background:#0b0b0b;border:1px solid #2a2a2a;padding:0 12px;color:#fff;font-size:15px;text-transform:uppercase;letter-spacing:.08em;outline:none}
+.co-promo input:focus{border-color:var(--green-glow)}
+.co-promo input::placeholder,.ck-promo input::placeholder{text-transform:none;letter-spacing:0;color:#777}
+.co-promo button.go{flex-shrink:0;padding:0 14px}
+.ck-promo .promo-form{display:flex;gap:8px}
+.ck-promo .promo-form input{flex:1;min-width:0;height:44px;font-family:Archivo,sans-serif;font-size:15px;border-radius:4px;letter-spacing:.06em}
+.ck-promo .promo-form button{height:44px;border-radius:4px;flex-shrink:0}
+.co-promo button.go{height:44px;padding:0 16px;background:var(--green-btn);color:#fff;font-weight:800;font-size:13px;border:0;cursor:pointer;text-transform:uppercase;letter-spacing:.05em}
+.co-promo .msg{display:none;font-size:12.5px;color:#ff8a80;padding:0 13px 10px}
+.co-promo.err{border-color:var(--red);animation:coShake .4s}.co-promo.err .msg{display:block}
+@keyframes coShake{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+.co-promo.on{border-style:solid;border-color:rgba(0,200,83,.4);background:rgba(0,138,63,.08)}
+.co-promo .onr{display:none;align-items:center;gap:8px;padding:11px 13px;font-size:14px}
+.co-promo.on .row,.co-promo.on .frm,.co-promo.on .msg{display:none}.co-promo.on .onr{display:flex;animation:coIn .3s ease}
+.co-promo .onr b{color:var(--green-glow);letter-spacing:.06em}
+.co-promo .onr button{margin-left:auto;color:#999;font-size:13px;background:none;border:0;cursor:pointer;min-height:36px}
+.co-save{display:inline-block;margin-top:5px;font-family:Archivo,sans-serif;font-size:12px;font-weight:800;color:#000;background:var(--green-glow);border-radius:4px;padding:2px 7px;animation:coIn .3s ease}
+.co-row-in{animation:coRow .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes coRow{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+.ck-side .fs-box{margin:10px 0;border-color:rgba(0,200,83,.3);background:linear-gradient(135deg,rgba(0,138,63,.14),#0d0d0d 70%)}
+.fs-box.ok b:after{content:' 🎉'}
+@media(max-width:640px){.co-card .option>div:last-child img,.co-card .option>div:last-child svg{max-height:17px}.co-card .option>div:last-child{gap:4px!important}}
+@media(prefers-reduced-motion:reduce){.co-promo.err,.co-row-in,.co-card [id$="Picker"]{animation:none}}
 .sum-note{font-size:12.5px;color:var(--muted);margin:2px 0 8px;line-height:1.45}
 .sum-note a{color:var(--green-glow);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .summary-row .k em{font-style:normal;color:var(--muted);font-weight:500;margin-left:4px}
@@ -1475,12 +1672,83 @@ body.ac-lock{overflow:hidden}
   .rv-thumbs{width:100%}.rv-thumbs button{flex:1}
 }
 @media (prefers-reduced-motion:reduce){.rv-card,.rv-flash{animation:none}.rv-stars button,.rv-thumbs button{transition:none}}
+/* ---------- Odstoupení od smlouvy (/odstoupeni) ---------- */
+.wd-page{max-width:680px}
+.wd-steps{display:flex;gap:8px;list-style:none;padding:0;margin:4px 0 22px;counter-reset:none}
+.wd-steps li{flex:1;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--muted);padding:10px 12px;border:1px solid var(--border);border-radius:14px;background:var(--card)}
+.wd-steps li span{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:#222;color:#bbb;flex-shrink:0}
+.wd-steps li.on{color:#fff;border-color:var(--green-glow)}
+.wd-steps li.on span{background:var(--green-glow);color:#000}
+.wd-steps li.done span{background:var(--green);color:#fff}
+.wd-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:24px 22px;margin-bottom:16px;animation:rvIn .3s cubic-bezier(.2,.8,.2,1) both}
+.wd-card .form-group:last-of-type{margin-bottom:18px}
+.wd-h{font-family:'Archivo Black',sans-serif;font-size:17px;margin:0 0 12px;color:#fff}
+.wd-mono{font-family:'JetBrains Mono',monospace;letter-spacing:.04em}
+.wd-opt-l{font-weight:400;color:var(--muted);text-transform:none;letter-spacing:0}
+.wd-scope{border:0;padding:0;margin:0 0 18px}
+.wd-scope legend{margin-bottom:8px}
+.wd-scope{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wd-scope legend{grid-column:1/-1}
+.wd-opt{display:flex;gap:10px;align-items:flex-start;padding:14px 14px;border:1px solid var(--border);border-radius:16px;background:#0f0f0f;cursor:pointer;transition:border-color .15s,background .15s}
+.wd-opt input{margin-top:3px;accent-color:var(--green-glow);width:18px;height:18px;flex-shrink:0}
+.wd-opt b{display:block;color:#fff;font-size:15px}
+.wd-opt small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.wd-opt.on{border-color:var(--green-glow);background:rgba(0,200,83,.08)}
+.wd-opt:focus-within{outline:3px solid rgba(0,200,83,.35);outline-offset:2px}
+.wd-note{font-size:13px;line-height:1.6;color:var(--muted);margin:4px 0 18px}
+.wd-note a,.wd-done a{color:var(--green-glow);cursor:pointer;text-decoration:underline}
+.wd-next-btn,.wd-confirm{width:100%;min-height:54px}
+.wd-err{background:rgba(229,57,53,.12);border:1px solid rgba(229,57,53,.45);color:#ffd7d5;border-radius:16px;padding:14px 16px;margin-bottom:14px;font-size:14px;line-height:1.5}
+.wd-page .form-input[aria-invalid="true"],.wd-page .form-textarea[aria-invalid="true"]{border-color:var(--red)!important;box-shadow:0 0 0 3px rgba(229,57,53,.2)}
+.wd-stmt{margin:0 0 14px;padding:14px 16px;border-left:3px solid var(--green-glow);background:rgba(0,200,83,.06);border-radius:0 12px 12px 0;color:#e8e8e8;font-size:15px;line-height:1.6}
+.wd-sum{margin:0}
+.wd-row{display:grid;grid-template-columns:42% 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--border)}
+.wd-row:last-child{border-bottom:0}
+.wd-row dt{color:var(--muted);font-size:14px}
+.wd-row dd{margin:0;color:#fff;font-weight:600;font-size:15px;overflow-wrap:anywhere}
+.wd-sub{color:var(--muted);font-weight:400}
+.wd-actions{display:flex;gap:10px;margin:6px 0 30px}
+.wd-actions .btn{flex:1;min-height:52px;justify-content:center}
+.wd-actions .btn-outline{flex:0 0 auto}
+.wd-done{text-align:center;background:rgba(0,200,83,.08);border:1px solid rgba(0,200,83,.35);border-radius:22px;padding:28px 20px;margin-bottom:16px;animation:rvIn .35s cubic-bezier(.2,.8,.2,1) both}
+.wd-done h2{font-family:'Archivo Black',sans-serif;font-size:22px;margin:10px 0 8px;color:#fff}
+.wd-done p{margin:0 0 6px;font-size:15px;line-height:1.55}
+.wd-check{width:56px;height:56px;margin:0 auto;border-radius:50%;background:var(--green-glow);color:#000;display:grid;place-items:center;font-size:30px;font-weight:900}
+.wd-next{margin:0;padding-left:22px;line-height:1.65;font-size:15px;color:#e8e8e8}
+.wd-next li{margin-bottom:8px}
+.footer-col a.ft-wd{display:inline-flex;align-items:center;gap:6px;margin-top:2px;padding:9px 14px;border:1px solid var(--green-glow);border-radius:999px;color:var(--green-glow)!important;font-weight:700}
+.footer-col a.ft-wd:hover{background:rgba(0,200,83,.1)}
+@media (max-width:520px){
+  .wd-card{padding:18px 16px;border-radius:18px}
+  .wd-scope{grid-template-columns:1fr}
+  .wd-steps li{padding:8px;font-size:12px;gap:6px;justify-content:center}
+  .wd-row{grid-template-columns:1fr;gap:2px}
+  .wd-actions{flex-direction:column-reverse}
+  .wd-actions .btn-outline{flex:1}
+}
+@media print{
+  nav,.navbar,footer,.wd-actions,.wd-steps,.breadcrumb,#hvChat,.smartsupp-widget{display:none!important}
+  .wd-card,.wd-done{border:1px solid #999;background:#fff!important;color:#000!important}
+  .wd-page *{color:#000!important}
+}
+@media (prefers-reduced-motion:reduce){.wd-card,.wd-done{animation:none}}
 </style>
 </head>
 <body>
 
 <div id="app"></div>
 
+<script>
+// Jen na stage: chyba JavaScriptu se ukáže přímo na stránce (pro diagnostiku z mobilu)
+(function(){try{if(!/(\.github\.io|^localhost|^127\.0\.0\.1)$/.test(location.hostname))return;
+var list=[];function show(m){list.push(String(m).slice(0,400));var el=document.getElementById('hvErrBox');
+if(!el){if(!document.body){setTimeout(function(){show('')},300);list.pop();return}el=document.createElement('pre');el.id='hvErrBox';el.style.cssText='position:fixed;left:8px;right:8px;top:8px;z-index:2147483647;background:#300;color:#fff;border:2px solid #f44;padding:10px;font:12px/1.4 monospace;white-space:pre-wrap;max-height:60vh;overflow:auto;border-radius:4px';document.body.appendChild(el)}
+el.textContent='⚠️ Chyba na stage (pošli screenshot):\n\n'+list.filter(Boolean).join('\n\n')}
+window.addEventListener('error',function(e){show((e.message||'chyba')+(e.filename?' @'+String(e.filename).split('/').pop()+':'+e.lineno+':'+e.colno:'')+(e.error&&e.error.stack?'\n'+String(e.error.stack).split('\n').slice(0,4).join('\n'):''))});
+window.addEventListener('unhandledrejection',function(e){var r=e.reason;show('Promise: '+(r&&(r.message||r))+(r&&r.stack?'\n'+String(r.stack).split('\n').slice(0,4).join('\n'):''))});
+window.hvStageErr=show;}catch(e){}})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 // ============== SUPABASE KONFIGURACE ==============
 // Prostředí se pozná podle adresy webu:
@@ -1565,6 +1833,105 @@ async function deleteProductFromSupabase(id){
     return true;
   } catch(e){ console.warn('Supabase delete error:', e); return false; }
 }
+
+// ============== FOTKY: zmenšení a komprese (rychlejší e-shop na mobilu) ==============
+// Fotka se před nahráním zmenší na max. 1600 px a převede na WebP (~10× menší než fotka z mobilu).
+// Když prohlížeč WebP neumí, použije se JPEG. Průhledná loga se bez WebP nechají v původním formátu.
+const HV_IMG_MAX=1600, HV_IMG_Q=0.82, HV_IMG_CACHE='31536000';
+function hvImgExt(name,type){const e=String(name||'').split('.').pop().toLowerCase();return /^[a-z0-9]{2,5}$/.test(e)?e:((String(type||'').split('/')[1]||'jpg').replace('jpeg','jpg'))}
+function hvImgDecode(blob){
+  const viaImg=()=>new Promise((res,rej)=>{const u=URL.createObjectURL(blob),im=new Image();im.onload=()=>{URL.revokeObjectURL(u);res(im)};im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error('Fotku nejde načíst'))};im.src=u});
+  if(typeof createImageBitmap==='function')return createImageBitmap(blob,{imageOrientation:'from-image'}).catch(viaImg);
+  return viaImg();
+}
+function hvCanvasBlob(c,type,q){return new Promise(r=>{try{c.toBlob(b=>r(b),type,q)}catch(e){r(null)}})}
+async function hvCompressImage(file,opt){
+  opt=opt||{};
+  const max=opt.max||HV_IMG_MAX, q=opt.quality||HV_IMG_Q, type0=String(file&&file.type||'');
+  const keep={blob:file,type:type0||'application/octet-stream',ext:hvImgExt(file&&file.name,type0),changed:false,before:file?file.size:0,after:file?file.size:0};
+  if(!file||!/^image\/(jpeg|jpg|png|webp|heic|heif|avif|bmp)$/i.test(type0))return keep; // SVG, GIF apod. beze změny
+  try{
+    const img=await hvImgDecode(file);
+    const w0=img.width||img.naturalWidth, h0=img.height||img.naturalHeight;
+    if(!w0||!h0)return keep;
+    const k=Math.min(1,max/Math.max(w0,h0)), w=Math.max(1,Math.round(w0*k)), h=Math.max(1,Math.round(h0*k));
+    const c=document.createElement('canvas'); c.width=w; c.height=h;
+    const ctx=c.getContext('2d'); ctx.imageSmoothingEnabled=true; ctx.imageSmoothingQuality='high'; ctx.drawImage(img,0,0,w,h);
+    if(img.close)try{img.close()}catch(e){}
+    let b=await hvCanvasBlob(c,'image/webp',q), type='image/webp', ext='webp';
+    if(!b||b.type!=='image/webp'){
+      if(/png/i.test(type0))return keep;              // průhlednost by se v JPEGu ztratila
+      b=await hvCanvasBlob(c,'image/jpeg',q); type='image/jpeg'; ext='jpg';
+    }
+    if(!b||(b.size>=file.size&&k===1&&/webp|jpe?g/i.test(type0)))return keep;
+    return {blob:b,type,ext,changed:true,w,h,before:file.size,after:b.size};
+  }catch(e){console.warn('Komprese fotky:',e);return keep}
+}
+// nahraje fotku do úložiště (už zmenšenou) a vrátí veřejnou adresu
+async function hvUploadBlob(r,folder){
+  if(r.blob.size>5*1024*1024)throw new Error('Fotka je i po zmenšení větší než 5 MB');
+  const path=`${folder}/${Date.now()}_${Math.random().toString(36).slice(2)}.${r.ext}`;
+  const{error}=await supabaseClient.storage.from('product-images').upload(path,r.blob,{contentType:r.type,upsert:false,cacheControl:HV_IMG_CACHE});
+  if(error)throw error;
+  const{data:urlData}=supabaseClient.storage.from('product-images').getPublicUrl(path);
+  return {url:urlData.publicUrl,before:r.before,after:r.blob.size,changed:r.changed};
+}
+async function hvUploadImage(file,folder,opt){return hvUploadBlob(await hvCompressImage(file,opt),folder)}
+function hvMB(n){return (n/1024/1024).toLocaleString('cs-CZ',{maximumFractionDigits:1})+' MB'}
+function hvImgNeedsOpt(u){return /^https?:\/\//i.test(String(u||''))&&!/\.webp(\?|#|$)/i.test(String(u))}
+function hvPhotosToOptimize(){
+  let n=0; getProducts().forEach(p=>{const im=(p.images&&p.images.length)?p.images:(p.photo?[p.photo]:[]); im.forEach(u=>{if(hvImgNeedsOpt(u))n++})}); return n;
+}
+// Admin → Produkty → „Optimalizovat fotky“: stávající fotky se zmenší a převedou na WebP.
+// Původní soubory zůstávají v úložišti (staré e-maily a objednávky je dál zobrazí), produkty dostanou nové adresy.
+let _hvOptRunning=false;
+window.hvOptimizePhotos=async function(){
+  if(_hvOptRunning)return;
+  const products=getProducts();
+  const total=hvPhotosToOptimize();
+  if(!total){showToast('✅ Všechny fotky už jsou optimalizované');return}
+  if(!confirm(`Zmenšit a převést ${total} ${total===1?'fotku':(total<5?'fotky':'fotek')} na rychlý formát WebP?\n\nPůvodní soubory zůstanou v úložišti, v e-shopu se jen nahradí menšími. Trvá to chvilku – nezavírej stránku.`))return;
+  _hvOptRunning=true;
+  const btn=document.getElementById('hvOptBtn'); if(btn){btn.disabled=true}
+  let done=0,ok=0,skip=0,fail=0,before=0,after=0;
+  const changed=[];
+  try{
+    for(const p of products){
+      const list=(p.images&&p.images.length)?p.images.slice():(p.photo?[p.photo]:[]);
+      let touched=false;
+      for(let i=0;i<list.length;i++){
+        const u=list[i]; if(!hvImgNeedsOpt(u))continue;
+        done++; if(btn)btn.textContent=`Optimalizuji ${done}/${total}…`;
+        try{
+          const res=await fetch(u,{mode:'cors',cache:'no-store'}); if(!res.ok)throw new Error('HTTP '+res.status);
+          const blob=await res.blob();
+          const f=new File([blob],u.split('/').pop().split('?')[0]||'foto',{type:blob.type||'image/jpeg'});
+          const c=await hvCompressImage(f);
+          if(!c.changed||c.blob.size>f.size*0.9){skip++;continue}       // už je malá – nechat
+          const up=await hvUploadBlob(c,'products');
+          list[i]=up.url; touched=true; ok++; before+=f.size; after+=up.after;
+        }catch(e){console.warn('Optimalizace fotky',u,e);fail++}
+      }
+      if(touched){
+        const old=(p.images&&p.images.length)?p.images:[];
+        if(old.length)p.images=list;
+        if(p.photo){const ix=old.indexOf(p.photo); p.photo=ix>=0?list[ix]:list[0];}
+        changed.push(p);
+      }
+    }
+    if(changed.length){
+      localStorage.setItem('hopi_products',JSON.stringify(products));
+      let saveFail=0; for(const p of changed){if(!(await saveProductToSupabase(p)))saveFail++}
+      if(saveFail)showToast(`⚠️ ${saveFail} produktů se nepodařilo uložit do databáze – zkus to znovu`,'error');
+    }
+    try{hvAudit('products','Optimalizace fotek',`${ok} fotek · ${hvMB(before)} → ${hvMB(after)}${fail?' · chyby '+fail:''}`)}catch(e){}
+    showToast(ok?`✅ Hotovo: ${ok} ${ok===1?'fotka':(ok<5?'fotky':'fotek')} · ${hvMB(before)} → ${hvMB(after)}${skip?` · ${skip} už byly malé`:''}${fail?` · ${fail} se nepovedlo`:''}`
+      :(fail?`⚠️ Nepovedlo se optimalizovat ${fail} fotek`:'✅ Fotky už jsou malé, není co zmenšovat'),fail&&!ok?'error':'success');
+  }finally{
+    _hvOptRunning=false;
+    try{viewAdmin()}catch(e){}
+  }
+};
 
 // ============== DEFAULT DATA ==============
 const DEFAULT_PRODUCTS=[
@@ -2063,7 +2430,7 @@ function showToast(msg,type='success'){
 function getMockHTML(product){
   // Zobrazí první fotku (pro kartičky produktu v gridu)
   const firstPhoto=(product.images&&product.images.length)?product.images[0]:product.photo;
-  if(firstPhoto)return `<div class="mock mock-photo"><img src="${firstPhoto}" alt=""></div>`;
+  if(firstPhoto)return `<div class="mock mock-photo"><img data-hvsrc="${escapeHtml(firstPhoto)}" alt="${escapeHtml(product.name||'')}" width="600" height="600" loading="lazy" decoding="async"></div>`;
   const t=product.mockType||'tee';
   const c={
     'tee':'<div class="mock mock-tee"><div class="mock-logo-box">HOPI</div></div>',
@@ -2293,7 +2660,7 @@ function hvMailShell(o){
  <tr><td style="padding:26px 26px 8px">${o.inner}</td></tr>
  <tr><td style="padding:8px 26px 26px">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #ececec"><tr><td style="padding-top:18px;font-family:${F};font-size:14px;line-height:1.55;color:#55555a">
-   <b style="color:#111">Potřebuješ pomoct?</b><br>Napiš nám na <a href="mailto:${hvMailEsc(mail)}" style="color:#00853f;font-weight:700">${hvMailEsc(mail)}</a>${s.phone?` nebo zavolej na <a href="tel:${hvMailEsc(String(s.phone).replace(/\s/g,''))}" style="color:#00853f;font-weight:700">${hvMailEsc(s.phone)}</a>`:''}.
+   <b style="color:#111">Potřebuješ pomoct?</b><br>Napiš nám na <a href="mailto:${hvMailEsc(mail)}" style="color:#00853f;font-weight:700">${hvMailEsc(mail)}</a>${s.phone?` nebo zavolej na <a href="tel:${hvMailEsc(String(s.phone).replace(/\s/g,''))}" style="color:#00853f;font-weight:700">${hvMailEsc(s.phone)}</a>`:''}.${o.withdraw?`<br>Chceš zboží vrátit? Do 14 dnů od převzetí můžeš <a href="${hvMailEsc(o.withdraw)}" style="color:#00853f;font-weight:700">odstoupit od smlouvy online</a>.`:''}
   </td></tr></table>
  </td></tr>
  <tr><td style="background:#0a0a0a;padding:22px 26px;text-align:center">
@@ -2372,7 +2739,41 @@ function hvMailReview(order,template,site,subject){
    </td></tr></table>`;
   const foot=`Tenhle e-mail ti přišel, protože jsi u nás nakoupil(a). O hodnocení téhle objednávky tě žádáme jen jednou.<br><a href="${hvMailEsc(base+'?odhlasit=1')}" target="_blank" style="color:#9a9a9a;text-decoration:underline">Nechci dostávat žádosti o hodnocení</a> &ndash; e-maily o objednávkách chodit budou dál.`;
   return hvMailShell({subject,preheader:'Dej nám vědět, jak jsi spokojený(á). Zabere to pár vteřin.',tag:'Doručeno'+(when?' · objednáno '+when:''),title:'Jak se ti líbí?',band:'#00853f',
-    ref:order.id,site,progress:hvMailProgress('delivered'),inner,footNote:foot});
+    ref:order.id,site,progress:hvMailProgress('delivered'),inner,footNote:foot,withdraw:hvMailWithdrawUrl(Object.assign({},order,{status:'delivered'}),site)});
+}
+// E-mail „Potvrzení o přijetí odstoupení od smlouvy“ (§ 1830a OZ: obsah prohlášení + datum a čas odeslání)
+function hvMailWithdrawal(w){
+  const F=HV_MAIL_FONT; const s=getSettings(); const mail=s.email||'eshophopivirtual@gmail.com';
+  const site=String(w.site||'').replace(/[#?].*$/,'');
+  const at=new Date(w.at||Date.now());
+  const when=at.toLocaleString('cs-CZ',{timeZone:'Europe/Prague',day:'numeric',month:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  const first=String(w.name||'').trim().split(/\s+/)[0]||'';
+  const row=(k,v)=>`<tr><td style="padding:8px 12px 8px 0;font-family:${F};font-size:14px;color:#6b6b70;vertical-align:top;width:42%">${k}</td><td style="padding:8px 0;font-family:${F};font-size:15px;color:#111;font-weight:700;vertical-align:top;word-break:break-word">${v}</td></tr>`;
+  const scope=w.scope==='part'?'Jen část objednávky'+(w.items?`<br><span style="font-weight:400">${hvMailEsc(w.items).replace(/\n/g,'<br>')}</span>`:''):'Celá objednávka';
+  const subject=`Potvrzení o přijetí odstoupení od smlouvy – objednávka ${w.orderRef}`;
+  const inner=`${hvMailText(`Ahoj${first?' '+first:''},\n\npotvrzujeme, že jsme přijali tvé prohlášení o odstoupení od kupní smlouvy. Níže je jeho obsah a přesný čas odeslání – e-mail si prosím uschovej.`)}
+   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 18px;background:#f6f7f6;border-radius:14px"><tr><td style="padding:16px 18px">
+    <p style="margin:0 0 10px;font-family:${F};font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#8e8e93">Obsah prohlášení</p>
+    <p style="margin:0 0 12px;font-family:${F};font-size:15px;line-height:1.55;color:#111">Oznamuji, že tímto odstupuji od kupní smlouvy uzavřené s prodávajícím Josef Kugler, IČO 17753953, Medový Újezd 70, 337 01 Medový Újezd${w.scope==='part'?' v rozsahu uvedeném níže':''}.</p>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+     ${row('Odesláno',hvMailEsc(when))}
+     ${row('Jméno a příjmení',hvMailEsc(w.name))}
+     ${row('E-mail',hvMailEsc(w.email))}
+     ${row('Objednávka',hvMailEsc(w.orderRef))}
+     ${row('Rozsah',scope)}
+     ${w.reason?row('Důvod (nepovinné)',hvMailEsc(w.reason).replace(/\n/g,'<br>')):''}
+     ${w.bankAccount?row('Účet pro vrácení peněz',hvMailEsc(w.bankAccount)):''}
+     ${w.id?row('Číslo prohlášení',`<span style="font-family:'Courier New',monospace;font-size:13px">${hvMailEsc(String(w.id).slice(0,8).toUpperCase())}</span>`):''}
+    </table>
+   </td></tr></table>
+   <p style="margin:0 0 8px;font-family:${F};font-size:17px;font-weight:900;color:#111">Co teď?</p>
+   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 18px">
+    <tr><td width="28" style="vertical-align:top;padding:6px 0;font-family:${F};font-size:15px;font-weight:900;color:#00853f">1</td><td style="padding:6px 0;font-family:${F};font-size:15px;line-height:1.55;color:#111"><b>Pošli zboží zpět do 14 dnů</b> na adresu <b>Josef Kugler, Medový Újezd 70, 337 01 Medový Újezd</b>. Do balíku přidej lísteček s číslem objednávky. Náklady na vrácení hradíš ty.</td></tr>
+    <tr><td width="28" style="vertical-align:top;padding:6px 0;font-family:${F};font-size:15px;font-weight:900;color:#00853f">2</td><td style="padding:6px 0;font-family:${F};font-size:15px;line-height:1.55;color:#111"><b>Peníze vrátíme do 14 dnů</b> od odstoupení stejnou cestou, jakou jsi platil(a)${w.bankAccount?' (u dobírky nebo převodu na uvedený účet)':''}. Můžeme počkat, až nám zboží dorazí, nebo nám pošleš potvrzení o jeho odeslání.</td></tr>
+   </table>
+   <p style="margin:0 0 8px;font-family:${F};font-size:14px;line-height:1.55;color:#55555a">Zboží můžeš vyzkoušet jako v obchodě, ale nenos ho a neper. Podrobnosti najdeš v <a href="${hvMailEsc(site+'#info?t=obchodni-podminky')}" style="color:#00853f;font-weight:700">obchodních podmínkách</a> (čl. 7).</p>`;
+  return {subject,html:hvMailShell({subject,preheader:'Potvrzujeme přijetí tvého odstoupení od smlouvy.',tag:'Odstoupení od smlouvy',title:'Odstoupení jsme přijali',band:'#00853f',
+    ref:w.orderRef,site,inner,footNote:'Tenhle e-mail je potvrzením o přijetí odstoupení od smlouvy. Uschovej si ho.'})};
 }
 function buildEmailHTML(order,template){
   const s=getSettings(); const F=HV_MAIL_FONT;
@@ -2436,7 +2837,12 @@ function buildEmailHTML(order,template){
    ${status!=='cancelled'?hvMailButton(site+'#track?order='+encodeURIComponent(order.id),'Zobrazit objednávku','#111111'):''}`;
   const hero=HV_MAIL_HERO[status]||{tag:STATUSES[status]?STATUSES[status].label:'',title:subject};
   return hvMailShell({subject,preheader:subject,tag:hero.tag,title:hero.title,band:status==='cancelled'?'#3a3a3c':'#00853f',
-    ref:order.id,site,progress:hvMailProgress(status),inner});
+    ref:order.id,site,progress:hvMailProgress(status),inner,withdraw:hvMailWithdrawUrl(order,site)});
+}
+function hvMailWithdrawUrl(order,site){
+  const st=order.status||'';
+  if(st!=='shipped'&&st!=='delivered')return '';
+  return String(site||'').replace(/[#?].*$/,'').replace(/[^/]*$/,'')+'odstoupeni?objednavka='+encodeURIComponent(order.id);
 }
 
 
@@ -2450,6 +2856,7 @@ function buildEmailHTML(order,template){
     templates,
     fill:(text,order,ctx)=>{setCtx(ctx);return fillTemplate(text,order)},
     build:(order,template,ctx)=>{setCtx(ctx);return buildEmailHTML(order,template)},
+    withdrawal:(w,ctx)=>{setCtx(ctx);return hvMailWithdrawal(w)},
   };
 })();
 // </HOPI_MAIL>
@@ -3280,6 +3687,7 @@ function hvPrettyOf(hash){
   const sp=hash.match(/^spoluprace\/(ridic|firma)$/);if(sp)return 'spoluprace/'+sp[1];
   const pm=hash.match(/^product\?id=(\d+)$/);if(pm)return hvProductPath(pm[1]);
   const ob=hash.match(/^objednavka\/([A-Za-z0-9]{24,64})$/);if(ob)return 'objednavka/'+ob[1];
+  const wd=hash.match(/^odstoupeni(\?.*)?$/);if(wd)return 'odstoupeni'+(wd[1]||'');
   return null;
 }
 // Stránka podle čisté adresy (bez #) – jinak null
@@ -3289,6 +3697,7 @@ function hvPathRoute(){try{
   if((m=rel.match(/^spoluprace\/(ridic|řidič|firma)\/?$/i)))return {path:'spoluprace/'+(/firma/i.test(m[1])?'firma':'ridic'),params:{}};
   if((m=rel.match(/^produkt\/(\d+)(?:-[^\/]*)?\/?$/i)))return {path:'product',params:{id:m[1]}};
   if((m=rel.match(/^objednavka\/([A-Za-z0-9]{24,64})\/?$/)))return {path:'objednavka',params:{token:m[1]}};
+  if(/^odstoupeni\/?$/i.test(rel)){const q={};try{new URLSearchParams(location.search).forEach((v,k)=>{q[k]=v})}catch(e){}return {path:'odstoupeni',params:q}}
   return null;
 }catch(e){return null}}
 // Je adresa čistá stránka Spolupráce (/spoluprace/ridic nebo /spoluprace/firma)? → 'ridic' / 'firma' / ''
@@ -3324,6 +3733,42 @@ function go(hash){
   }
   const same=location.hash.replace(/^#/,'')===hash;location.hash=hash;if(same)window.scrollTo({top:0,behavior:'smooth'})}
 window.go=go;
+function hvHrefOf(hash){
+  hash=String(hash||'').replace(/^#/,'');
+  if(!hash||hash==='home')return hvRoot();
+  const pretty=hvPrettyOf(hash);
+  return pretty?hvRoot()+pretty:hvRoot()+'#'+hash;
+}
+// Fotky produktů v seznamech se stahují až těsně před tím, než na ně zákazník doscrolluje
+// (nativní loading="lazy" je stahuje ~2 obrazovky dopředu a brzdí tak první zobrazení na mobilu).
+let _hvLazyIO=null;
+function hvLazyLoad(img){const u=img.getAttribute('data-hvsrc');if(u){img.removeAttribute('data-hvsrc');img.src=u}}
+function hvLazyScan(root){
+  const list=(root||document).querySelectorAll('img[data-hvsrc]'); if(!list.length)return;
+  if(!('IntersectionObserver' in window)){list.forEach(hvLazyLoad);return}
+  if(!_hvLazyIO)_hvLazyIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){_hvLazyIO.unobserve(e.target);hvLazyLoad(e.target)}}),{rootMargin:'300px 0px'});
+  list.forEach(img=>{if(!img._hvObs){img._hvObs=1;_hvLazyIO.observe(img)}});
+}
+function hvLinkify(root){
+  try{hvLazyScan(root)}catch(e){}
+  try{(root||document).querySelectorAll('a[onclick]:not([href])').forEach(a=>{
+    const oc=a.getAttribute('onclick')||'';
+    const m=oc.match(/^\s*(?:event\.preventDefault\(\);\s*)?go\(\s*'([^']*)'\s*\)/);
+    if(m){a.setAttribute('href',hvHrefOf(m[1]));a.setAttribute('data-hvl','1');}
+    else if(!a.hasAttribute('role')){a.setAttribute('role','button');if(!a.hasAttribute('tabindex'))a.setAttribute('tabindex','0');}
+  })}catch(e){}
+}
+// běžné kliknutí obslouží aplikace (bez načítání stránky), Ctrl/⌘+klik otevře odkaz v nové kartě
+document.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('a[data-hvl]');
+  if(a&&e.button===0&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey)e.preventDefault();
+},true);
+document.addEventListener('keydown',e=>{
+  if((e.key==='Enter'||e.key===' ')&&e.target&&e.target.matches&&e.target.matches('a[role="button"]:not([href])')){e.preventDefault();e.target.click()}
+});
+(function(){const start=()=>{const app=document.body;if(!app)return;hvLinkify(app);
+  let q=false;new MutationObserver(()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;hvLinkify(app)})}).observe(app,{childList:true,subtree:true})};
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();})();
 // hashchange i popstate (Zpět/Vpřed) → překreslit, ale stejnou adresu jen jednou
 function hvNavRender(){if(location.href===window._hvNavHref)return;render()}
 window.addEventListener('hashchange',hvNavRender);
@@ -3343,8 +3788,12 @@ document.addEventListener('click',function(e){
 // ============== SEO: hlavička podle stránky ==============
 // Pro Google (vykresluje JavaScript) a pro záložku v prohlížeči. Surové HTML úvodu a produktů
 // na ostrém webu připravuje Netlify Edge Function „seo“ (netlify/edge-functions/seo.ts) – stejné údaje.
+// Časté otázky – STEJNÝ seznam je v netlify/edge-functions/seo.ts (FAQ). Test hlídá shodu.
+const HV_FAQ=[{"q": "Co je HOPI VIRTUAL?", "a": "HOPI VIRTUAL je česká virtuální kamionová firma v Euro Truck Simulator 2 (ETS2). Tady je její oficiální e-shop s merchem – trička, kšiltovky, samolepky a další doplňky pro řidiče i fanoušky."}, {"q": "Jak dlouho trvá doručení?", "a": "Expedujeme do 24 hodin v pracovní dny, doručení po Česku trvá 1–2 pracovní dny."}, {"q": "Dodáváte na Slovensko?", "a": "Ano, na Slovensko doručujeme za 2–3 pracovní dny."}, {"q": "Můžu platit kartou?", "a": "Ano – kartou, přes Apple Pay a Google Pay, bankovním převodem i na dobírku."}, {"q": "Mohu zboží vrátit?", "a": "Ano, do 14 dnů od převzetí bez udání důvodu – nejrychleji tlačítkem Odstoupit od smlouvy v patičce webu. Zboží musí být nepoužité, náklady na zpáteční dopravu hradí zákazník. Peníze vrátíme do 14 dnů od odstoupení."}, {"q": "Jak vybrat správnou velikost?", "a": "U každého produktu jsou vypsané dostupné velikosti. Rozměry najdeš ve Velikostní tabulce v patičce webu, a když si nejsi jistý, napiš nám."}];
 const HV_SEO_INDEX=['home','product','info','spoluprace/ridic','spoluprace/firma'];
-const HV_SEO_DESC='Oficiální merch HOPI VIRTUAL. Prémiové materiály, poctivá práce a rychlé doručení po celé ČR a SR.';
+// Titulek produktu do ~60 znaků: značka jen když v názvu chybí (stejně jako productTitle v seo.ts)
+function hvProductTitle(n){if(!/hopi/i.test(n))return n+' | HOPI VIRTUAL merch';return n.length<=42?n+' | oficiální merch':n}
+const HV_SEO_DESC='Oficiální merch HOPI VIRTUAL – trička, kšiltovky a doplňky virtuální kamionové firmy z ETS2. Prémiové materiály a rychlé doručení po ČR a SR.';
 function hvSeoMeta(sel,attr,name,val){
   let el=document.head.querySelector(sel);
   if(val==null){if(el)el.remove();return}
@@ -3353,26 +3802,51 @@ function hvSeoMeta(sel,attr,name,val){
 }
 function hvSeoImg(p){const im=(p&&(p.images&&p.images.length?p.images:(p.photo?[p.photo]:[])))||[];const u=im.find(x=>/^https?:\/\//i.test(String(x||'')));return u||(location.origin+hvRoot()+'logo-hero.png')}
 function hvSeoClip(t,n){t=String(t||'').replace(/\s+/g,' ').trim();return t.length>n?t.slice(0,n-1).replace(/\s+\S*$/,'')+'…':t}
+// Doprava a vrácení v Product JSON-LD (Google Merchant / „Nákupy“). Stejná logika je v seo.ts → merchantLd().
+// Doba vyřízení 0–2 prac. dny a doručení 1–2 dny (SK 1–3) podle textů v e-shopu.
+const HV_RETURN_DAYS=14;
+function hvMerchantLd(price,settings,sc,root){
+  settings=settings||{}; sc=sc||{};
+  const r=n=>Math.round(Number(n)||0);
+  const cz=r(settings.shippingPrice!=null?settings.shippingPrice:79);
+  const sk=settings.shippingPriceSK!=null&&settings.shippingPriceSK!==''?r(settings.shippingPriceSK):cz;
+  let free=false;
+  try{const fs=HOPI_PRICING.freeShipConfig(settings,sc);free=HOPI_PRICING.freeShipActive(fs,new Date())&&fs.methods.includes('zasilkovna')&&(Number(price)||0)>=fs.min}catch(e){}
+  const day=(a,b)=>({"@type":"QuantitativeValue","minValue":a,"maxValue":b,"unitCode":"DAY"});
+  const ship=(country,rate,maxT)=>({"@type":"OfferShippingDetails",
+    "shippingRate":{"@type":"MonetaryAmount","value":free?0:rate,"currency":"CZK"},
+    "shippingDestination":{"@type":"DefinedRegion","addressCountry":country},
+    "deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":day(0,2),"transitTime":day(1,maxT)}});
+  return {
+    "shippingDetails":[ship('CZ',cz,2),ship('SK',sk,3)],
+    "hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":["CZ","SK"],"returnPolicyCountry":"CZ",
+      "returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":HV_RETURN_DAYS,
+      "returnMethod":"https://schema.org/ReturnByMail","returnFees":"https://schema.org/ReturnFeesCustomerResponsibility",
+      "merchantReturnLink":root+'odstoupeni'}
+  };
+}
 function hvSeoApply(path,params){
   const root=location.origin+hvRoot();
-  let title='HOPI VIRTUAL – oficiální merch e-shop',desc=HV_SEO_DESC,canon=root,img=root+'logo-hero.png',type='website',ld=null;
+  let title='HOPI VIRTUAL merch – trička, kšiltovky a doplňky | e-shop',desc=HV_SEO_DESC,canon=root,img=root+'logo-hero.png',type='website',ld=null;
   if(path==='product'){
     const p=getProduct(params&&params.id);
     if(p){
       const st=stockStatus(p);
-      title=`${p.name} | HOPI VIRTUAL merch`;
+      title=hvProductTitle(String(p.name||''));
       desc=hvSeoClip(p.description?p.description:`${p.name} – oficiální merch HOPI VIRTUAL za ${formatPrice(p.price)} Kč. ${st.count===0?'Momentálně vyprodáno.':'Skladem, doručení po celé ČR a SR.'}`,158);
       canon=root+hvProductPath(p.id);img=hvSeoImg(p);type='product';
       const ims=((p.images&&p.images.length?p.images:(p.photo?[p.photo]:[]))||[]).filter(x=>/^https?:\/\//i.test(String(x||'')));
       ld={"@context":"https://schema.org","@type":"Product","name":p.name,"description":desc,"sku":String(p.id),"url":canon,
         "brand":{"@type":"Brand","name":"HOPI VIRTUAL"},...(ims.length?{"image":ims}:{}),...(p.categoryLabel||p.category?{"category":String(p.categoryLabel||p.category)}:{}),
         "offers":{"@type":"Offer","url":canon,"priceCurrency":"CZK","price":Number(p.price)||0,"itemCondition":"https://schema.org/NewCondition",
-          "availability":st.count===0?"https://schema.org/OutOfStock":"https://schema.org/InStock","seller":{"@type":"Organization","name":"HOPI VIRTUAL"}}};
+          "availability":st.count===0?"https://schema.org/OutOfStock":"https://schema.org/InStock","seller":{"@type":"Organization","name":"HOPI VIRTUAL"},
+          ...hvMerchantLd(p.price,getSettings(),(typeof getShippingConfig==='function'?getShippingConfig():{}),root)}};
       const rvl=typeof hvRvLd==='function'?hvRvLd(p.id):null;if(rvl)Object.assign(ld,rvl);   // jen skutečná schválená hodnocení
     }else{title='Produkt nenalezen | HOPI VIRTUAL'}
   }else if(path==='spoluprace/ridic'){title='Nábor řidičů do virtuální firmy HOPI VIRTUAL (ETS2)';desc='Jezdi s námi konvoje v Euro Truck Simulator 2. Vyplň přihlášku do HOPI VIRTUAL – pravidla, výhody a jak to u nás chodí.';canon=root+'spoluprace/ridic'}
   else if(path==='spoluprace/firma'){title='Spolupráce s virtuálními firmami | HOPI VIRTUAL';desc='Máte virtuální kamionovou firmu? Pojeďme spolu – společné konvoje, vzájemná propagace a eventy s HOPI VIRTUAL.';canon=root+'spoluprace/firma'}
   else if(path!=='home'){const h=document.querySelector('#app h1');title=(h&&h.textContent.trim()?hvSeoClip(h.textContent,50)+' | ':'')+'HOPI VIRTUAL'}
+  if(path==='home')ld={"@context":"https://schema.org","@type":"FAQPage","mainEntity":HV_FAQ.map(f=>({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}}))};
   document.title=(HOPI_IS_STAGE?'[TEST] ':'')+title;
   const idx=!HOPI_IS_STAGE&&HV_SEO_INDEX.includes(path)&&!(path==='product'&&!getProduct(params&&params.id));
   hvSeoMeta('meta[name="robots"]','name','robots',idx?null:'noindex,nofollow');
@@ -3464,7 +3938,7 @@ async function saveAppSetting(key, value){
 // Opakovaná návštěva: stránka se ukáže hned z uložené kopie (produkty + nastavení v localStorage)
 // a po načtení čerstvých dat ze Supabase se překreslí, jen když se něco změnilo.
 // Pokladna, platba, účet, admin a návraty z e-mailu/platby čekají na čerstvá data jako dřív.
-const HV_FAST_PAGES=['home','product','info','cart','complaint','spoluprace/ridic','spoluprace/firma'];
+const HV_FAST_PAGES=['home','product','info','cart','complaint','spoluprace/ridic','spoluprace/firma','odstoupeni'];
 function hvCanRenderFromCache(){
   try{
     if(!localStorage.getItem('hopi_app_settings_cache')||!localStorage.getItem('hopi_products'))return false;
@@ -3485,13 +3959,25 @@ async function hvBoot(){
     try{_loadAppSettingsFromLocalStorage();fastSig=hvBootSig();render()}catch(e){console.warn('Rychlé vykreslení:',e);fastSig=null}
   }
   // vše najednou: přihlášení + nastavení + produkty + objednávky
-  await Promise.all([
+  const names=['přihlášení','nastavení','produkty','objednávky'], pending=new Set(names);
+  const jobs=[
     checkAdminSession().then(()=>hvHandleAuthLinkOnBoot()), // admin / zákazník / nikdo; návrat z e-mailu
     loadAppSettings(),         // ← KRITICKÉ — musí být před render (zákazník potřebuje vědět, jestli je GoPay aktivní)
     syncProductsFromSupabase(),
     syncOrdersFromSupabase()
-  ]);
-  if(fastSig===null||hvBootSig()!==fastSig)render();
+  ].map((p,i)=>Promise.resolve(p).finally(()=>pending.delete(names[i])));
+  // pojistka: když se data nenačtou do 6 s, stránka se vykreslí s tím, co je (a po načtení se překreslí)
+  const guard=setTimeout(()=>{
+    const app=document.getElementById('app');
+    if(app&&!app.innerHTML.trim()){try{render();fastSig=hvBootSig()}catch(e){console.error('Záložní vykreslení:',e)}}
+    try{if(pending.size&&window.hvStageErr)window.hvStageErr('Pomalé načítání (6 s): '+[...pending].join(', '))}catch(e){}
+  },6000);
+  const res=await Promise.allSettled(jobs);
+  clearTimeout(guard);
+  res.forEach((r,i)=>{if(r.status==='rejected'){console.error('Načtení při startu selhalo ('+i+'):',r.reason);try{window.hvStageErr&&window.hvStageErr('Start '+i+': '+(r.reason&&(r.reason.stack||r.reason.message)||r.reason))}catch(e){}}});
+  if(fastSig===null||hvBootSig()!==fastSig){
+    try{render()}catch(e){console.error('Vykreslení selhalo:',e);try{window.hvStageErr&&window.hvStageErr('render: '+(e&&e.stack||e))}catch(_){}}
+  }
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',hvBoot);else hvBoot();
 window.addEventListener('load',hvBoot); // pojistka
@@ -3597,7 +4083,7 @@ function render(){
   const {path,params}=getRoute();
   const views={
     home:viewHome,product:viewProduct,cart:viewCart,checkout:viewCheckout,success:viewSuccess,'payment-cancelled':viewPaymentCancelled,'gopay-return':viewGoPayWait,'gopay-done':viewGoPayDone,
-    track:viewTrack,trackOrder:viewTrackOrder,objednavka:viewOrderReview,
+    track:viewTrack,trackOrder:viewTrackOrder,objednavka:viewOrderReview,odstoupeni:viewWithdraw,
     login:viewLogin,register:viewRegister,account:viewAccount,info:viewInfo,
     complaint:viewComplaint,
     'spoluprace/ridic':()=>viewSpoluprace('ridic'),'spoluprace/firma':()=>viewSpoluprace('firma'),
@@ -3617,6 +4103,13 @@ function render(){
   window._hvLastPage=key;
   bindGlobal();
   try{ if(typeof hvMaybeShowAnnouncement==='function')hvMaybeShowAnnouncement(views[path]?path:'home'); }catch(e){console.warn('Oznámení:',e)}
+  try{ hvChatForBar(); }catch(e){}
+}
+// na mobilu v košíku a pokladně chatová bublina zakrývala tlačítko „Zaplatit“ → tam ji schovat
+function hvChatForBar(){
+  const hide=!!document.querySelector('.co-mbar')&&matchMedia('(max-width: 900px)').matches;
+  document.body.classList.toggle('hv-nochat',hide);
+  if(typeof window.smartsupp==='function'){try{window.smartsupp(hide?'chat:hide':'chat:show')}catch(e){}}
 }
 function bindGlobal(){
   const t=document.getElementById('menuToggle');
@@ -3660,7 +4153,7 @@ function renderNavbar(){
   return `
     <header class="nav">
       <a class="logo" onclick="go('home')" style="padding:0;line-height:0;background:none">
-        <img src="logo-nav.png" alt="HOPI VIRTUAL" style="height:46px;width:auto;display:block">
+        <img src="logo-nav.webp" alt="HOPI VIRTUAL – merch e-shop" width="46" height="46" style="height:46px;width:auto;display:block">
       </a>
       <nav>
         <ul id="menu">
@@ -3683,7 +4176,7 @@ function renderNavbar(){
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
           ${cartCount()>0?`<span class="cart-badge">${cartCount()}</span>`:''}
         </a>
-        <button class="mobile-toggle" id="menuToggle">
+        <button class="mobile-toggle" id="menuToggle" aria-label="Menu" aria-controls="menu">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
@@ -3699,9 +4192,9 @@ function renderFooter(){
       if(!partners.length)return '';
       return `<div class="partners-bar">
         <div class="partners-bar-inner">
-          <h5>Partneři &amp; spolupráce</h5>
+          <h2 class="pb-h">Partneři &amp; spolupráce</h2>
           <div class="partners-logos">
-            ${partners.map(p=>`<a href="${escapeHtml(p.url||'#')}" target="_blank" rel="noopener" title="${escapeHtml(p.name||'')}"><img src="${escapeHtml(p.logoUrl)}" alt="${escapeHtml(p.name||'Partner')}"></a>`).join('')}
+            ${partners.map(p=>`<a href="${escapeHtml(p.url||'#')}" target="_blank" rel="noopener" title="${escapeHtml(p.name||'')}"><img src="${escapeHtml(p.logoUrl)}" alt="${escapeHtml(p.name||'Partner')}" loading="lazy" decoding="async"></a>`).join('')}
           </div>
         </div>
       </div>`;
@@ -3710,7 +4203,7 @@ function renderFooter(){
       <div class="footer-inner">
         <div class="footer-top">
           <div class="footer-brand">
-            <h3>HOPI <span class="g">Virtual</span><sup style="font-size:16px">®</sup></h3>
+            <h2 class="fb-h">HOPI <span class="g">Virtual</span><sup style="font-size:16px">®</sup></h2>
             <p>${escapeHtml(s.footerBrandDesc)}</p>
             <div class="socials">
               ${(function(){
@@ -3730,7 +4223,7 @@ function renderFooter(){
             </div>
           </div>
           <div class="footer-col">
-            <h4>Obchod</h4>
+            <h3>Obchod</h3>
             <ul>
               <li><a onclick="go('home')">Všechny produkty</a></li>
               <li><a onclick="go('cart')">Košík</a></li>
@@ -3740,16 +4233,17 @@ function renderFooter(){
             </ul>
           </div>
           <div class="footer-col">
-            <h4>Pomoc</h4>
+            <h3>Pomoc</h3>
             <ul>
               <li><a onclick="go('info?t=doprava')">Doprava a platba</a></li>
               <li><a onclick="go('info?t=vratky')">Vrácení a reklamace</a></li>
-              <li><a onclick="go('info?t=odstoupeni')">Formulář pro odstoupení</a></li>
+              <li><a href="info?t=odstoupeni" onclick="event.preventDefault();go('info?t=odstoupeni')">Vzorový formulář pro odstoupení</a></li>
+              <li><a class="ft-wd" href="odstoupeni" onclick="event.preventDefault();go('odstoupeni')">↩ Odstoupit od smlouvy</a></li>
               <li><a onclick="go('info?t=velikosti')">Velikostní tabulka</a></li>
             </ul>
           </div>
           <div class="footer-col">
-            <h4>Kontakt</h4>
+            <h3>Kontakt</h3>
             <ul>
               <li><a href="mailto:${escapeHtml(s.email)}">${escapeHtml(s.email)}</a></li>
               <li><a href="tel:${escapeHtml(s.phone.replace(/\s/g,''))}">${escapeHtml(s.phone)}</a></li>
@@ -3760,7 +4254,7 @@ function renderFooter(){
           </div>
         </div>
         <div class="footer-bottom">
-          <p>© 2026 ${escapeHtml(s.shopName)}® — Všechna práva vyhrazena · <a onclick="go('admin-login')" style="opacity:0.6">Admin</a></p>
+          <p>© 2026 ${escapeHtml(s.shopName)}® — Všechna práva vyhrazena · <a onclick="go('admin-login')" rel="nofollow" style="text-decoration:underline">Admin</a></p>
           <p>Created by <strong style="color:var(--green-glow);letter-spacing:0.02em">Josef Kugler</strong> a <strong style="color:var(--green-glow);letter-spacing:0.02em">David Kebrdle</strong></p>
         </div>
       </div>
@@ -3884,7 +4378,7 @@ function viewHome(){
           </div>
         </div>
         <div class="hero-visual">
-          <img src="logo-hero.png" alt="HOPI VIRTUAL" style="width:min(70vw,460px);height:auto;display:block">
+          <img src="logo-hero.webp" alt="HOPI VIRTUAL – oficiální merch" width="460" height="460" fetchpriority="high" style="width:min(70vw,460px);height:auto;display:block">
         </div>
       </div>
     </section>
@@ -3938,10 +4432,7 @@ function viewHome(){
           <h2 class="section-title">Časté otázky</h2>
         </div>
       </div>
-      <div class="faq-item" onclick="this.classList.toggle('open')"><div class="faq-q">Jak dlouho trvá doručení? <span class="faq-toggle">+</span></div><div class="faq-a">Expedujeme do 24 h, doručení 1–2 pracovní dny.</div></div>
-      <div class="faq-item" onclick="this.classList.toggle('open')"><div class="faq-q">Mohu zboží vrátit? <span class="faq-toggle">+</span></div><div class="faq-a">Ano, do 14 dnů od převzetí bez udání důvodu. Zboží musí být nepoužité a nepoškozené. Náklady na zpáteční dopravu hradí zákazník. Peníze vrátíme do 14 dnů od přijetí zboží.</div></div>
-      <div class="faq-item" onclick="this.classList.toggle('open')"><div class="faq-q">Dodáváte na Slovensko? <span class="faq-toggle">+</span></div><div class="faq-a">Ano, doručení 2–3 dny.</div></div>
-      <div class="faq-item" onclick="this.classList.toggle('open')"><div class="faq-q">Můžu platit kartou? <span class="faq-toggle">+</span></div><div class="faq-a">Kartou, Apple Pay, Google Pay, převodem i dobírkou.</div></div>
+      ${HV_FAQ.map(f=>`<div class="faq-item" onclick="this.classList.toggle('open')"><h3 class="faq-q">${escapeHtml(f.q)} <span class="faq-toggle" aria-hidden="true">+</span></h3><div class="faq-a">${escapeHtml(f.a)}</div></div>`).join('')}
     </section>
 
     ${hvSpTeaser()}
@@ -3999,7 +4490,7 @@ function viewProduct({id}){
   const galleryHTML=hasGallery?`
     <div class="prod-gallery-main" id="prodGalleryMain">
       ${product.badge?`<div class="gallery-badge">${escapeHtml(product.badge)}</div>`:''}
-      <img src="${galleryImgs[0]}" id="prodGalleryImg" alt="${escapeHtml(product.name)}">
+      <img src="${escapeHtml(galleryImgs[0])}" id="prodGalleryImg" alt="${escapeHtml(product.name)}" width="800" height="800" fetchpriority="high">
       ${galleryImgs.length>1?`<button class="prod-gallery-arrow left" onclick="prodGalleryNav(-1)">&#8249;</button><button class="prod-gallery-arrow right" onclick="prodGalleryNav(1)">&#8250;</button>`:''}
     </div>
     ${galleryImgs.length>1?`<div class="prod-gallery-dots" id="prodGalleryDots">${galleryImgs.map((_,i)=>`<button class="prod-gallery-dot${i===0?' active':''}" onclick="prodGalleryGo(${i})"></button>`).join('')}</div>`:''}`
@@ -4105,60 +4596,124 @@ function isSnipcartActive(){
   } catch(e){ return false; }
 }
 
+// ============== KOŠÍK + POKLADNA v2 – pomocníci ==============
+function hvCoSteps(n){
+  const L=['Košík','Doprava a platba','Hotovo'];
+  return `<nav class="co-steps" aria-label="Postup objednávky">${L.map((x,i)=>{const k=i+1,c=k===n?'on':(k<n?'ok':'');
+    return `<span class="st ${c}"${k===n?' aria-current="step"':''}><span class="n">${k<n?'✓':k}</span>${x}</span>`}).join('<i aria-hidden="true"></i>')}</nav>`;
+}
+const HV_CK_ICON={
+  truck:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>',
+  undo:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>',
+  lock:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
+  pin:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+  home:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>',
+  box:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>',
+  bolt:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>',
+  chev:'<svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>',
+};
+function hvCkTrust(){
+  return `<div class="ck-trust"><div>${HV_CK_ICON.truck}Doručení<br>1–2 dny</div><div>${HV_CK_ICON.undo}Vrácení<br>do 14 dnů</div><div>${HV_CK_ICON.lock}Bezpečná<br>platba</div></div>`;
+}
+// Animovaná celková cena (počítá k nové částce + krátké „bouchnutí“)
+function hvAnimPrice(el,to){
+  if(!el)return;
+  to=Math.round(Number(to)||0);
+  const from=Number(el.dataset.v);
+  el.dataset.v=String(to);
+  const put=v=>{el.textContent=formatPrice(Math.round(v))+' Kč'};
+  if(!isFinite(from)||from===to||matchMedia('(prefers-reduced-motion: reduce)').matches){put(to);return}
+  if(el._raf)cancelAnimationFrame(el._raf);
+  const t0=performance.now(),d=480;
+  const step=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);put(from+(to-from)*e);if(k<1)el._raf=requestAnimationFrame(step);else el._raf=0};
+  el._raf=requestAnimationFrame(step);
+  el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');
+}
+// Upsell „Hodí se k tomu“ – skladem, není v košíku, přednost jiné kategorii a tomu, co doplní dopravu zdarma
+function hvUpsellList(remaining){
+  const cart=getCart(), inCart=new Set(cart.map(i=>i.productId));
+  const products=getProducts();
+  const cats=new Set(cart.map(i=>{const p=products.find(x=>x.id===i.productId);return p&&p.category}));
+  return products.filter(p=>p&&!p.hidden&&!inCart.has(p.id)&&getStock(p)>0&&Number(p.price)>0)
+    .map(p=>({p,score:(cats.has(p.category)?0:4)+(remaining>0&&p.price>=remaining?3:0)-Math.abs((p.price||0)-(remaining||600))/1000}))
+    .sort((a,b)=>b.score-a.score).slice(0,3).map(x=>x.p);
+}
+window.hvUpsellAdd=function(id,ev){
+  if(ev){ev.preventDefault();ev.stopPropagation()}
+  const p=getProducts().find(x=>x.id===id); if(!p)return;
+  const sizes=(p.sizes||'').split('/').map(x=>x.trim()).filter(Boolean);
+  if(sizes.length>1){go('product?id='+id);return}       // velikost si vybere na stránce produktu
+  const size=sizes[0]||'';
+  if(getStock(p,isMultiSize(p)?size:undefined)<=0){showToast('Tohle je bohužel vyprodané','error');return}
+  const c=getCart(); const ex=c.find(i=>i.productId===id&&i.size===size);
+  if(ex)ex.qty++;else c.push({productId:id,size,qty:1});
+  setCart(c); showToast('✅ Přidáno do košíku'); render();
+};
+window.hvCkQty=function(idx,d){
+  const c=getCart(); const it=c[idx]; if(!it)return;
+  if(d>0){const p=getProducts().find(x=>x.id===it.productId);const max=p?getStock(p,isMultiSize(p)?it.size:undefined):99;
+    if(it.qty>=Math.min(max,99)){showToast(`Skladem máme jen ${max} ks`,'error');return}}
+  changeQty(idx,d);
+};
+
 function viewCart(){
+  const _prevBar=(document.querySelector('#ckTop .fs-bar i')||{}).style, _prevW=_prevBar&&_prevBar.width;
+  const _prevTot=Number((document.getElementById('ckTot')||{dataset:{}}).dataset.v);
+  setTimeout(()=>{const nw=document.querySelector('#ckTop .fs-bar i');if(nw&&_prevW&&_prevW!==nw.style.width){const t=nw.style.width;nw.style.width=_prevW;requestAnimationFrame(()=>requestAnimationFrame(()=>{nw.style.width=t}))}
+    const tt=document.getElementById('ckTot');if(tt){const to=Number(tt.dataset.to);if(isFinite(_prevTot)&&_prevTot!==to){tt.dataset.v=String(_prevTot);hvAnimPrice(tt,to)}else tt.dataset.v=String(to)}
+    const tb=document.getElementById('ckBarTot');if(tb){const to=Number(tb.dataset.to);if(isFinite(_prevTot)&&_prevTot!==to){tb.dataset.v=String(_prevTot);hvAnimPrice(tb,to)}else tb.dataset.v=String(to)}},0);
   const cart=getCart();
   const products=getProducts();
-  const s=getSettings();
   let content='';
   if(cart.length===0){
     content=`<div class="empty"><h3>Košík je prázdný</h3><p>Žádné položky.</p><a class="btn btn-primary" onclick="go('home')">Procházet shop →</a></div>`;
   }else{
-    const total=cartTotal();
-    const freeOver=s.freeShippingOver||1500;
-    const shipBase=s.shippingPrice||79;
-    const appliedPromo=getAppliedPromo();
-    const discount=appliedPromo?calcDiscount(appliedPromo,total):0;
-    const afterDiscount=Math.max(0,total-discount);
-    const shipFree=afterDiscount>=freeOver||(appliedPromo&&appliedPromo.freeShipping);
-    const shipCost=shipFree?0:shipBase;
-
+    const q=hvLocalQuote({ship:'zasilkovna',pay:''});
+    const f=q.freeShipping, remaining=f&&f.active&&f.eligible&&!f.free?f.remaining:0;
+    const ups=hvUpsellList(remaining);
+    const upFill=remaining>0&&ups.find(p=>p.price>=remaining);
+    const items=cart.map((item,idx)=>{const p=products.find(x=>x.id===item.productId);if(!p)return '';
+      const max=getStock(p,isMultiSize(p)?item.size:undefined);
+      return `<div class="ck-item">
+        <a class="ck-img" href="${hvProductPath(p.id)}" onclick="event.preventDefault();go('product?id=${p.id}')" aria-label="${escapeHtml(p.name)}">${getMockHTML(p)}</a>
+        <div style="min-width:0">
+          <div class="ck-name"><a href="${hvProductPath(p.id)}" onclick="event.preventDefault();go('product?id=${p.id}')">${escapeHtml(p.name)}</a>
+            <button type="button" class="ck-x" onclick="removeItem(${idx})" aria-label="Odebrat ${escapeHtml(p.name)} z košíku">✕</button></div>
+          <div class="ck-chips">${item.size?`<span class="ck-chip">Velikost ${escapeHtml(item.size)}</span>`:`<span class="ck-chip">${escapeHtml(p.categoryLabel||p.category||'')}</span>`}${max>0&&max<=3?`<span class="ck-chip warn">Poslední ${max} ks</span>`:''}</div>
+          <div class="ck-row">
+            <div class="ck-qty" role="group" aria-label="Počet kusů"><button type="button" onclick="hvCkQty(${idx},-1)" aria-label="Ubrat kus">−</button><b aria-live="polite">${item.qty}</b><button type="button" onclick="hvCkQty(${idx},1)" aria-label="Přidat kus"${item.qty>=Math.min(max,99)?' disabled':''}>+</button></div>
+            <div class="ck-price">${formatPrice(p.price*item.qty)} Kč${item.qty>1?`<small>${item.qty} × ${formatPrice(p.price)} Kč</small>`:''}</div>
+          </div>
+        </div></div>`}).join('');
     content=`
-      <div class="cart-layout">
-        <div class="cart-items">
-          ${cart.map((item,idx)=>{const p=products.find(x=>x.id===item.productId);return p?`
-            <div class="cart-item">
-              <div class="cart-item-img">${getMockHTML(p)}</div>
-              <div>
-                <a class="cart-item-name" href="${hvProductPath(p.id)}" onclick="event.preventDefault();go('product?id=${p.id}')">${escapeHtml(p.name)}</a>
-                <div class="cart-item-meta">${escapeHtml(p.categoryLabel||p.category)}${item.size?` · ${escapeHtml(item.size)}`:''}</div>
-                <div class="cart-item-controls">
-                  <div class="qty-controls">
-                    <button class="qty-btn" onclick="changeQty(${idx},-1)">−</button>
-                    <div class="qty-val">${item.qty}</div>
-                    <button class="qty-btn" onclick="changeQty(${idx},1)">+</button>
-                  </div>
-                  <button class="remove-btn" onclick="removeItem(${idx})">Odstranit</button>
-                </div>
-              </div>
-              <div class="cart-item-price">${formatPrice(p.price*item.qty)}<span class="currency">Kč</span></div>
-            </div>
-          `:''}).join('')}
+      <div class="ck-wrap">
+        <div class="ck-col">
+          ${hvFreeShipHtml(q)?`<div class="ck-top" id="ckTop">${hvFreeShipHtml(q)}</div>`:''}
+          <section class="ck-card" aria-label="Položky v košíku">${items}</section>
+          ${ups.length?`<section class="ck-card"><div class="ck-h"><h2>Hodí se k tomu</h2><a href="${hvRoot()}" onclick="event.preventDefault();go('home');setTimeout(()=>document.getElementById('shop')?.scrollIntoView({behavior:'smooth'}),80)">Celý shop →</a></div>
+            <div class="ck-ups">${ups.map(p=>`<div class="ck-up" onclick="go('product?id=${p.id}')"><span class="ck-img">${getMockHTML(p)}</span><b>${escapeHtml(p.name)}</b><span>${formatPrice(p.price)} Kč</span>
+              <button type="button" onclick="hvUpsellAdd(${p.id},event)" aria-label="Přidat ${escapeHtml(p.name)} do košíku">+</button></div>`).join('')}</div>
+            ${upFill?`<p class="ck-note">${escapeHtml(upFill.name)} ti doplní <b>dopravu zdarma</b> 😉</p>`:''}</section>`:''}
         </div>
-        <div class="summary">
-          <h3>Sumář</h3>
-          ${hvCartSummaryHtml()}
-          <button class="btn btn-primary" style="width:100%;margin-top:20px" onclick="go('checkout')">K platbě <span class="arrow">→</span></button>
-          <a onclick="go('home')" style="display:block;text-align:center;margin-top:16px;color:var(--muted);font-size:13px;cursor:pointer">← Pokračovat v nákupu</a>
-        </div>
+        <aside class="ck-side">
+          <div class="summary ck-card">
+            <div class="ck-h"><h3>Souhrn</h3></div>
+            ${hvCartSummaryHtml(true)}
+            <button class="btn btn-primary co-pay-btn ck-hide-m" style="margin-top:16px" onclick="go('checkout')">Pokračovat k pokladně <span class="arrow">→</span></button>
+            <a class="ck-cont ck-hide-m" onclick="go('home')">← Pokračovat v nákupu</a>
+            ${hvCkTrust()}
+          </div>
+        </aside>
       </div>
+      <div class="co-mbar"><div class="t">Celkem<b class="co-total-v" id="ckBarTot" data-to="${q.total}">${formatPrice(q.total)} Kč</b></div><button type="button" class="btn btn-primary" onclick="go('checkout')">K pokladně <span class="arrow">→</span></button></div>
     `;
   }
   document.getElementById('app').innerHTML=`
     ${renderNavbar()}
     <main class="page">
-      <div class="breadcrumb"><a onclick="go('home')">Home</a> / <span>Košík</span></div>
+      ${cart.length?hvCoSteps(1):`<div class="breadcrumb"><a onclick="go('home')">Home</a> / <span>Košík</span></div>`}
       <h1 class="page-title">Košík</h1>
-      <p class="page-sub">${cart.length===0?'Tvůj košík je prázdný.':(n=>n+' '+(n===1?'položka':n>=2&&n<=4?'položky':'položek')+' v košíku')(cartCount())}</p>
+      <p class="page-sub">${cart.length===0?'Tvůj košík je prázdný.':(n=>n+' '+(n===1?'kus':n>=2&&n<=4?'kusy':'kusů')+' · odesíláme obvykle do 24 hodin')(cartCount())}</p>
       ${content}
     </main>
     ${renderFooter()}
@@ -4389,21 +4944,23 @@ function viewCheckout(){
   document.getElementById('app').innerHTML=`
     ${renderNavbar()}
     <main class="page">
-      <div class="breadcrumb"><a onclick="go('home')">Home</a> / <a onclick="go('cart')">Košík</a> / <span>Pokladna</span></div>
+      ${hvCoSteps(2)}
       <h1 class="page-title">Pokladna</h1>
-      <p class="page-sub">Žádná registrace není potřeba — jen vyplň údaje a všechno ti pošleme e-mailem.</p>
+      <p class="page-sub">Bez registrace. Potvrzení a číslo pro sledování ti přijde e-mailem.</p>
       <form id="checkoutForm" onsubmit="event.preventDefault();submitOrder()">
-        <div class="checkout-layout">
-          <div class="checkout-main">
-            <h2><span class="num">1</span>Kontakt</h2>
+        <div class="ck-wrap">
+          <div class="checkout-main ck-col">
+            ${(()=>{const n=cartCount();return `<section class="ck-card co-top-items" aria-label="Tvoje objednávka"><div class="ck-h"><h2>Tvoje objednávka <span style="color:var(--muted)">(${n})</span></h2><a onclick="go('cart')">Upravit</a></div><div class="co-items">${hvCoItems(cart,products)}</div></section>`})()}
+            <section class="ck-card co-card" id="coSecContact" data-sec="contact">
+            <div class="ck-h"><span class="co-num">1</span><h2>Kontakt a adresa</h2><a id="coContactEdit" style="display:none" onclick="hvCoExpand()">Změnit</a></div>
+            <div class="co-who" id="coWho"></div>
+            <div class="co-fields">
             <div class="form-row-2">
               <div class="form-group"><label class="form-label">Jméno</label><input type="text" class="form-input" id="firstName" required></div>
               <div class="form-group"><label class="form-label">Příjmení</label><input type="text" class="form-input" id="lastName" required></div>
             </div>
             <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" id="email" required><div class="form-hint">Sem ti pošleme potvrzení a číslo pro sledování</div></div>
             <div class="form-group"><label class="form-label">Telefon</label>${renderPhoneInput('phone','',true)}</div>
-
-            <h2><span class="num">2</span>Dodací adresa</h2>
             <div class="form-group"><label class="form-label">Ulice a č.p.</label><input type="text" class="form-input" id="street" required></div>
             <div class="form-row-2">
               <div class="form-group"><label class="form-label">Město</label><input type="text" class="form-input" id="city" required></div>
@@ -4411,10 +4968,10 @@ function viewCheckout(){
             </div>
             <div class="form-group"><label class="form-label">Stát doručení</label><select class="form-select" id="country" onchange="onDeliveryCountryChange()"><option value="cz">🇨🇿 Česká republika</option><option value="sk">🇸🇰 Slovensko</option></select></div>
 
-            <h2><span class="num">3</span>Fakturační údaje (volitelné)</h2>
-            <label style="display:flex;align-items:center;gap:10px;margin-bottom:16px;cursor:pointer;font-size:14px;color:var(--muted)">
+            </div>
+            <label class="co-inv" style="display:flex;align-items:center;gap:12px;cursor:pointer;font-size:14px;color:#ddd;min-height:48px">
               <input type="checkbox" id="wantInvoice" onchange="document.getElementById('invoiceFields').style.display=this.checked?'block':'none'" style="accent-color:var(--green);width:18px;height:18px">
-              <span>Chci fakturu na firmu (IČO)</span>
+              <span>Chci fakturu na firmu (IČO) <small style="color:var(--muted)">· nepovinné</small></span>
             </label>
             <div id="invoiceFields" style="display:none">
               <div class="form-group"><label class="form-label">Název firmy</label><input type="text" class="form-input" id="companyName" placeholder="Firma s.r.o."></div>
@@ -4424,7 +4981,10 @@ function viewCheckout(){
               </div>
             </div>
 
-            <h2><span class="num">4</span>Doprava</h2>
+            </section>
+
+            <section class="ck-card co-card" id="coSecShip" data-sec="ship">
+            <div class="ck-h"><span class="co-num">2</span><h2>Doprava</h2></div>
             <label class="option selected" id="zasilkovnaOption" data-ship="zasilkovna" data-price="${shipDefault}"><input type="radio" name="ship" checked onchange="toggleZasilkovna()"><div class="option-text"><strong>Zásilkovna</strong><span>Pobočka dle výběru · 1–2 pracovní dny</span></div><div class="option-price" id="zasilkovnaOptionPrice">${shipDefault===0?'Zdarma':formatPrice(shipBase)+' Kč'}</div></label>
             <div id="zasilkovnaPicker" style="margin:-6px 0 10px 0;padding:14px 16px;background:rgba(0,138,63,0.05);border:1px solid rgba(0,138,63,0.2)">
               <label style="display:block;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--green-glow);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:10px">📍 Vyber pobočku Zásilkovny</label>
@@ -4446,35 +5006,43 @@ function viewCheckout(){
             ${(()=>{const sc=getShippingConfig();return sc.pplEnabled?`<label class="option" data-ship="ppl" data-price="${subtotal>=freeOver?0:99}"><input type="radio" name="ship" onchange="toggleZasilkovna()"><div class="option-text"><strong>PPL k ruce</strong><span>1–2 dny · přímo na adresu</span></div><div class="option-price">${subtotal>=freeOver?'Zdarma':'99 Kč'}</div></label>`:''})()}
             ${(()=>{const sc=getShippingConfig();return sc.kuryrEnabled?`<label class="option" data-ship="kuryr" data-price="149"><input type="radio" name="ship" onchange="toggleZasilkovna()"><div class="option-text"><strong>Kurýr (Praha)</strong><span>Dnes do 3 h</span></div><div class="option-price">149 Kč</div></label>`:''})()}
 
-            <h2><span class="num">5</span>Platba</h2>
+            </section>
+
+            <section class="ck-card co-card" id="coSecPay" data-sec="pay">
+            <div class="ck-h"><span class="co-num">3</span><h2>Platba</h2></div>
             ${renderPaymentOptions()}
             ${renderTipSection(6)}
+            </section>
           </div>
 
-          <div class="summary">
-            <h3>Tvoje objednávka</h3>
-            ${cart.map(item=>{const p=products.find(x=>x.id===item.productId);return p?`<div style="display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-size:13px"><div style="width:50px;height:50px;background:#1a1a1a;flex-shrink:0;border:1px solid var(--border);overflow:hidden">${getMockHTML(p)}</div><div style="flex:1"><strong>${escapeHtml(p.name)}</strong><div style="color:var(--muted);font-family:'JetBrains Mono',monospace;font-size:11px;margin-top:4px">${item.size?escapeHtml(item.size)+' · ':''}${item.qty}×</div></div><div style="font-family:'Archivo Black',sans-serif">${formatPrice(p.price*item.qty)} Kč</div></div>`:''}).join('')}
+          <aside class="ck-side"><div class="summary ck-card">
+            <div class="ck-h"><h3>Tvoje objednávka</h3><a onclick="go('cart')">Upravit</a></div>
+            <div class="co-items co-items-side">${hvCoItems(cart,products)}</div>
             <div class="summary-row" style="margin-top:10px"><span class="k">Mezisoučet</span><span>${formatPrice(subtotal)} Kč</span></div>
             <div id="sumDiscount"></div><div id="sumDiscNote"></div>
             <div class="summary-row"><span class="k">Doprava</span><span id="sumShip">${shipDefault===0?'Zdarma':formatPrice(shipDefault)+' Kč'}</span></div>
-            <div id="sumFree"></div>
             <div class="summary-row" id="codRow" style="display:none"><span class="k">Dobírka</span><span>39 Kč</span></div>
             <div class="summary-row" id="tipRow" style="display:none"><span class="k">💚 Spropitné</span><span id="sumTip">0 Kč</span></div>
-            <div class="summary-row total"><span>Celkem</span><span id="sumTotal">${formatPrice(Math.max(0,subtotal-calcDiscount(getAppliedPromo(),subtotal))+shipDefault)} Kč</span></div>
-            <div style="margin:20px 0;display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted)">
-              <input type="checkbox" id="terms" required style="accent-color:var(--green);margin-top:3px">
-              <label for="terms">Souhlasím s <a onclick="go('info?t=obchodni-podminky')" style="color:var(--green-glow);cursor:pointer">podmínkami</a>.</label>
+            <div id="sumFree"></div>
+            ${hvCoPromoHtml()}
+            <div class="summary-row total"><span>Celkem<small class="co-sub" id="coTotalSub">vč. dopravy</small></span><span style="text-align:right"><span class="co-total-v" id="sumTotal">${formatPrice(Math.max(0,subtotal-calcDiscount(getAppliedPromo(),subtotal))+shipDefault)} Kč</span><br><span id="coSave"></span></span></div>
+            <div class="co-terms">
+              <input type="checkbox" id="terms" required>
+              <label for="terms">Souhlasím s <a onclick="go('info?t=obchodni-podminky')" style="color:var(--green-glow);cursor:pointer">podmínkami</a>. Od smlouvy můžeš do 14 dnů od převzetí odstoupit i online tlačítkem <a href="odstoupeni" onclick="event.preventDefault();go('odstoupeni')" style="color:var(--green-glow);cursor:pointer">Odstoupit od smlouvy</a> (je v patičce webu).</label>
             </div>
-            <button type="submit" class="btn btn-primary" style="width:100%">Objednat a zaplatit <span class="arrow">→</span></button>
+            <button type="submit" class="btn btn-primary co-pay-btn" id="coPayBtn">Objednat a zaplatit <span class="arrow">→</span></button>
             <div class="sum-verify" id="sumVerify" aria-live="polite"></div>
-          </div>
+            <div class="co-secure">${HV_CK_ICON.lock.replace(/width="20" height="20"/,'width="13" height="13"')} Platba přes zabezpečenou bránu GoPay</div>
+          </div></aside>
         </div>
+        <div class="co-mbar"><div class="t">Celkem<b class="co-total-v" id="coBarTotal"></b></div><button type="button" class="btn btn-primary" id="coBarBtn" onclick="hvCoBarSubmit()">Objednat a zaplatit</button></div>
       </form>
     </main>
     ${renderFooter()}
   `;
 
   try{hvPrefillCheckout()}catch(e){console.warn('Předvyplnění z profilu:',e)}
+  try{hvCoDecorate();hvCoCollapseContact()}catch(e){console.warn('Pokladna v2:',e)}
   _hvCheckoutSrvQuote=null;
   try{hvRefreshCheckoutPrices();recalcCheckoutTotals();hvPrefillCheckoutAddress()}catch(e){console.warn('Cena v pokladně:',e)}
   document.querySelectorAll('.option').forEach(opt=>opt.addEventListener('click',()=>{
@@ -4485,8 +5053,144 @@ function viewCheckout(){
     opt.querySelector('input').checked=true;
     recalcCheckoutTotals();
     toggleZasilkovna();
+    hvCoMarks();
   }));
   toggleZasilkovna();
+  const _f=document.getElementById('checkoutForm');
+  if(_f){_f.addEventListener('input',hvCoMarks);_f.addEventListener('change',hvCoMarks)}
+  hvCoMarks();
+}
+function hvCoItems(cart,products){
+  return cart.map(item=>{const p=products.find(x=>x.id===item.productId);return p?`<div class="co-mini"><span class="ck-img">${getMockHTML(p)}<span class="q">${item.qty}</span></span><div><b>${escapeHtml(p.name)}</b><small>${item.size?'Velikost '+escapeHtml(item.size):escapeHtml(p.categoryLabel||'')}</small></div><span class="p">${formatPrice(p.price*item.qty)} Kč</span></div>`:''}).join('');
+}
+// ikonky/loga u dopravců (Balíkovna má vlastní logo už v textu)
+function hvCoDecorate(){
+  {const t=document.querySelector('.co-top-items');if(t&&t.parentNode.firstElementChild!==t)t.parentNode.prepend(t)} // produkty nad přihlášením
+  // dlaždice: volby do mřížky (na počítači 2 vedle sebe), okna pro výběr pobočky/adresy pod ni
+  ['coSecShip','coSecPay'].forEach(id=>{
+    const sec=document.getElementById(id); if(!sec||sec.querySelector('.co-opts'))return;
+    const opts=[...sec.querySelectorAll(':scope > .option')]; if(!opts.length)return;
+    const grid=document.createElement('div'); grid.className='co-opts';
+    opts[0].before(grid); opts.forEach(o=>grid.appendChild(o));
+    [...sec.querySelectorAll(':scope > [id$="Picker"]')].forEach(p=>grid.after(p));
+  });
+  const pico={card:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>',
+    applepay:'<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>',
+    googlepay:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 12h-8m8 0a8 8 0 1 1-2.3-5.7"/></svg>',
+    transfer:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 22h18M4 11v9M8 11v9M12 11v9M16 11v9M20 11v9M2 11l10-8 10 8z"/></svg>',
+    cod:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>'};
+  document.querySelectorAll('#coSecPay .option[data-pay]').forEach(o=>{
+    const k=o.dataset.pay; if(!pico[k]||o.querySelector('.co-ico'))return;
+    o.querySelector('input').insertAdjacentHTML('afterend',`<span class="co-ico" aria-hidden="true">${pico[k]}</span>`);
+    // loga (Visa, Mastercard, Apple Pay…) pod název – vpravo zůstane jen cena, dlaždice se nezmačká
+    const right=o.querySelector(':scope > div:last-child'), txt=o.querySelector('.option-text');
+    if(right&&txt&&right!==txt&&!txt.querySelector('.co-logos')){
+      const logos=[...right.children].slice(0,-1);
+      if(k==='transfer'){logos.forEach(l=>l.remove())}
+      else if(logos.length){const row=document.createElement('div');row.className='co-logos';logos.forEach(l=>row.appendChild(l));txt.appendChild(row)}
+    }
+  });
+  const HV_ZAS_LOGO='<svg xmlns="http://www.w3.org/2000/svg" viewBox="190 190 900 900" width="44" height="44" role="img" aria-label="Zásilkovna"><path fill="#ba1b02" d="m0 0h1280v1280h-1280z"/><path fill="#fff" d="m655 576.8l-15 7.2-15-7.2-208.9-103.2 99.1-37.8 214.3 104zm209.2-103.2l-74.8 36.3-216.8-96.4 67.5-26z"/><path fill="#fff" d="m648.1 320.8l274.2 105.9-38.5 30.9-243.8-94.4-243.8 94.4-38.5-30.9 274.5-105.9zm242 145.9l45.4-17.4-34.1 281.1-6.9 12.5-240.6 216.3-7.8-49.8 214.3-192.5zm-504.7 276.1l-6.8-12.5-34.1-281 45.4 17.4 29.9 250.4 214.1 192.5-7.6 49.6z"/><path fill="#b4b4b4" d="m795.2 518.7l69.2-42.2-27.2 226.4-195.7 176.1 10.8-272.7 85.8-52.8-5.7 133.7 53.5-37.5z"/><path fill="#dedede" d="m627.7 606.3l10.8 272.5-195.4-175.9-27.5-226.4z"/></svg>';
+  const ico={zasilkovna:HV_ZAS_LOGO,zasilkovna_address:HV_ZAS_LOGO,ppl:HV_CK_ICON.truck,kuryr:HV_CK_ICON.bolt};
+  document.querySelectorAll('#coSecShip .option[data-ship]').forEach(o=>{
+    const k=o.dataset.ship; if(!ico[k]||o.querySelector('.co-ico'))return;
+    const inp=o.querySelector('input'); inp.insertAdjacentHTML('afterend',`<span class="co-ico${/^zasilkovna/.test(k)?' brand':''}" aria-hidden="true">${ico[k]}</span>`);
+  });
+}
+// přihlášený zákazník: kontakt jako jedna kartička (pole se ukážou po „Změnit“)
+function hvCoCollapseContact(){
+  const u=getUser(); const sec=document.getElementById('coSecContact'); if(!u||!sec)return;
+  const v=id=>(document.getElementById(id)||{}).value||'';
+  const ph=document.getElementById('phone');
+  const ok=v('firstName')&&v('lastName')&&/@/.test(v('email'))&&ph&&(ph.dataset.digits||ph.value)&&v('street')&&v('city')&&v('zip');
+  if(!ok)return;
+  const ini=(v('firstName')[0]||'')+(v('lastName')[0]||'');
+  document.getElementById('coWho').innerHTML=`<span class="co-av">${escapeHtml(ini.toUpperCase())}</span><div><b>${escapeHtml(v('firstName')+' '+v('lastName'))}</b><br>${escapeHtml(v('email'))}<br>${escapeHtml(v('street')+', '+v('zip')+' '+v('city'))}</div>`;
+  sec.classList.add('co-collapsed');
+  document.getElementById('coContactEdit').style.display='';
+}
+window.hvCoExpand=function(){const sec=document.getElementById('coSecContact');if(!sec)return;sec.classList.remove('co-collapsed');document.getElementById('coContactEdit').style.display='none';const f=document.getElementById('firstName');if(f)f.focus()};
+// fajfky u hotových sekcí
+function hvCoMarks(){
+  document.querySelectorAll('#checkoutForm .co-card').forEach(sec=>{
+    const num=sec.querySelector('.co-num'); if(!num)return;
+    if(!num.dataset.n)num.dataset.n=num.textContent;
+    let ok=[...sec.querySelectorAll('input,select')].filter(i=>i.offsetParent!==null||sec.classList.contains('co-collapsed')).every(i=>!i.required||i.checkValidity());
+    if(sec.dataset.sec==='contact'){const ph=document.getElementById('phone');ok=ok&&!!(ph&&(ph.dataset.digits||ph.value))}
+    if(sec.dataset.sec==='ship'){
+      const sel=sec.querySelector('.option.selected'); const k=sel&&sel.dataset.ship;
+      if(k==='zasilkovna'){const b=document.getElementById('packetaBranchSelected');ok=ok&&!!(b&&b.style.display&&b.style.display!=='none')}
+      if(k==='balikovna'){const b=document.getElementById('balikovnaBranchSelected');ok=ok&&(!b||!!(b.style.display&&b.style.display!=='none'))}
+      ok=ok&&!!sel;
+    }
+    if(sec.dataset.sec==='pay')ok=!!sec.querySelector('.option.selected');
+    num.classList.toggle('ok',ok); num.textContent=ok?'✓':num.dataset.n;
+  });
+}
+// Slevový kód přímo v pokladně – stránka se nepřekresluje, vyplněné údaje zůstanou
+function hvPromoCheck(code){
+  code=String(code||'').toUpperCase().replace(/[^A-Z0-9]/g,'').trim();
+  if(!code)return {msg:'Zadej slevový kód'};
+  const promo=getPromos().find(p=>p.code===code);
+  if(!promo)return {msg:'Tenhle kód neznáme – zkontroluj ho.'};
+  if(!promo.active)return {msg:'Tento kód už neplatí.'};
+  if(promo.maxUses&&promo.uses>=promo.maxUses)return {msg:'Tento kód je už vyčerpaný.'};
+  const total=cartTotal();
+  if(promo.minAmount&&total<promo.minAmount)return {msg:'Kód platí od '+formatPrice(promo.minAmount)+' Kč. Přidej ještě '+formatPrice(promo.minAmount-total)+' Kč.'};
+  return {ok:true,promo};
+}
+function hvCoPromoHtml(){
+  const ap=getAppliedPromo();
+  return `<div class="co-promo${ap?' on':''}" id="coPromo">
+    <button type="button" class="row" onclick="hvCoPromoOpen()">🏷️ <span>Mám slevový kód</span><span>Přidat</span></button>
+    <div class="frm"><input type="text" id="coPromoIn" placeholder="Zadej slevový kód" autocomplete="off" maxlength="20" aria-label="Slevový kód" onkeydown="if(event.key==='Enter'){event.preventDefault();hvCoPromoApply()}"><button type="button" class="go" onclick="hvCoPromoApply()">Použít</button></div>
+    <div class="msg" id="coPromoMsg" role="alert"></div>
+    <div class="onr">✅ Kód <b id="coPromoCode">${ap?escapeHtml(ap.code):''}</b><span id="coPromoVal">${ap?(ap.type==='percent'?'· −'+ap.value+' %':'· −'+formatPrice(ap.value)+' Kč'):''}</span><button type="button" onclick="hvCoPromoRemove()">Odebrat</button></div>
+  </div>`;
+}
+window.hvCoPromoOpen=function(){const p=document.getElementById('coPromo');if(!p)return;p.classList.add('open');setTimeout(()=>{const i=document.getElementById('coPromoIn');if(i)i.focus()},30)};
+window.hvCoPromoApply=function(){
+  const p=document.getElementById('coPromo'), inp=document.getElementById('coPromoIn'); if(!p||!inp)return;
+  const r=hvPromoCheck(inp.value);
+  if(!r.ok){document.getElementById('coPromoMsg').textContent=r.msg;p.classList.remove('err');void p.offsetWidth;p.classList.add('err');return}
+  setAppliedPromo(r.promo); p.classList.remove('err','open'); p.classList.add('on');
+  document.getElementById('coPromoCode').textContent=r.promo.code;
+  document.getElementById('coPromoVal').textContent=r.promo.type==='percent'?'· −'+r.promo.value+' %':'· −'+formatPrice(r.promo.value)+' Kč';
+  _hvCheckoutSrvQuote=null;
+  try{hvRefreshCheckoutPrices()}catch(e){}
+  const q=recalcCheckoutTotals();
+  showToast(q&&q.discount>0?'✅ Sleva '+formatPrice(q.discount)+' Kč uplatněna':'✅ Kód uplatněn');
+};
+window.hvCoPromoRemove=function(){
+  setAppliedPromo(null); const p=document.getElementById('coPromo'); if(p){p.classList.remove('on','err','open');const i=document.getElementById('coPromoIn');if(i)i.value=''}
+  _hvCheckoutSrvQuote=null; try{hvRefreshCheckoutPrices()}catch(e){} recalcCheckoutTotals();
+};
+// plynulý pruh dopravy zdarma (nepřekreslí se skokem)
+function hvSetFreeBox(el,html){
+  if(!el)return;
+  const old=el.querySelector('.fs-bar i'), w=old?old.style.width:null;
+  el.innerHTML=html;
+  const nw=el.querySelector('.fs-bar i');
+  if(nw&&w!=null&&w!==nw.style.width){const target=nw.style.width;nw.style.width=w;requestAnimationFrame(()=>requestAnimationFrame(()=>{nw.style.width=target}))}
+}
+window.hvCoBarSubmit=function(){
+  const main=document.getElementById('coPayBtn'); const f=document.getElementById('checkoutForm');
+  if(!f||(main&&main.disabled))return;
+  if(!f.reportValidity())return;            // ukáže, co chybí (a posune k tomu)
+  if(f.requestSubmit)f.requestSubmit();else if(main)main.click();
+};
+// text tlačítka podle platby + animace celkové ceny (volá recalcCheckoutTotals)
+function hvCoSetTotal(q){
+  ['sumTotal','coBarTotal','coAccTotal'].forEach(id=>hvAnimPrice(document.getElementById(id),q.total));
+  const pay=(document.querySelector('.option.selected[data-pay]')||{}).dataset; const k=pay&&pay.pay;
+  const sub=document.getElementById('coTotalSub');
+  const ship=(document.querySelector('.option.selected[data-ship] .option-text strong')||{}).textContent||'';
+  if(sub)sub.textContent=(HV_PAY_LABEL[k]||'')+(ship?' · '+ship.trim():'')+(q.shipping&&q.shipping.price===0?' · doprava zdarma':' · vč. dopravy');
+  const tot=formatPrice(q.total)+' Kč';
+  const lab=k==='cod'?'Objednat a zaplatit při převzetí':k==='transfer'?'Objednat a zaplatit převodem':k==='applepay'?'Zaplatit přes Apple Pay':k==='googlepay'?'Zaplatit přes Google Pay':'Zaplatit '+tot;
+  const btn=document.getElementById('coPayBtn');
+  if(btn&&!btn.disabled){btn.innerHTML=`${k==='cod'||k==='transfer'?'':HV_CK_ICON.lock.replace(/width="20" height="20"/,'width="17" height="17"')+' '}${escapeHtml(lab)}`;btn.dataset.l=''}
+  const bb=document.getElementById('coBarBtn'); if(bb)bb.textContent=k==='cod'||k==='transfer'?'Objednat a zaplatit':k==='applepay'?'Apple Pay':k==='googlepay'?'Google Pay':'Zaplatit kartou';
 }
 
 // ===== BALÍKOVNA LOGO (oficiální inline SVG "Balíkovna_E-shopy_RGB", žádné base64) =====
@@ -5613,6 +6317,7 @@ function viewTrackOrder({id,email}={}){
       <!-- Actions -->
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px">
         ${o.status==='delivered'?`<a class="btn btn-outline" onclick="go('complaint?order=${o.id}')">🔄 Reklamovat</a>`:''}
+        ${o.status==='shipped'||o.status==='delivered'?`<a class="btn btn-outline" href="odstoupeni" onclick="event.preventDefault();go('odstoupeni?objednavka=${encodeURIComponent(o.id)}')">↩ Odstoupit od smlouvy</a>`:''}
         <a class="btn btn-primary" onclick="go('home')">Nakupovat dál <span class="arrow">→</span></a>
       </div>
     </main>
@@ -5716,7 +6421,7 @@ function hvRpHtml(){
     </section>
     <section class="rv-help">
       <b>Něco nebylo v pořádku?</b> Napiš to do hodnocení. Spěchá to? Ozvi se nám.
-      <div><a class="btn btn-outline btn-sm" onclick="go('complaint?order=${encodeURIComponent(d.id)}')">Reklamace</a><a class="btn btn-outline btn-sm" href="mailto:${escapeHtml(mail)}">${escapeHtml(mail)}</a></div>
+      <div><a class="btn btn-outline btn-sm" onclick="go('complaint?order=${encodeURIComponent(d.id)}')">Reklamace</a><a class="btn btn-outline btn-sm" href="odstoupeni" onclick="event.preventDefault();go('odstoupeni?objednavka=${encodeURIComponent(d.id)}')">Odstoupit od smlouvy</a><a class="btn btn-outline btn-sm" href="mailto:${escapeHtml(mail)}">${escapeHtml(mail)}</a></div>
     </section>
     <p class="rv-out">${hvRp.optout?'Žádosti o hodnocení ti neposíláme.':`<a onclick="hvRpOptout()">Nechci dostávat žádosti o hodnocení</a>`}</p>`;
 }
@@ -5862,6 +6567,230 @@ window.hvRaSet=async function(id,status){
     _hvRvPubAt=0;
     if(typeof hvAudit==='function')try{hvAudit('reviews',status==='approved'?'Zveřejnil hodnocení':'Změnil hodnocení',r.order_id+' → '+(HV_RV_ST[status]||[status])[0])}catch(e){}
   }catch(e){r.status=prev;hvRaPaint();hvRaBadges();showToast(String(e&&e.message||'Uložení se nepovedlo'),'error')}
+};
+
+// ============== ODSTOUPENÍ OD SMLOUVY (tlačítko, § 1830a OZ – povinné od 1. 1. 2027) ==============
+// Web: /odstoupeni (i z e-mailů: /odstoupeni?objednavka=HV-123456). Krok 1 formulář → krok 2 „Potvrdit odstoupení
+// od smlouvy“ → krok 3 potvrzení (obsah + datum a čas). Server (send-notification, action:withdrawal) uloží
+// prohlášení do tabulky withdrawals, pošle zákazníkovi potvrzení e-mailem a adminům upozornění.
+// Admin: Kvalita → Odstoupení (stav vyřízení + poznámka). SQL: hopi-odstoupeni.sql.
+const HV_WD_ST={new:['Nové','#FF3B30'],goods:['Zboží dorazilo','#FF9500'],refunded:['Peníze vráceny','#34C759'],rejected:['Neoprávněné','#8E8E93']};
+let hvWd={step:1,f:{name:'',email:'',order:'',scope:'all',items:'',reason:'',bank:''},sending:false,err:'',res:null,init:false};
+function hvWdFromSearch(){
+  try{const u=new URLSearchParams(location.search);const o=u.get('objednavka')||u.get('order');
+    if(o){hvWd={step:1,f:Object.assign({},hvWd.f,{order:o.slice(0,40)}),sending:false,err:'',res:null,init:true};
+      history.replaceState(history.state,'',location.pathname+location.hash)}}catch(e){}
+}
+function viewWithdraw(params={}){
+  if(getRoute().path==='odstoupeni'&&location.search)hvWdFromSearch();
+  const q=params.objednavka||params.order;
+  if(q&&q!==hvWd.f.order&&hvWd.step!==3){hvWd.f.order=String(q).slice(0,40);hvWd.step=1}
+  // předvyplnění z účtu zákazníka (jméno, e-mail)
+  if(!hvWd.init){hvWd.init=true;try{
+    const u=getUser();
+    if(u){if(!hvWd.f.email)hvWd.f.email=u.email||'';if(!hvWd.f.name)hvWd.f.name=[u.firstName,u.lastName].filter(Boolean).join(' ')}
+  }catch(e){}}
+  if(!hvWd.f.name||!hvWd.f.email){   // z objednávky uložené v prohlížeči
+    const all=[...getOrders(),...(typeof _acctOrdersAll!=='undefined'&&_acctOrdersAll?_acctOrdersAll:[])];
+    const o=hvWd.f.order&&all.find(x=>String(x.id).toUpperCase()===String(hvWd.f.order).toUpperCase());
+    if(o&&o.customer){if(!hvWd.f.name)hvWd.f.name=[o.customer.firstName,o.customer.lastName].filter(Boolean).join(' ');if(!hvWd.f.email)hvWd.f.email=o.customer.email||''}
+  }
+  document.getElementById('app').innerHTML=`${renderNavbar()}<main class="page page-narrow wd-page" id="wdPage">${hvWdHtml()}</main>${renderFooter()}`;
+}
+function hvWdPaint(focusSel){
+  const el=document.getElementById('wdPage');if(!el)return;
+  el.innerHTML=hvWdHtml();
+  const t=focusSel&&el.querySelector(focusSel);if(t)try{t.focus({preventScroll:true})}catch(e){}
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function hvWdWhen(iso){try{return new Date(iso).toLocaleString('cs-CZ',{timeZone:'Europe/Prague',day:'numeric',month:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'})}catch(e){return iso}}
+function hvWdSummary(f){
+  const row=(k,v)=>`<div class="wd-row"><dt>${k}</dt><dd>${v}</dd></div>`;
+  return `<dl class="wd-sum">
+    ${row('Jméno a příjmení',escapeHtml(f.name))}
+    ${row('E-mail pro potvrzení',escapeHtml(f.email))}
+    ${row('Objednávka',`<span class="wd-mono">${escapeHtml(f.order)}</span>`)}
+    ${row('Rozsah',f.scope==='part'?'Jen část objednávky<br><span class="wd-sub">'+escapeHtml(f.items).replace(/\n/g,'<br>')+'</span>':'Celá objednávka')}
+    ${f.reason?row('Důvod',escapeHtml(f.reason).replace(/\n/g,'<br>')):''}
+    ${f.bank?row('Účet pro vrácení peněz',`<span class="wd-mono">${escapeHtml(f.bank)}</span>`):''}
+  </dl>`;
+}
+function hvWdHtml(){
+  const f=hvWd.f,s=getSettings(),mail=s.email||'eshophopivirtual@gmail.com';
+  const steps=`<ol class="wd-steps" aria-label="Postup">${['Vyplnit','Potvrdit','Hotovo'].map((t,i)=>`<li class="${hvWd.step===i+1?'on':hvWd.step>i+1?'done':''}"${hvWd.step===i+1?' aria-current="step"':''}><span>${i+1}</span>${t}</li>`).join('')}</ol>`;
+  const head=`<div class="breadcrumb"><a href="./" onclick="event.preventDefault();go('home')">Home</a> / <span>Odstoupení od smlouvy</span></div>
+    <h1 class="page-title">Odstoupení od smlouvy</h1>`;
+  if(hvWd.step===3&&hvWd.res){
+    const r=hvWd.res;
+    return `${head}${steps}
+      <div class="wd-done" role="status">
+        <div class="wd-check" aria-hidden="true">✓</div>
+        <h2>Odstoupení jsme přijali</h2>
+        <p>Odesláno <b>${escapeHtml(hvWdWhen(r.at))}</b>${r.id?` · číslo prohlášení <span class="wd-mono">${escapeHtml(String(r.id).slice(0,8).toUpperCase())}</span>`:''}</p>
+        <p class="wd-sub">${r.emailSent?`Potvrzení s obsahem prohlášení jsme poslali na <b>${escapeHtml(f.email)}</b>.`:`Potvrzovací e-mail se nepodařilo odeslat. Odstoupení je ale přijaté – tuhle stránku si prosím ulož nebo vyfoť, a kdyby cokoli, napiš nám na <a href="mailto:${escapeHtml(mail)}">${escapeHtml(mail)}</a>.`}</p>
+      </div>
+      <section class="wd-card"><h2 class="wd-h">Obsah prohlášení</h2>
+        <p class="wd-stmt">Oznamuji, že tímto odstupuji od kupní smlouvy uzavřené s prodávajícím Josef Kugler, IČO 17753953, Medový Újezd 70, 337 01 Medový Újezd${f.scope==='part'?' v rozsahu uvedeném níže':''}.</p>
+        ${hvWdSummary(f)}
+      </section>
+      <section class="wd-card"><h2 class="wd-h">Co teď?</h2>
+        <ol class="wd-next">
+          <li><b>Pošli zboží zpět do 14 dnů</b> na adresu <b>Josef Kugler, Medový Újezd 70, 337 01 Medový Újezd</b>. Do balíku přidej lísteček s číslem objednávky. Náklady na vrácení hradíš ty.</li>
+          <li><b>Peníze vrátíme do 14 dnů</b> od odstoupení stejnou cestou, jakou jsi platil(a). Můžeme počkat, až nám zboží dorazí, nebo nám pošleš potvrzení o jeho odeslání.</li>
+        </ol>
+      </section>
+      <div class="wd-actions"><button type="button" class="btn btn-outline" onclick="window.print()">Vytisknout / uložit PDF</button><a class="btn btn-primary" href="./" onclick="event.preventDefault();hvWdReset();go('home')">Zpět do obchodu</a></div>`;
+  }
+  if(hvWd.step===2){
+    return `${head}${steps}
+      <p class="page-sub">Zkontroluj údaje. Odstoupení odešleš tlačítkem <b>Potvrdit odstoupení od smlouvy</b>.</p>
+      ${hvWd.err?`<div class="wd-err" role="alert">${escapeHtml(hvWd.err)}</div>`:''}
+      <section class="wd-card">
+        <p class="wd-stmt">Oznamuji, že tímto odstupuji od kupní smlouvy uzavřené s prodávajícím Josef Kugler, IČO 17753953, Medový Újezd 70, 337 01 Medový Újezd${f.scope==='part'?' v rozsahu uvedeném níže':''}.</p>
+        ${hvWdSummary(f)}
+      </section>
+      <div class="wd-actions">
+        <button type="button" class="btn btn-outline" onclick="hvWd.step=1;hvWd.err='';hvWdPaint('#wdName')" ${hvWd.sending?'disabled':''}>Upravit</button>
+        <button type="button" class="btn btn-primary wd-confirm" id="wdConfirm" onclick="hvWdSubmit()" ${hvWd.sending?'disabled aria-busy="true"':''}>${hvWd.sending?'Odesílám…':'Potvrdit odstoupení od smlouvy'}</button>
+      </div>`;
+  }
+  return `${head}${steps}
+    <p class="page-sub">Nakoupil(a) jsi u nás a chceš zboží vrátit? Od smlouvy můžeš odstoupit <b>bez udání důvodu do 14 dnů od převzetí</b>. Vyplň formulář – hned potom ti přijde potvrzení e-mailem.</p>
+    ${hvWd.err?`<div class="wd-err" role="alert">${escapeHtml(hvWd.err)}</div>`:''}
+    <form class="wd-card" id="wdForm" novalidate onsubmit="event.preventDefault();hvWdNext()">
+      <div class="form-group"><label class="form-label" for="wdName">Jméno a příjmení</label>
+        <input class="form-input" id="wdName" autocomplete="name" maxlength="120" required value="${escapeHtml(f.name)}" oninput="hvWd.f.name=this.value"></div>
+      <div class="form-group"><label class="form-label" for="wdEmail">E-mail</label>
+        <input class="form-input" id="wdEmail" type="email" inputmode="email" autocomplete="email" maxlength="160" required value="${escapeHtml(f.email)}" oninput="hvWd.f.email=this.value">
+        <div class="form-hint">Pošleme na něj potvrzení o přijetí odstoupení.</div></div>
+      <div class="form-group"><label class="form-label" for="wdOrder">Číslo objednávky</label>
+        <input class="form-input wd-mono" id="wdOrder" autocomplete="off" autocapitalize="characters" maxlength="40" required placeholder="HV-123456" value="${escapeHtml(f.order)}" oninput="hvWd.f.order=this.value">
+        <div class="form-hint">Najdeš ho v potvrzovacím e-mailu objednávky.</div></div>
+      <fieldset class="form-group wd-scope"><legend class="form-label">Od čeho odstupuješ</legend>
+        <label class="wd-opt ${f.scope!=='part'?'on':''}"><input type="radio" name="wdScope" value="all" ${f.scope!=='part'?'checked':''} onchange="hvWd.f.scope='all';hvWdPaint('[name=wdScope]:checked')"><span><b>Celá objednávka</b><small>Vracím všechno zboží</small></span></label>
+        <label class="wd-opt ${f.scope==='part'?'on':''}"><input type="radio" name="wdScope" value="part" ${f.scope==='part'?'checked':''} onchange="hvWd.f.scope='part';hvWdPaint('#wdItems')"><span><b>Jen část</b><small>Vracím jen některé kusy</small></span></label>
+      </fieldset>
+      ${f.scope==='part'?`<div class="form-group"><label class="form-label" for="wdItems">Které zboží vracíš</label>
+        <textarea class="form-textarea" id="wdItems" maxlength="1000" rows="3" required placeholder="např. Mikina HOPI VIRTUAL, velikost L, 1 ks" oninput="hvWd.f.items=this.value">${escapeHtml(f.items)}</textarea></div>`:''}
+      <div class="form-group"><label class="form-label" for="wdBank">Číslo účtu pro vrácení peněz <span class="wd-opt-l">(nepovinné)</span></label>
+        <input class="form-input wd-mono" id="wdBank" autocomplete="off" maxlength="60" placeholder="123456789/0100" value="${escapeHtml(f.bank)}" oninput="hvWd.f.bank=this.value">
+        <div class="form-hint">Jen když jsi platil(a) na dobírku nebo převodem. Platbu kartou vrátíme zpět na kartu.</div></div>
+      <div class="form-group"><label class="form-label" for="wdReason">Důvod <span class="wd-opt-l">(nepovinné)</span></label>
+        <textarea class="form-textarea" id="wdReason" maxlength="1000" rows="2" placeholder="Pomůže nám to zlepšit e-shop, ale vyplňovat ho nemusíš." oninput="hvWd.f.reason=this.value">${escapeHtml(f.reason)}</textarea></div>
+      <p class="wd-note">Je-li zboží vadné, použij radši <a href="./" onclick="event.preventDefault();go('complaint${f.order?'?order='+encodeURIComponent(f.order):''}')">reklamaci</a> – vrátíme ti i poštovné. Tlačítko je dostupné pořád, zákonnou lhůtu 14 dnů ale neprodlužuje. Podrobnosti jsou v <a href="./" onclick="event.preventDefault();go('info?t=obchodni-podminky')">obchodních podmínkách</a> (čl. 7).</p>
+      <button type="submit" class="btn btn-primary wd-next-btn">Pokračovat ke kontrole <span class="arrow">→</span></button>
+    </form>`;
+}
+window.hvWdReset=function(){hvWd={step:1,f:{name:'',email:'',order:'',scope:'all',items:'',reason:'',bank:''},sending:false,err:'',res:null,init:false}};
+window.hvWdNext=function(){
+  const f=hvWd.f,g=id=>document.getElementById(id);
+  ['wdName','wdEmail','wdOrder','wdItems','wdBank','wdReason'].forEach(id=>{const el=g(id);if(el){el.removeAttribute('aria-invalid')}});
+  f.name=String(f.name||'').trim().replace(/\s+/g,' ');f.email=String(f.email||'').trim();f.order=String(f.order||'').trim().toUpperCase().replace(/\s+/g,'');
+  if(/^\d{4,8}$/.test(f.order))f.order='HV-'+f.order;
+  f.items=String(f.items||'').trim();f.reason=String(f.reason||'').trim();f.bank=String(f.bank||'').trim();
+  const bad=(id,msg)=>{hvWd.err=msg;hvWdPaint('#'+id);const el=g(id);if(el)el.setAttribute('aria-invalid','true');return false};
+  if(f.name.length<2)return bad('wdName','Vyplň jméno a příjmení.');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.email))return bad('wdEmail','Vyplň platný e-mail – pošleme na něj potvrzení.');
+  if(!f.order)return bad('wdOrder','Vyplň číslo objednávky.');
+  if(f.scope==='part'&&f.items.length<2)return bad('wdItems','Napiš, které zboží vracíš.');
+  hvWd.err='';hvWd.step=2;hvWdPaint('#wdConfirm');
+};
+window.hvWdSubmit=async function(){
+  if(hvWd.sending)return;
+  hvWd.sending=true;hvWd.err='';hvWdPaint();
+  const f=hvWd.f;
+  try{
+    const res=await fetch(SUPABASE_URL+'/functions/v1/send-notification',{method:'POST',headers:{'Content-Type':'application/json',apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY},
+      body:JSON.stringify({action:'withdrawal',name:f.name,email:f.email,order:f.order,scope:f.scope,items:f.scope==='part'?f.items:'',reason:f.reason,bankAccount:f.bank})});
+    const d=await res.json().catch(()=>({}));
+    if(!res.ok||!d.ok)throw new Error(d.error||'Odeslání se nepovedlo (chyba '+res.status+').');
+    hvWd.res=d;hvWd.step=3;
+  }catch(e){
+    hvWd.err=(e&&e.message&&!/Failed to fetch|NetworkError|Load failed/i.test(e.message)?e.message:'Odeslání se nepovedlo – zkontroluj připojení a zkus to znovu.')+' Kdyby to nešlo, napiš nám na '+(getSettings().email||'eshophopivirtual@gmail.com')+'.';
+  }
+  hvWd.sending=false;hvWdPaint(hvWd.step===3?'.wd-done h2':'#wdConfirm');
+};
+
+// ---------- Admin: Kvalita → Odstoupení ----------
+let hvWa={rows:null,err:'',loading:false,f:'open'};
+const _hvWaNoteT={};
+function hvWaOpen(){return (hvWa.rows||[]).filter(r=>r.status==='new').length}
+async function hvWaLoad(force){
+  if(hvWa.loading||(hvWa.rows&&!force))return;
+  hvWa.loading=true;if(adminView==='withdrawals')hvWaPaint();
+  try{
+    const {data,error}=await supabaseClient.from('withdrawals').select('*').order('created_at',{ascending:false}).limit(1000);
+    if(error)throw error;hvWa.rows=data||[];hvWa.err='';
+  }catch(e){hvWa.err=/withdrawals/.test(String(e&&e.message))?'Chybí tabulka odstoupení – spusť v Supabase soubor hopi-odstoupeni.sql.':String(e&&e.message||e)}
+  hvWa.loading=false;if(adminView==='withdrawals')hvWaPaint();hvWaBadges();
+}
+function hvWaBadges(){
+  const n=hvWaOpen();
+  document.querySelectorAll('.hv-item[onclick*="\'withdrawals\'"],.hv-pill[onclick*="\'withdrawals\'"]').forEach(el=>{let b=el.querySelector('.hv-badge');if(n>0){if(!b){b=document.createElement('span');b.className='hv-badge';el.appendChild(b)}b.textContent=n}else if(b)b.remove()});
+}
+function viewWithdrawalsAdmin(){
+  if(!hvWa.rows&&!hvWa.loading&&!hvWa.err)setTimeout(()=>hvWaLoad(),0);
+  return `<div class="hv-dash cmp rc wa">
+    ${hvPageHead('Odstoupení od smlouvy','Prohlášení odeslaná tlačítkem na webu',`<button class="ovw-btn" onclick="hvWaLoad(true)">${hvIcon('refresh',15)} Načíst znovu</button>`)}
+    <p class="rc-help">Zákazník dostal potvrzení e-mailem hned po odeslání. Do <b>14 dnů od odstoupení</b> mu vrať peníze (stejnou cestou, jakou platil). Můžeš počkat, až zboží dorazí nebo pošle doklad o odeslání.</p>
+    <div id="waBody">${hvWaBodyHtml()}</div>
+  </div>`;
+}
+function hvWaPaint(){const el=document.getElementById('waBody');if(el)el.innerHTML=hvWaBodyHtml()}
+function hvWaDeadline(r){const d=new Date(new Date(r.created_at).getTime()+14*864e5);return d}
+function hvWaBodyHtml(){
+  if(hvWa.err&&!hvWa.rows)return `<div class="hv-panel"><div class="cp-empty rc-err"><b>Odstoupení se nenačetla</b><span>${escapeHtml(hvWa.err)}</span><button class="ovw-btn primary" onclick="hvWa.err='';hvWaLoad(true)">Zkusit znovu</button></div></div>`;
+  const rows=hvWa.rows;
+  if(!rows)return `<div class="rc-load" aria-live="polite"><i></i><span>Načítám odstoupení…</span></div>`;
+  const cnt=s=>rows.filter(r=>r.status===s).length;
+  const open=rows.filter(r=>r.status==='new'||r.status==='goods');
+  const chip=(id,label,n,col)=>`<button type="button" class="rc-chip ${hvWa.f===id?'on':''}" aria-pressed="${hvWa.f===id}" onclick="hvWa.f='${id}';hvWaPaint()"${col?` style="--c:${col}"`:''}>${col?'<i></i>':''}${label}<b>${n}</b></button>`;
+  const vis=rows.filter(r=>hvWa.f==='all'||(hvWa.f==='open'?(r.status==='new'||r.status==='goods'):r.status===hvWa.f));
+  return `
+    <div class="ck-row k4">
+      ${hvKpi('Nová',cnt('new'),cnt('new')?'čeká na tebe':'nic nečeká',cnt('new')?'#C93400':'')}
+      ${hvKpi('Zboží dorazilo',cnt('goods'),'vrať peníze','#B25000')}
+      ${hvKpi('Vyřízeno',cnt('refunded'),'peníze vráceny','#1E7B34')}
+      ${hvKpi('Celkem',rows.length,'za celou dobu')}
+    </div>
+    <div class="rc-bar"><div class="rc-chips">${chip('open','K vyřízení',open.length,HV_WD_ST.new[1])}${chip('refunded','Vyřízené',cnt('refunded'),HV_WD_ST.refunded[1])}${chip('rejected','Neoprávněné',cnt('rejected'),HV_WD_ST.rejected[1])}${chip('all','Vše',rows.length)}</div></div>
+    ${hvWa.loading?`<div class="rc-load sm"><i></i><span>Aktualizuji…</span></div>`:''}
+    <div class="rc-list">${!rows.length?`<div class="hv-panel rc-span"><div class="cp-empty"><b>Zatím žádné odstoupení</b><span>Až zákazník odstoupí přes tlačítko na webu, uvidíš to tady (a přijde ti e-mail, když máš v Notifikacích zapnuté „Odstoupení od smlouvy“).</span></div></div>`
+      :!vis.length?`<div class="hv-panel rc-span"><div class="cp-empty"><b>${hvWa.f==='open'?'Nic nečeká na vyřízení':'Nic tu není'}</b><span>${hvWa.f==='open'?'Všechno máš vyřízené.':'Zkus jiný filtr.'}</span></div></div>`
+      :vis.map(r=>{
+        const st=HV_WD_ST[r.status]||[r.status,'#8E8E93'],id=escapeHtml(r.id);
+        const dl=hvWaDeadline(r),late=(r.status==='new'||r.status==='goods')&&Date.now()>dl.getTime();
+        return `<article class="rc-card wa-card" style="--c:${st[1]}">
+          <div class="rc-top"><div><div class="wa-ord">${escapeHtml(r.order_ref)}</div><div class="wa-name">${escapeHtml(r.name)}</div></div><span class="rc-pill">${escapeHtml(st[0])}</span></div>
+          ${r.order_match?'':`<p class="wa-warn">Číslo objednávky a e-mail nesedí s žádnou objednávkou – ověř to se zákazníkem.</p>`}
+          <dl class="rc-kv">
+            <dt>Odesláno</dt><dd>${escapeHtml(hvWdWhen(r.created_at))}</dd>
+            <dt>Vrátit peníze do</dt><dd${late?' class="wa-late"':''}>${escapeHtml(dl.toLocaleDateString('cs-CZ'))}${late?' · po termínu':''}</dd>
+            <dt>E-mail</dt><dd><a href="mailto:${escapeHtml(r.email)}">${escapeHtml(r.email)}</a>${r.email_sent?'':' <span class="wa-late">· potvrzení neodešlo</span>'}</dd>
+            <dt>Rozsah</dt><dd>${r.scope==='part'?'Část: '+escapeHtml(r.items||'').replace(/\n/g,'<br>'):'Celá objednávka'}</dd>
+            ${r.reason?`<dt>Důvod</dt><dd>${escapeHtml(r.reason).replace(/\n/g,'<br>')}</dd>`:''}
+            ${r.bank_account?`<dt>Účet</dt><dd class="wd-mono">${escapeHtml(r.bank_account)}</dd>`:''}
+            ${r.order_id?`<dt>Objednávka</dt><dd><a onclick="adminOrderId='${escapeHtml(r.order_id)}';viewAdmin()">Otevřít ${escapeHtml(r.order_id)}</a></dd>`:''}
+          </dl>
+          <label class="rc-lbl" for="wa-st-${id}">Stav</label>
+          <div class="rc-selw"><select class="rc-sel" id="wa-st-${id}" onchange="hvWaSet('${id}',{status:this.value})">${Object.entries(HV_WD_ST).map(([k,v])=>`<option value="${k}"${k===r.status?' selected':''}>${v[0]}</option>`).join('')}</select></div>
+          <label class="rc-lbl" for="wa-nt-${id}">Interní poznámka <small>(zákazník ji nevidí)</small></label>
+          <textarea class="rc-ta" id="wa-nt-${id}" maxlength="2000" rows="2" placeholder="např. peníze vráceny 12. 12." oninput="hvWaNote('${id}',this.value)" onchange="hvWaSet('${id}',{note:this.value})">${escapeHtml(r.note||'')}</textarea>
+        </article>`}).join('')}</div>`;
+}
+window.hvWaNote=function(id,v){clearTimeout(_hvWaNoteT[id]);_hvWaNoteT[id]=setTimeout(()=>hvWaSet(id,{note:v},true),1500)};
+window.hvWaSet=async function(id,patch,quiet){
+  const r=(hvWa.rows||[]).find(x=>x.id===id);if(!r)return;
+  if(patch.note!==undefined){clearTimeout(_hvWaNoteT[id]);if((r.note||'')===patch.note)return}
+  const prev=Object.assign({},r);Object.assign(r,patch);
+  if(patch.status){hvWaPaint();hvWaBadges()}
+  try{
+    const u=getAdminUser&&getAdminUser();
+    const {data,error}=await supabaseClient.from('withdrawals').update(Object.assign({},patch,{updated_at:new Date().toISOString(),updated_by:(u&&u.email)||null})).eq('id',id).select('id');
+    if(error)throw error;if(!data||!data.length)throw new Error('Nemáš oprávnění měnit odstoupení.');
+    if(!quiet)showToast(patch.status?'Stav: '+HV_WD_ST[patch.status][0]:'Poznámka uložena');
+    if(patch.status&&typeof hvAudit==='function')try{hvAudit('withdrawals','Změnil stav odstoupení',r.order_ref+' → '+HV_WD_ST[patch.status][0])}catch(e){}
+  }catch(e){Object.assign(r,prev);hvWaPaint();hvWaBadges();showToast(String(e&&e.message||'Uložení se nepovedlo'),'error')}
 };
 
 // ============== ZÁKAZNICKÝ ÚČET (Supabase Auth + tabulka profiles) ==============
@@ -6814,14 +7743,15 @@ function recalcCheckoutTotals(fromServer){
   const q=sq||local;
   const set=(id,v)=>{const el=document.getElementById(id);if(el)el.innerHTML=v};
   set('sumShip',q.shipping.price===0?'Zdarma':formatPrice(q.shipping.price)+' Kč');
-  const codRow=document.getElementById('codRow'); if(codRow)codRow.style.display=q.codFee?'flex':'none';
+  const codRow=document.getElementById('codRow'); if(codRow){const was=codRow.style.display==='flex';codRow.style.display=q.codFee?'flex':'none';if(q.codFee&&!was){codRow.classList.remove('co-row-in');void codRow.offsetWidth;codRow.classList.add('co-row-in')}}
   hvTipUpdateSummary(q.goodsNet);
-  const tipRow=document.getElementById('tipRow'); if(tipRow){tipRow.style.display=q.tip>0?'flex':'none';set('sumTip',formatPrice(q.tip)+' Kč')}
+  const tipRow=document.getElementById('tipRow'); if(tipRow){const was=tipRow.style.display==='flex';tipRow.style.display=q.tip>0?'flex':'none';set('sumTip',formatPrice(q.tip)+' Kč');if(q.tip>0&&!was){tipRow.classList.remove('co-row-in');void tipRow.offsetWidth;tipRow.classList.add('co-row-in')}}
   {const th=document.getElementById('tipThanks'); if(th)th.hidden=!(q.tip>0)}
-  set('sumDiscount',q.discount>0?`<div class="summary-row"><span class="k" style="color:var(--green-glow)">${hvDiscountLabel(q)}</span><span style="color:var(--green-glow)">−${formatPrice(q.discount)} Kč</span></div>`:'');
+  {const el=document.getElementById('sumDiscount');const had=el&&!!el.innerHTML;set('sumDiscount',q.discount>0?`<div class="summary-row${had?'':' co-row-in'}"><span class="k" style="color:var(--green-glow)">${hvDiscountLabel(q)}</span><span style="color:var(--green-glow)">−${formatPrice(q.discount)} Kč</span></div>`:'')}
+  set('coSave',q.discount>0?`<span class="co-save">Ušetříš ${formatPrice(q.discount)} Kč</span>`:'');
   set('sumDiscNote',hvDiscountNote(q)?`<p class="sum-note">${hvDiscountNote(q)}</p>`:'');
-  set('sumFree',hvFreeShipHtml(q,'sm'));
-  set('sumTotal',formatPrice(q.total)+' Kč');
+  hvSetFreeBox(document.getElementById('sumFree'),hvFreeShipHtml(q,'sm'));
+  hvCoSetTotal(q);
   const st=document.getElementById('sumVerify');
   if(st){
     if(sq){st.className='sum-verify ok';st.innerHTML='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Cena ověřená serverem'}
@@ -7162,28 +8092,31 @@ function hvOrderPromo(q){
 }
 
 // ---------- košík: souhrn ----------
-function hvCartSummaryHtml(){
+function hvCartSummaryHtml(v2){
   const q=hvLocalQuote({ship:'zasilkovna',pay:''});
   const ap=getAppliedPromo();
   const u=getUser(); const L=_hvMyLoyalty;
-  return `
-    <div class="summary-row"><span class="k">Mezisoučet</span><span>${formatPrice(q.goods)} Kč</span></div>
-    <div class="promo-box">
+  const PROMO=`    ${v2&&!ap?'<details class="ck-promo"><summary>🏷️ Mám slevový kód<span>Přidat</span></summary>':''}<div class="promo-box">
       ${ap?`<div class="promo-on"><div><div class="promo-k">Aktivní slevový kód</div><div class="promo-v">${escapeHtml(ap.code)} · ${ap.type==='percent'?ap.value+' %':formatPrice(ap.value)+' Kč'} sleva</div></div>
         <button type="button" class="promo-x" onclick="removePromo()">Odstranit</button></div>`
       :`<div class="promo-k">Máš slevový kód?</div>
         <form onsubmit="event.preventDefault();applyPromoCode()" class="promo-form">
-          <input type="text" id="promoInput" placeholder="ZADEJ KÓD" autocomplete="off" maxlength="20" aria-label="Slevový kód">
+          <input type="text" id="promoInput" placeholder="Zadej slevový kód" autocomplete="off" maxlength="20" aria-label="Slevový kód">
           <button type="submit">Uplatnit</button>
         </form>`}
-    </div>
+    </div>${v2&&!ap?'</details>':''}
+`;
+  return `
+    <div class="summary-row"><span class="k">Mezisoučet</span><span>${formatPrice(q.goods)} Kč</span></div>
+    ${v2?'':PROMO}
     ${u&&L&&L.enabled&&L.current&&L.current.percent>0&&q.applied!=='loyalty'&&!(q.promo&&q.promo.valid)?`<p class="sum-note">Máš věrnostní slevu ${escapeHtml(L.current.name)} · ${L.current.percent} %.</p>`:''}
     ${q.discount>0?`<div class="summary-row"><span class="k" style="color:var(--green-glow)">${hvDiscountLabel(q)}</span><span style="color:var(--green-glow)">−${formatPrice(q.discount)} Kč</span></div>`:''}
     ${hvDiscountNote(q)?`<p class="sum-note">${hvDiscountNote(q)}</p>`:''}
     <div class="summary-row"><span class="k">Doprava</span><span>${q.shipping.price===0?'Zdarma':'od '+formatPrice(q.shipping.price)+' Kč'}</span></div>
-    ${hvFreeShipHtml(q)}
+    ${v2?'':hvFreeShipHtml(q)}
     ${!u&&L===null&&getAppSetting('hopi_loyalty',null)&&getAppSetting('hopi_loyalty').enabled?`<p class="sum-note"><a onclick="openAuth('login')">Přihlas se</a> a uplatni věrnostní slevu.</p>`:''}
-    <div class="summary-row total"><span>Celkem</span><span>${formatPrice(q.total)} Kč</span></div>`;
+    ${v2?PROMO:''}
+    <div class="summary-row total"><span>Celkem${v2?'<small class="co-sub">Dopravu vybereš v dalším kroku</small>':''}</span><span${v2?` class="co-total-v" id="ckTot" data-to="${q.total}"`:''}>${formatPrice(q.total)} Kč</span></div>`;
 }
 
 // ============== ZÁKAZNICKÁ ZÓNA ==============
@@ -7203,7 +8136,8 @@ function hvAccOrderCard(o,products,compact){
     <div class="ao-foot"><b>${formatPrice(o.total||0)} Kč</b>
       <span class="ao-act">${o.tracking&&o.tracking.url?`<a class="btn btn-outline btn-sm" href="${escapeHtml(o.tracking.url)}" target="_blank" rel="noopener">Sledovat zásilku</a>`:''}
       <a class="btn btn-outline btn-sm" onclick="go('trackOrder?id=${encodeURIComponent(o.id)}&email=${encodeURIComponent((o.customer&&o.customer.email)||'')}')">Detail</a>
-      ${o.status==='delivered'?`<a class="btn btn-outline btn-sm" onclick="go('complaint?order=${encodeURIComponent(o.id)}')">Reklamovat</a>`:''}</span></div>
+      ${o.status==='delivered'?`<a class="btn btn-outline btn-sm" onclick="go('complaint?order=${encodeURIComponent(o.id)}')">Reklamovat</a>`:''}
+      ${o.status==='shipped'||o.status==='delivered'?`<a class="btn btn-outline btn-sm" href="odstoupeni" onclick="event.preventDefault();go('odstoupeni?objednavka=${encodeURIComponent(o.id)}')">Odstoupit od smlouvy</a>`:''}</span></div>
   </div>`;
 }
 function hvLoyaltyCard(L){
@@ -7614,8 +8548,8 @@ window.hvSaveFreeShip=async function(){
 };
 
 // ============== ADMIN: NOTIFIKACE A PŘÍJEMCI ==============
-const HV_NOTIF_EVENTS={new_registration:'Nová registrace zákazníka',new_order:'Nová objednávka',order_paid:'Zaplacená objednávka',ready_to_pack:'Objednávka k zabalení',payment_failed:'Neúspěšná platba',join_driver:'Přihláška řidiče',join_company:'Žádost o spolupráci'};
-const HV_NOTIF_LOG_LABEL=Object.assign({},HV_NOTIF_EVENTS,{telegram:'Telegram · nová objednávka',test:'Test',customer_new:'Zákazník · Děkujeme za objednávku',customer_accepted:'Zákazník · Přijato',customer_processing:'Zákazník · Balíme',customer_shipped:'Zákazník · Odesláno',customer_delivered:'Zákazník · Doručeno',customer_cancelled:'Zákazník · Zrušeno'});
+const HV_NOTIF_EVENTS={new_registration:'Nová registrace zákazníka',new_order:'Nová objednávka',order_paid:'Zaplacená objednávka',ready_to_pack:'Objednávka k zabalení',payment_failed:'Neúspěšná platba',join_driver:'Přihláška řidiče',join_company:'Žádost o spolupráci',withdrawal:'Odstoupení od smlouvy'};
+const HV_NOTIF_LOG_LABEL=Object.assign({},HV_NOTIF_EVENTS,{telegram:'Telegram · nová objednávka',test:'Test',customer_new:'Zákazník · Děkujeme za objednávku',customer_accepted:'Zákazník · Přijato',customer_processing:'Zákazník · Balíme',customer_shipped:'Zákazník · Odesláno',customer_delivered:'Zákazník · Doručeno',customer_cancelled:'Zákazník · Zrušeno',customer_withdrawal:'Zákazník · Potvrzení odstoupení'});
 // Srozumitelný důvod chyby (Resend vrací anglicky)
 function hvNotifErrCz(e){e=String(e||'');if(/verify a domain|only send testing emails/i.test(e))return 'Resend zatím posílá jen na e-mail, se kterým jsi zakládal účet Resend. Ostatním příjemcům to půjde po ověření domény (Resend → Domains).';if(/send-admin-notification.*není nasazená/.test(e))return e+'. Telegram proto neodešel.';return e}
 let _hvRcp=null,_hvRcpErr='',_hvNLog=null,_hvNLogErr='';
@@ -7654,7 +8588,7 @@ function viewNotificationsAdmin(){
       ${_hvNLogErr?`<div class="cp-empty"><b>Log se nepodařilo načíst</b><span>${escapeHtml(_hvNLogErr)}</span></div>`:_hvNLog===null?'<div class="cp-empty"><span><span class="hv-spin"></span> Načítám…</span></div>':_hvNLog.length?`<div class="nt-log">${_hvNLog.map(l=>`
         <div class="nt-lr"><span class="nt-t">${fmt(l.created_at)}</span><span class="nt-w"><b>${escapeHtml(HV_NOTIF_LOG_LABEL[l.event]||l.event)}${l.event!=='test'&&l.event!=='new_registration'?' · '+escapeHtml(l.ref):''}</b><small>${escapeHtml(l.recipient_email)}${l.attempts>1?' · '+l.attempts+'. pokus':''}${l.error?' · '+escapeHtml(hvNotifErrCz(l.error)):''}</small></span>
           <span>${(()=>{const x=l.status==='scheduled'?(new Date(l.send_at||0)>new Date()?['Naplánováno · '+fmt(l.send_at),'#007AFF']:['Odesláno','#34C759']):(st[l.status]||[l.status,'#8E8E93']);return odPill(x[0],x[1])})()}</span>
-          <span>${l.status==='failed'&&l.event!=='test'&&l.event!=='telegram'&&!/^join_/.test(l.event)?`<button class="ovw-btn sm" onclick="hvNotifRetry(${l.id},this)">Zkusit znovu</button>`:''}</span></div>`).join('')}</div>`:'<div class="cp-empty"><b>Zatím nic neodešlo</b><span>Pošli si testovací e-mail z úpravy příjemce.</span></div>'}
+          <span>${l.status==='failed'&&l.event!=='test'&&l.event!=='telegram'&&l.event!=='withdrawal'&&!/^join_/.test(l.event)?`<button class="ovw-btn sm" onclick="hvNotifRetry(${l.id},this)">Zkusit znovu</button>`:''}</span></div>`).join('')}</div>`:'<div class="cp-empty"><b>Zatím nic neodešlo</b><span>Pošli si testovací e-mail z úpravy příjemce.</span></div>'}
     </div>
   </div>`;
 }
@@ -7667,7 +8601,7 @@ window.hvRcpOpen=function(id){
     <div class="cf"><label for="rcEmail">E-mail</label><input type="email" id="rcEmail" value="${escapeHtml(r.email)}" inputmode="email" placeholder="např. balic@seznam.cz" oninput="this.classList.remove('gpc-bad');document.getElementById('rcEmailErr').hidden=true"><div class="gpc-err" id="rcEmailErr" hidden></div></div>
     <div class="cf"><label>Co mu chodí</label>
       <div class="nt-presets">${preset('Administrátor',['new_registration','new_order','order_paid','payment_failed','join_driver','join_company'])}${preset('Balič',['ready_to_pack'])}</div>
-      <div class="pm-list">${Object.entries(HV_NOTIF_EVENTS).map(([k,l])=>`<label class="pm-row sm"><span class="pm-txt"><b>${l}</b><small>${{new_registration:'jen interně – nový zákaznický účet',new_order:'každá nová objednávka',order_paid:'platba kartou nebo označený převod',ready_to_pack:'zaplacená objednávka nebo dobírka – můžeš balit',payment_failed:'zákazník platbu nedokončil',join_driver:'nový zájemce z formuláře Nábor řidičů',join_company:'jiná virtuální firma chce spolupracovat'}[k]}</small></span><input type="checkbox" class="hv-cbsw nt-evc" role="switch" value="${k}" ${r.events.includes(k)?'checked':''} aria-label="${l}"></label>`).join('')}</div></div>
+      <div class="pm-list">${Object.entries(HV_NOTIF_EVENTS).map(([k,l])=>`<label class="pm-row sm"><span class="pm-txt"><b>${l}</b><small>${{new_registration:'jen interně – nový zákaznický účet',new_order:'každá nová objednávka',order_paid:'platba kartou nebo označený převod',ready_to_pack:'zaplacená objednávka nebo dobírka – můžeš balit',payment_failed:'zákazník platbu nedokončil',join_driver:'nový zájemce z formuláře Nábor řidičů',join_company:'jiná virtuální firma chce spolupracovat',withdrawal:'zákazník odstoupil přes tlačítko na webu'}[k]}</small></span><input type="checkbox" class="hv-cbsw nt-evc" role="switch" value="${k}" ${r.events.includes(k)?'checked':''} aria-label="${l}"></label>`).join('')}</div></div>
     <label class="pm-row sm"><span class="pm-txt"><b>Aktivní</b><small>vypnutému nic nechodí</small></span><input type="checkbox" class="hv-cbsw" role="switch" id="rcActive" ${r.active?'checked':''} aria-label="Aktivní"></label>
     <div id="rcMsg"></div>
     <p class="hv-note">Příjemce nepotřebuje účet v adminu. Odkaz v e-mailu otevře objednávku až po přihlášení.</p>`,
@@ -7766,10 +8700,10 @@ function viewComplaint({order:orderId}={}){
               <input type="radio" name="reason" value="defect">
               <div><strong>🔧 Vada materiálu / výroby</strong><small>Švy, barva, potisk atd.</small></div>
             </label>
-            <label class="complaint-reason">
-              <input type="radio" name="reason" value="return">
-              <div><strong>↩️ Odstoupení od smlouvy</strong><small>Vrácení do 14 dnů bez udání důvodu</small></div>
-            </label>
+            <a class="complaint-reason" href="odstoupeni" onclick="event.preventDefault();go('odstoupeni${orderId?'?objednavka='+encodeURIComponent(orderId):''}')" style="text-decoration:none">
+              <span style="font-size:18px" aria-hidden="true">↩️</span>
+              <div><strong>Odstoupení od smlouvy</strong><small>Vrácení do 14 dnů bez udání důvodu – vyřídíš online tlačítkem →</small></div>
+            </a>
             <label class="complaint-reason">
               <input type="radio" name="reason" value="other">
               <div><strong>❓ Jiný důvod</strong><small>Popíšu níže</small></div>
@@ -8225,7 +9159,7 @@ function viewInfo({t='doprava'}={}){
       </ul>
       <h2 style="font-family:'Archivo Black',sans-serif;font-size:20px;margin-bottom:14px;margin-top:24px;text-transform:uppercase">Jak na to?</h2>
       <ol style="padding-left:24px;line-height:2">
-        <li>Napiš nám e-mail na <a href="mailto:eshophopivirtual@gmail.com" style="color:var(--green-glow)">eshophopivirtual@gmail.com</a> s číslem objednávky a sdělením, že odstupuješ od smlouvy. Můžeš použít <a onclick="go('info?t=odstoupeni')" style="color:var(--green-glow);cursor:pointer">vzorový formulář</a>.</li>
+        <li>Klikni na <a href="odstoupeni" onclick="event.preventDefault();go('odstoupeni')" style="color:var(--green-glow);cursor:pointer;font-weight:700">Odstoupit od smlouvy</a> (najdeš ho i v patičce webu, ve svém účtu a v e-mailu o odeslání), vyplň formulář a potvrď. Potvrzení ti hned přijde e-mailem. Můžeš nám také napsat na <a href="mailto:eshophopivirtual@gmail.com" style="color:var(--green-glow)">eshophopivirtual@gmail.com</a> – třeba podle <a onclick="go('info?t=odstoupeni')" style="color:var(--green-glow);cursor:pointer">vzorového formuláře</a>.</li>
         <li>Do <strong style="color:#fff">14 dnů</strong> od odstoupení zašli zboží zpět na vlastní náklady.</li>
         <li>Peníze (včetně dopravy v nejlevnější nabízené výši a spropitného) ti vrátíme do <strong style="color:#fff">14 dnů</strong> od odstoupení – stejnou cestou, jakou jsi platil(a). Můžeme počkat, až nám zboží dorazí nebo nám pošleš potvrzení o jeho odeslání.</li>
       </ol>
@@ -8319,7 +9253,8 @@ function viewInfo({t='doprava'}={}){
 
       <h2 style="font-family:'Archivo Black',sans-serif;font-size:18px;margin-bottom:10px;margin-top:22px;text-transform:uppercase">7. Odstoupení od smlouvy</h2>
       <p>Kupující – spotřebitel – má právo odstoupit od kupní smlouvy <strong style="color:#fff">bez udání důvodu do 14 dnů od převzetí zboží</strong>. Když objednávka obsahuje více kusů dodaných zvlášť, běží lhůta od převzetí poslední dodávky.</p>
-      <p style="margin-top:10px">Odstoupit lze jakýmkoli jednoznačným prohlášením, zejména e-mailem na <a href="mailto:eshophopivirtual@gmail.com" style="color:var(--green-glow)">eshophopivirtual@gmail.com</a> nebo dopisem na adresu sídla. Kupující může použít <a onclick="go('info?t=odstoupeni')" style="color:var(--green-glow);cursor:pointer">vzorový formulář pro odstoupení</a>, není to však povinné. Lhůta je zachována, když kupující prohlášení odešle před jejím uplynutím.</p>
+      <p style="margin-top:10px">Odstoupit lze <strong style="color:#fff">online tlačítkem „Odstoupit od smlouvy“</strong>, které je trvale dostupné v patičce webu (adresa <a href="odstoupeni" onclick="event.preventDefault();go('odstoupeni')" style="color:var(--green-glow);cursor:pointer">eshophopivirtual.com/odstoupeni</a>), v zákaznickém účtu u objednávky a v e-mailu o odeslání zboží. Kupující vyplní své jméno, číslo objednávky a e-mail a odstoupení potvrdí tlačítkem „Potvrdit odstoupení od smlouvy“. Prodávající mu bez zbytečného odkladu zašle e-mailem potvrzení o přijetí s obsahem prohlášení a datem a časem jeho odeslání. Dostupnost tlačítka neprodlužuje lhůtu pro odstoupení.</p>
+      <p style="margin-top:10px">Odstoupit lze také jakýmkoli jiným jednoznačným prohlášením, zejména e-mailem na <a href="mailto:eshophopivirtual@gmail.com" style="color:var(--green-glow)">eshophopivirtual@gmail.com</a> nebo dopisem na adresu sídla. Kupující může použít <a onclick="go('info?t=odstoupeni')" style="color:var(--green-glow);cursor:pointer">vzorový formulář pro odstoupení</a>, není to však povinné. Lhůta je zachována, když kupující prohlášení odešle před jejím uplynutím.</p>
       <p style="margin-top:10px">Kupující zašle zboží zpět na adresu sídla prodávajícího (případně po dohodě jiným způsobem) <strong style="color:#fff">do 14 dnů od odstoupení</strong>. Náklady na vrácení zboží nese kupující.</p>
       <p style="margin-top:10px">Prodávající vrátí kupujícímu <strong style="color:#fff">všechny přijaté platby</strong>, včetně nákladů na dodání a spropitného, <strong style="color:#fff">do 14 dnů od odstoupení</strong>, a to stejným způsobem, jakým je přijal, pokud se nedohodnou jinak. Když si kupující zvolil dražší než nejlevnější nabízený způsob dodání, vrací se náklady na dodání ve výši nejlevnějšího nabízeného způsobu. Prodávající nemusí peníze vrátit dříve, než mu kupující zboží předá nebo prokáže, že jej odeslal.</p>
       <p style="margin-top:10px">Kupující odpovídá za snížení hodnoty zboží, které vzniklo nakládáním se zbožím jinak, než je nutné k seznámení se s jeho povahou a vlastnostmi (zboží lze vyzkoušet jako v kamenném obchodě, ale ne nosit, prát nebo poškodit). Nárok na náhradu takového snížení hodnoty může prodávající započíst proti vracené částce.</p>
@@ -8346,11 +9281,12 @@ function viewInfo({t='doprava'}={}){
       <p>Vztahy mezi prodávajícím a kupujícím se řídí právním řádem České republiky; tím nejsou dotčena práva, která spotřebiteli dávají kogentní předpisy státu jeho bydliště.</p>
       <p style="margin-top:10px">Prodávající není vázán žádnými kodexy chování ve smyslu § 1826 odst. 1 písm. e) občanského zákoníku.</p>
       <p style="margin-top:10px">Kupní smlouva je archivována prodávajícím v elektronické podobě a není přístupná třetím osobám. Kupující dostane potvrzení objednávky e-mailem.</p>
-      <p style="margin-top:10px">Prodávající může obchodní podmínky měnit. Pro objednávku platí znění účinné v den jejího odeslání. Předchozí znění (platné od 20. 5. 2026) zašleme na vyžádání.</p>
-      <p style="margin-top:24px;color:var(--muted);font-size:13px">Josef Kugler · Platné od 1. 11. 2026</p>
+      <p style="margin-top:10px">Prodávající může obchodní podmínky měnit. Pro objednávku platí znění účinné v den jejího odeslání. Předchozí znění (platné od 1. 11. 2026 a od 20. 5. 2026) zašleme na vyžádání.</p>
+      <p style="margin-top:24px;color:var(--muted);font-size:13px">Josef Kugler · Platné od 1. 1. 2027 (doplněno online tlačítko pro odstoupení od smlouvy, čl. 7)</p>
     `},
     'odstoupeni':{title:'Formulář pro odstoupení od smlouvy',html:`
-      <p>Formulář vyplň a pošli nám ho jen v případě, že chceš odstoupit od smlouvy. Stačí ho zkopírovat do e-mailu – nemusíš nic tisknout ani podepisovat.</p>
+      <div style="background:rgba(0,200,83,.08);border:1px solid rgba(0,200,83,.35);border-radius:16px;padding:16px 18px;margin:0 0 18px;line-height:1.6"><strong style="color:#fff">Nejrychleji online:</strong> klikni na <a class="btn btn-primary btn-sm" href="odstoupeni" onclick="event.preventDefault();go('odstoupeni')" style="margin:6px 0 2px">Odstoupit od smlouvy</a><br><span style="font-size:13px;color:var(--muted)">Vyplníš jméno, číslo objednávky a e-mail, potvrdíš a hned ti přijde potvrzení.</span></div>
+      <p>Formulář níže vyplň a pošli nám ho jen v případě, že chceš odstoupit od smlouvy jinak než online tlačítkem. Stačí ho zkopírovat do e-mailu – nemusíš nic tisknout ani podepisovat.</p>
       <div style="background:var(--card);border:1px solid var(--border);padding:20px 22px;margin:18px 0;line-height:1.9;font-size:15px">
         <strong style="color:#fff">Oznámení o odstoupení od smlouvy</strong><br><br>
         <strong style="color:#fff">Adresát:</strong> Josef Kugler, IČO 17753953, Medový Újezd 70, 337 01 Medový Újezd, e-mail: eshophopivirtual@gmail.com<br><br>
@@ -8537,6 +9473,7 @@ let adminOrderId=null;
 // ============== ADMIN NAVIGACE (skupiny podle vzoru: Přehled → Provoz → Statistiky → … → Správa) ==============
 const HV_I={
   refresh:'<path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/>',
+  undo:'<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>',
   search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
   edit:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
   upload:'<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/>',
@@ -8578,6 +9515,7 @@ function hvAllNav(){
   const orders=getOrders();
   const newCount=orders.filter(o=>(o.status||'new')==='new').length;
   const complaintsPending=(typeof getComplaints==='function'?getComplaints():[]).filter(c=>c.status==='pending').length;
+  if(!hvWa.rows&&!hvWa.loading&&!hvWa.err&&getAdminUser()&&!window._hvWaAuto){window._hvWaAuto=1;setTimeout(()=>{try{if(hvAllowed('withdrawals'))hvWaLoad()}catch(e){}},400)}
   if(!hvRa.rows&&!hvRa.loading&&!hvRa.err&&getAdminUser()&&!window._hvRaAuto){window._hvRaAuto=1;setTimeout(()=>{try{if(hvAllowed('reviews'))hvRaLoad()}catch(e){}},300)}
   return [
     {id:'overview',label:'Přehled',icon:'grid',bg:'#007AFF',view:'overview'},
@@ -8602,6 +9540,7 @@ function hvAllNav(){
     {id:'kvalita',label:'Kvalita',icon:'star',bg:'#FFCC00',fill:true,children:[
       {view:'complaints',label:'Reklamace',icon:'alert',bg:'#FF3B30',badge:complaintsPending},
       {view:'reviews',label:'Hodnocení',icon:'star',bg:'#FF9F0A',fill:true,badge:hvRaPending()},
+      {view:'withdrawals',label:'Odstoupení',icon:'undo',bg:'#5856D6',badge:hvWaOpen()},
     ]},
     {id:'recruit',label:'Přihlášky',icon:'inbox',bg:'#34C759',view:'recruit',badge:hvRcNewCount('ridic')+hvRcNewCount('firma')},
     {id:'sprava',label:'Správa',icon:'gear',bg:'#8E8E93',children:[
@@ -8722,6 +9661,13 @@ const HV_ADMIN_CSS=`
 .ra .rv-st i.on{color:#FF9F0A}
 .em-delay{flex-shrink:0;height:40px;padding:0 34px 0 12px;border-radius:12px;border:1px solid rgba(60,60,67,.18);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%233a3a3c' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;font:600 15px/1 -apple-system,BlinkMacSystemFont,"Inter",sans-serif;color:#1c1c1e;-webkit-appearance:none;appearance:none;cursor:pointer}
 .em-delay:focus{outline:3px solid rgba(0,122,255,.35);outline-offset:1px}
+/* ---------- Odstoupení (admin) ---------- */
+.wa-ord{font-family:"SF Mono",ui-monospace,Menlo,monospace;font-size:20px;font-weight:800;color:#1c1c1e;letter-spacing:.02em}
+.wa-name{margin-top:4px;font-size:15px;color:rgba(60,60,67,.75)}
+.wa-warn{margin:0 0 12px;background:#FFF4E5;color:#8a4b00;border-radius:12px;padding:10px 12px;font-size:14px}
+.wa-late{color:#C93400;font-weight:700}
+.wa .wd-mono{font-family:"SF Mono",ui-monospace,Menlo,monospace}
+.wa-card .rc-kv dd a{cursor:pointer}
 /* ---------- Přihlášky (nábor) ---------- */
 .rc-tabs{display:inline-flex;background:rgba(118,118,128,.12);border-radius:999px;padding:3px;gap:2px;margin:0 0 14px}
 .rc-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:110px;height:40px;padding:0 18px;border:0;border-radius:999px;background:transparent;font:600 15px/1 -apple-system,BlinkMacSystemFont,"Inter",sans-serif;color:rgba(60,60,67,.8);cursor:pointer;touch-action:manipulation}
@@ -10014,6 +10960,7 @@ function viewProductsAdmin(){
         <div class="ovw-title"><h2>Všechny produkty</h2><span>${products.length}</span></div>
         <div class="ovw-actions">
           <button class="ovw-btn" onclick="go('home')">${hvIcon('external',16)} Otevřít web</button>
+          ${hvPhotosToOptimize()?`<button class="ovw-btn" id="hvOptBtn" onclick="hvOptimizePhotos()" title="Zmenší fotky produktů a převede je na WebP – e-shop se na mobilu načte rychleji">⚡ Optimalizovat fotky (${hvPhotosToOptimize()})</button>`:''}
           <button class="ovw-btn primary" onclick="openProductModal()">+ Přidat produkt</button>
         </div>
       </div>
@@ -10473,7 +11420,7 @@ const HV_ANN_CSS=`
 .hva-x{position:absolute;top:18px;right:18px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.55);color:#000;display:flex;align-items:center;justify-content:center;cursor:pointer;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 .hva-actions{display:flex;flex-direction:column;gap:8px}
 .hva-cta,.hva-close{height:52px;border-radius:999px;border:0;font-size:16px;font-weight:700;font-family:inherit;cursor:pointer;transition:transform .2s cubic-bezier(.32,.72,0,1)}
-.hva-cta{background:#008A3F;color:#fff;box-shadow:0 6px 18px rgba(0,138,63,.35)}
+.hva-cta{background:#007a37;color:#fff;box-shadow:0 6px 18px rgba(0,138,63,.35)}
 .hva-close{background:rgba(118,118,128,.16);color:#000}
 .hva-cta:active,.hva-close:active,.hva-x:active{transform:scale(.97)}
 .hva-cta:focus-visible,.hva-close:focus-visible,.hva-x:focus-visible{outline:2px solid #008A3F;outline-offset:2px}
@@ -10515,24 +11462,39 @@ function hvAnnMatches(a,path){
   return true;
 }
 function hvAnnSeenKey(a){return 'hopi_ann_'+a.id+'_'+(a.updatedAt||0)}
+// Okno se neukáže hned při otevření (zdržovalo by první dojem a měření rychlosti),
+// ale až zákazník posune stránku, nebo po 6 sekundách.
+function hvAnnSchedule(fn){
+  let done=false,t=0;
+  const fire=()=>{if(done)return;done=true;clearTimeout(t);window.removeEventListener('scroll',onScroll);fn()};
+  const onScroll=()=>{if((window.scrollY||0)>Math.min(400,window.innerHeight*0.5))setTimeout(fire,600)};
+  window.addEventListener('scroll',onScroll,{passive:true});
+  t=setTimeout(fire,6000);
+}
+const HV_ANN_SKIP=['admin','admin-login','success','payment-cancelled','gopay-return','gopay-done','odstoupeni'];
 function hvMaybeShowAnnouncement(path){
-  if(['admin','admin-login','success','payment-cancelled','gopay-return','gopay-done'].includes(path))return;
-  if(document.getElementById('hvAnnRoot'))return;
+  if(HV_ANN_SKIP.includes(path))return;
+  if(document.getElementById('hvAnnRoot')||window._hvAnnPending)return;
   const now=Date.now();
   const list=getAnnouncements().filter(a=>hvAnnState(a,now)[0]==='Aktivní'&&a.title&&hvAnnMatches(a,path))
     .sort((x,y)=>(y.updatedAt||0)-(x.updatedAt||0));
+  const seenOf=(a,key)=>{try{
+      if(a.freq==='once')return !!localStorage.getItem(key);
+      if(a.freq==='always')return !!window._hvAnnShownThisLoad[key];
+      return !!sessionStorage.getItem(key);
+    }catch(e){return !!window._hvAnnShownThisLoad[key]}};
   for(const a of list){
     const key=hvAnnSeenKey(a);
-    let seen=false;
-    try{
-      if(a.freq==='once')seen=!!localStorage.getItem(key);
-      else if(a.freq==='always')seen=!!window._hvAnnShownThisLoad[key];
-      else seen=!!sessionStorage.getItem(key);
-    }catch(e){seen=!!window._hvAnnShownThisLoad[key]}
-    if(seen)continue;
-    try{ if(a.freq==='once')localStorage.setItem(key,'1'); else if(a.freq!=='always')sessionStorage.setItem(key,'1'); }catch(e){}
-    window._hvAnnShownThisLoad[key]=1;
-    setTimeout(()=>{ if(getRoute().path===path&&!document.body.classList.contains('admin-body'))hvAnnOpen(a,false) },700);
+    if(seenOf(a,key))continue;
+    window._hvAnnPending=true;
+    hvAnnSchedule(()=>{
+      window._hvAnnPending=false;
+      const cur=getRoute().path;
+      if(document.getElementById('hvAnnRoot')||document.body.classList.contains('admin-body')||HV_ANN_SKIP.includes(cur)||!hvAnnMatches(a,cur)||seenOf(a,key))return;
+      try{ if(a.freq==='once')localStorage.setItem(key,'1'); else if(a.freq!=='always')sessionStorage.setItem(key,'1'); }catch(e){}
+      window._hvAnnShownThisLoad[key]=1;
+      hvAnnOpen(a,false);
+    });
     return;
   }
 }
@@ -10809,6 +11771,7 @@ function viewAdmin(){
           adminView==='emails'?viewEmailsAdmin():
           adminView==='complaints'?viewComplaintsAdmin():
           adminView==='reviews'?viewReviewsAdmin():
+          adminView==='withdrawals'?viewWithdrawalsAdmin():
           adminView==='invoices'?viewInvoicesAdmin():
           adminView==='finance'||adminView==='stats'||adminView==='sales'?viewSales():
           adminView==='traffic'?viewTraffic():
@@ -12019,13 +12982,9 @@ window.uploadPartnerLogo=async function(e,i){
   if(!f)return;
   showToast('Nahrávám logo…');
   try{
-    const ext=f.name.split('.').pop()||'png';
-    const path='partners/'+Date.now()+'_'+Math.random().toString(36).slice(2)+'.'+ext;
-    const{data,error}=await supabaseClient.storage.from('product-images').upload(path,f,{contentType:f.type,upsert:false});
-    if(error)throw error;
-    const{data:urlData}=supabaseClient.storage.from('product-images').getPublicUrl(path);
+    const up=await hvUploadImage(f,'partners',{max:600,quality:0.9});
     const partners=getAppSetting('hopi_partners',[]);
-    if(partners[i])partners[i].logoUrl=urlData.publicUrl;
+    if(partners[i])partners[i].logoUrl=up.url;
     _appSettingsCache['hopi_partners']=partners;
     renderPartnersList();
     showToast('Logo nahráno');
@@ -13394,7 +14353,7 @@ function hvTrack(path,params){
 // ---------- Návštěvnost: sekce v adminu ----------
 let hvTraffic={p:'month',from:'',to:'',cmp:false,metric:'visitors',sel:null};
 const _hvTrafCache={};
-const HV_TF_PAGES={home:'Úvodní stránka','spoluprace/ridic':'Spolupráce – nábor řidičů','spoluprace/firma':'Spolupráce – firmy',product:'Detail produktu',cart:'Košík',checkout:'Pokladna',success:'Děkujeme (po objednávce)','gopay-done':'Děkujeme (po platbě)','payment-cancelled':'Platba zrušena',track:'Sledování zásilky',trackOrder:'Stav objednávky',login:'Přihlášení',register:'Registrace',account:'Můj účet',info:'Informace (doprava, podmínky…)',complaint:'Reklamace',objednavka:'Hodnocení objednávky',jine:'Ostatní'};
+const HV_TF_PAGES={home:'Úvodní stránka','spoluprace/ridic':'Spolupráce – nábor řidičů','spoluprace/firma':'Spolupráce – firmy',product:'Detail produktu',cart:'Košík',checkout:'Pokladna',success:'Děkujeme (po objednávce)','gopay-done':'Děkujeme (po platbě)','payment-cancelled':'Platba zrušena',track:'Sledování zásilky',trackOrder:'Stav objednávky',login:'Přihlášení',register:'Registrace',account:'Můj účet',info:'Informace (doprava, podmínky…)',complaint:'Reklamace',objednavka:'Hodnocení objednávky',odstoupeni:'Odstoupení od smlouvy',jine:'Ostatní'};
 const HV_TF_DEV={mobil:'📱 Mobil',tablet:'📲 Tablet',pocitac:'💻 Počítač'};
 function hvTfKey(f,t){return f.toISOString()+'|'+t.toISOString()}
 async function hvTfLoad(f,t){
@@ -16505,7 +17464,7 @@ window.handleModalPhoto=async function(e){
   if(!files.length)return;
   const grid=document.getElementById('mGalleryGrid');
   for(const f of files){
-    if(f.size>5*1024*1024){showToast('Max 5 MB / fotka','error');continue;}
+    if(f.size>25*1024*1024){showToast('Max 25 MB / fotka','error');continue;}
     // Zobrazit loading placeholder
     const loadId='mgload_'+Date.now()+'_'+Math.random().toString(36).slice(2);
     const placeholder=document.createElement('div');
@@ -16516,12 +17475,9 @@ window.handleModalPhoto=async function(e){
     const addBtn=grid.querySelector('.mgallery-add');
     if(addBtn)grid.insertBefore(placeholder,addBtn);
     try{
-      const ext=f.name.split('.').pop()||'jpg';
-      const path=`products/${Date.now()}_${Math.random().toString(36).slice(2)}.${ext}`;
-      const{data,error}=await supabaseClient.storage.from('product-images').upload(path,f,{contentType:f.type,upsert:false});
-      if(error)throw error;
-      const{data:urlData}=supabaseClient.storage.from('product-images').getPublicUrl(path);
-      modalImages.push(urlData.publicUrl);
+      placeholder.innerHTML='<div class="mgallery-uploading">Zmenšuji…</div>';
+      const up=await hvUploadImage(f,'products');
+      modalImages.push(up.url);
       modalPhoto=modalImages[0]; // zpětná kompatibilita
     }catch(err){
       showToast('Chyba nahrávání: '+err.message,'error');
@@ -16685,11 +17641,19 @@ window.saveUpsellSettings=async function(){
 <script type="text/javascript">
 var _smartsupp = _smartsupp || {};
 _smartsupp.key = 'e027244dd22243d5c95d11a4be11d3b20bcf677b';
+// Chat se načte až po prvním pohybu/dotyku/scrollu, nejpozději po 8 s (stránka se tak načte rychleji).
 window.smartsupp||(function(d) {
   var s,c,o=smartsupp=function(){ o._.push(arguments)};o._=[];
-  s=d.getElementsByTagName('script')[0];c=d.createElement('script');
-  c.type='text/javascript';c.charset='utf-8';c.async=true;
-  c.src='https://www.smartsuppchat.com/loader.js?';s.parentNode.insertBefore(c,s);
+  var started=false,ev=['scroll','pointerdown','touchstart','keydown','mousemove'];
+  function load(){
+    if(started)return;started=true;
+    ev.forEach(function(e){window.removeEventListener(e,load,{passive:true})});
+    s=d.getElementsByTagName('script')[0];c=d.createElement('script');
+    c.type='text/javascript';c.charset='utf-8';c.async=true;
+    c.src='https://www.smartsuppchat.com/loader.js?';s.parentNode.insertBefore(c,s);
+  }
+  ev.forEach(function(e){window.addEventListener(e,load,{passive:true})});
+  setTimeout(load,8000);
 })(document);
 </script>
 <noscript>Powered by <a href="https://www.smartsupp.com" target="_blank">Smartsupp</a></noscript>

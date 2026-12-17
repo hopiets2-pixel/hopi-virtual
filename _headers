@@ -1,0 +1,11 @@
+# Netlify – jak dlouho si prohlížeč smí pamatovat soubory (rychlejší opakovaná návštěva)
+# Loga a ikony: 7 dní. Když logo vyměníš, nahraj ho pod NOVÝM názvem (nebo počkej týden).
+/*.webp
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/*.png
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/*.jpg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+# Adresy funkcí (např. návrat z platby) nemají být ve vyhledávání
+/functions/*
+  X-Robots-Tag: noindex
