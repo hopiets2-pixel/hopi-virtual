@@ -223,7 +223,10 @@ export function productPage(html: string, p: Product, reviews: Review[] = [], sh
   return inject(html, headTags({ title, desc, url, img: ims[0] || SITE + "/logo-hero.png", type: "product", ld: [siteLd(shop), ld, crumbs] }), body);
 }
 
-const COOP: Record<string, { title: string; desc: string; h1: string; text: string }> = {
+const COOP: Record<string, { title: string; desc: string; h1: string; text: string; crumb?: string }> = {
+  "/odstoupeni": { title: "Odstoupení od smlouvy online | HOPI VIRTUAL", desc: "Vrať zboží z e-shopu HOPI VIRTUAL do 14 dnů bez udání důvodu. Vyplň online formulář pro odstoupení od smlouvy a potvrzení ti přijde e-mailem.",
+    h1: "Odstoupení od smlouvy", crumb: "Odstoupení od smlouvy",
+    text: "Zboží z e-shopu HOPI VIRTUAL můžeš vrátit do 14 dnů od převzetí bez udání důvodu. Na této stránce vyplníš jméno, e-mail a číslo objednávky, odešleš prohlášení a potvrzení ti přijde e-mailem. Zboží musí být nepoužité, náklady na zpáteční dopravu hradí zákazník a peníze vrátíme do 14 dnů od odstoupení." },
   "/spoluprace/ridic": { title: "Nábor řidičů do virtuální firmy HOPI VIRTUAL (ETS2)", desc: "Jezdi s námi konvoje v Euro Truck Simulator 2. Vyplň přihlášku do HOPI VIRTUAL – pravidla, výhody a jak to u nás chodí.",
     h1: "Nábor řidičů do HOPI VIRTUAL", text: "Hledáme řidiče do virtuální kamionové firmy HOPI VIRTUAL v Euro Truck Simulator 2. Jezdíme společné konvoje a eventy. Přihlášku vyplníš přímo na této stránce." },
   "/spoluprace/firma": { title: "Spolupráce s virtuálními firmami | HOPI VIRTUAL", desc: "Máte virtuální kamionovou firmu? Pojeďme spolu – společné konvoje, vzájemná propagace a eventy s HOPI VIRTUAL.",
@@ -232,7 +235,7 @@ const COOP: Record<string, { title: string; desc: string; h1: string; text: stri
 export function coopPage(html: string, path: string, shop: Shop = {}) {
   const c = COOP[path]; const url = SITE + path;
   const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "HOPI VIRTUAL", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: c.h1, item: url }] };
-  const body = `${STATIC_CSS}<main class="seo-static"><p><a href="/">HOPI VIRTUAL</a> / Spolupráce</p><h1>${esc(c.h1)}</h1><p>${esc(c.text)}</p><p><a href="/">Zpět do e-shopu</a></p></main>`;
+  const body = `${STATIC_CSS}<main class="seo-static"><p><a href="/">HOPI VIRTUAL</a> / ${esc(c.crumb || "Spolupráce")}</p><h1>${esc(c.h1)}</h1><p>${esc(c.text)}</p><p><a href="/">Zpět do e-shopu</a></p></main>`;
   return inject(html, headTags({ title: c.title, desc: c.desc, url, img: SITE + "/logo-hero.png", type: "website", ld: [siteLd(shop), crumbs] }), body);
 }
 // /llms.txt – stručný přehled webu pro AI asistenty (ChatGPT, Claude, Perplexity…)
@@ -257,7 +260,7 @@ export function llmsTxt(products: Product[], shop: Shop = {}) {
 export function sitemapXml(products: Product[]) {
   const u = (loc: string, extra = "") => `<url><loc>${esc(loc)}</loc>${extra}</url>`;
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n` +
-    [u(SITE + "/"), u(SITE + "/spoluprace/ridic"), u(SITE + "/spoluprace/firma"),
+    [u(SITE + "/"), u(SITE + "/spoluprace/ridic"), u(SITE + "/spoluprace/firma"), u(SITE + "/odstoupeni"),
       ...products.map((p) => u(SITE + productPath(p), images(p).slice(0, 5).map((i) => `<image:image><image:loc>${esc(i)}</image:loc></image:image>`).join("")))].join("\n") +
     "\n</urlset>\n";
 }
@@ -328,4 +331,4 @@ export default async function handler(req: Request, context: Ctx): Promise<Respo
   }
 }
 
-export const config = { path: ["/", "/produkt/*", "/sitemap.xml", "/llms.txt", "/spoluprace/*"] };
+export const config = { path: ["/", "/produkt/*", "/sitemap.xml", "/llms.txt", "/spoluprace/*", "/odstoupeni"] };
