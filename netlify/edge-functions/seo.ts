@@ -170,13 +170,15 @@ export function siteLd(shop: Shop = {}) {
   const st = shop.settings || {}, so = shop.social || {};
   const sameAs = Object.values(so).map((v: any) => v && v.enabled !== false && typeof v.url === "string" ? v.url.trim() : "").filter((u) => /^https?:\/\//i.test(u));
   const email = String(st.email || "eshophopivirtual@gmail.com"), phone = String(st.phone || "").trim();
+  const name = String(st.shopName || "HOPI VIRTUAL").trim() || "HOPI VIRTUAL";
+  const bl = st.brand && typeof st.brand.logo === "string" && /^https:\/\//i.test(st.brand.logo.trim()) ? st.brand.logo.trim() : SITE + "/logo-hero.png";
   return {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": ["Organization", "OnlineStore"], "@id": SITE + "/#org", name: "HOPI VIRTUAL", url: SITE + "/", logo: SITE + "/logo-hero.png", image: SITE + "/logo-hero.png",
+      { "@type": ["Organization", "OnlineStore"], "@id": SITE + "/#org", name, url: SITE + "/", logo: bl, image: bl,
         description: ABOUT, email, ...(phone ? { telephone: phone } : {}), areaServed: ["CZ", "SK"], ...(sameAs.length ? { sameAs } : {}),
         contactPoint: { "@type": "ContactPoint", contactType: "customer support", email, ...(phone ? { telephone: phone } : {}), availableLanguage: ["cs", "sk"] } },
-      { "@type": "WebSite", "@id": SITE + "/#web", name: "HOPI VIRTUAL", url: SITE + "/", inLanguage: "cs", publisher: { "@id": SITE + "/#org" } },
+      { "@type": "WebSite", "@id": SITE + "/#web", name, url: SITE + "/", inLanguage: "cs", publisher: { "@id": SITE + "/#org" } },
     ],
   };
 }
