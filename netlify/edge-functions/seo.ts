@@ -12,8 +12,8 @@
 const SB = "https://jaktgczqpwxhxxtqfvam.supabase.co";
 const KEY = "sb_publishable_JZ14aScZgNNtFIxqMunKAg_3waSj_dU"; // veřejný klíč (stejný jako v index.html)
 const SITE = "https://eshophopivirtual.com";
-const DESC = "Oficiální merch HOPI VIRTUAL – trička, kšiltovky a doplňky virtuální kamionové firmy z ETS2. Prémiové materiály a rychlé doručení po ČR a SR.";
-const HOME_TITLE = "HOPI VIRTUAL merch – trička, kšiltovky a doplňky | e-shop";
+const DESC = "Oficiální e-shop virtuální kamionové firmy HOPI VIRTUAL z Euro Truck Simulatoru 2. Trička, kšiltovky a doplňky s logem HOPI, rychlé doručení po ČR i SR.";
+const HOME_TITLE = "HOPI VIRTUAL – oficiální e-shop | trička a kšiltovky z ETS2";
 
 // Časté otázky – STEJNÝ seznam je v index.html (HV_FAQ). Test hlídá shodu.
 export const FAQ: { q: string; a: string }[] = [
@@ -178,7 +178,7 @@ export function siteLd(shop: Shop = {}) {
       { "@type": ["Organization", "OnlineStore"], "@id": SITE + "/#org", name, url: SITE + "/", logo: bl, image: bl,
         description: ABOUT, email, ...(phone ? { telephone: phone } : {}), areaServed: ["CZ", "SK"], ...(sameAs.length ? { sameAs } : {}),
         contactPoint: { "@type": "ContactPoint", contactType: "customer support", email, ...(phone ? { telephone: phone } : {}), availableLanguage: ["cs", "sk"] } },
-      { "@type": "WebSite", "@id": SITE + "/#web", name, url: SITE + "/", inLanguage: "cs", publisher: { "@id": SITE + "/#org" } },
+      { "@type": "WebSite", "@id": SITE + "/#web", name, alternateName: [name + " e-shop", name + " merch", "eshophopivirtual.com"], url: SITE + "/", inLanguage: "cs", publisher: { "@id": SITE + "/#org" } },
     ],
   };
 }
@@ -199,7 +199,7 @@ const STATIC_CSS = `<style>.seo-static{max-width:980px;margin:0 auto;padding:120
 export function homePage(html: string, products: Product[], shop: Shop = {}) {
   const items = products.map((p) =>
     `<li><a href="${esc(productPath(p))}">${esc(p.name)}<span>${price(p.price)} Kč${stockCount(p) === 0 ? " · vyprodáno" : ""}</span></a></li>`).join("");
-  const body = `${STATIC_CSS}<main class="seo-static"><h1>HOPI VIRTUAL merch – trička, kšiltovky a doplňky</h1><p>${esc(DESC)}</p>${items ? `<h2>Produkty</h2><ul>${items}</ul>` : ""}<section><h2>O HOPI VIRTUAL</h2><p>${esc(ABOUT)}</p></section><section><h2>Doprava, platba a vrácení</h2>${factsHtml(shop)}</section>${faqHtml()}<p><a href="/spoluprace/ridic">Nábor řidičů</a> · <a href="/spoluprace/firma">Spolupráce s firmami</a> · <a href="/odstoupeni">Odstoupit od smlouvy</a></p></main>`;
+  const body = `${STATIC_CSS}<main class="seo-static"><h1>HOPI VIRTUAL – oficiální e-shop virtuální kamionové firmy z ETS2</h1><p>${esc(DESC)}</p>${items ? `<h2>Produkty</h2><ul>${items}</ul>` : ""}<section><h2>O HOPI VIRTUAL</h2><p>${esc(ABOUT)}</p></section><section><h2>Doprava, platba a vrácení</h2>${factsHtml(shop)}</section>${faqHtml()}<p><a href="/spoluprace/ridic">Nábor řidičů</a> · <a href="/spoluprace/firma">Spolupráce s firmami</a> · <a href="/odstoupeni">Odstoupit od smlouvy</a></p></main>`;
   const list = products.length ? [{ "@context": "https://schema.org", "@type": "ItemList", itemListElement: products.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: SITE + productPath(p), name: String(p.name ?? "") })) }] : [];
   return inject(html, headTags({ title: HOME_TITLE, desc: DESC, url: SITE + "/", img: SITE + "/logo-hero.png", type: "website", ld: [siteLd(shop), ...list, faqLd()] }), body);
 }
@@ -230,7 +230,7 @@ const COOP: Record<string, { title: string; desc: string; h1: string; text: stri
     h1: "Odstoupení od smlouvy", crumb: "Odstoupení od smlouvy",
     text: "Zboží z e-shopu HOPI VIRTUAL můžeš vrátit do 14 dnů od převzetí bez udání důvodu. Na této stránce vyplníš jméno, e-mail a číslo objednávky, odešleš prohlášení a potvrzení ti přijde e-mailem. Zboží musí být nepoužité, náklady na zpáteční dopravu hradí zákazník a peníze vrátíme do 14 dnů od odstoupení." },
   "/spoluprace/ridic": { title: "Nábor řidičů do virtuální firmy HOPI VIRTUAL (ETS2)", desc: "Jezdi s námi konvoje v Euro Truck Simulator 2. Vyplň přihlášku do HOPI VIRTUAL – pravidla, výhody a jak to u nás chodí.",
-    h1: "Nábor řidičů do HOPI VIRTUAL", text: "Hledáme řidiče do virtuální kamionové firmy HOPI VIRTUAL v Euro Truck Simulator 2. Jezdíme společné konvoje a eventy. Přihlášku vyplníš přímo na této stránce." },
+    h1: "Nábor řidičů do HOPI VIRTUAL", text: "Hledáme aktivní hráče do virtuální kamionové firmy HOPI VIRTUAL v Euro Truck Simulator 2. Jezdíme společné konvoje a eventy. Přihlášku vyplníš přímo na této stránce." },
   "/spoluprace/firma": { title: "Spolupráce s virtuálními firmami | HOPI VIRTUAL", desc: "Máte virtuální kamionovou firmu? Pojeďme spolu – společné konvoje, vzájemná propagace a eventy s HOPI VIRTUAL.",
     h1: "Spolupráce s virtuálními firmami", text: "Máte virtuální kamionovou firmu v ETS2? Nabízíme společné konvoje, vzájemnou propagaci a eventy. Žádost o spolupráci vyplníte na této stránce." },
 };
