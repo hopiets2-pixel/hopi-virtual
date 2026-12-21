@@ -197,8 +197,11 @@ footer{background:#000;padding:80px 40px 110px;border-top:1px solid var(--border
 .partners-bar-inner{max-width:1400px;margin:0 auto}
 .partners-bar h5,.partners-bar h2{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);letter-spacing:0.15em;text-transform:uppercase;text-align:center;margin-bottom:36px}
 .partners-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:60px}
-.partners-logos a{display:flex;align-items:center;justify-content:center;opacity:0.6;transition:opacity .2s,filter .2s;filter:grayscale(1)}
-.partners-logos a:hover{opacity:1;filter:grayscale(0)}
+.partners-logos a{display:flex;align-items:center;justify-content:center;transition:transform .3s cubic-bezier(.32,.72,0,1);touch-action:manipulation}
+.partners-logos a:hover{transform:translateY(-3px)}
+.partners-logos a:active{transform:scale(.97)}
+.partners-logos a:focus-visible{outline:2px solid var(--green-glow);outline-offset:6px}
+@media (prefers-reduced-motion:reduce){.partners-logos a,.partners-logos a:hover{transition:none;transform:none}}
 .partners-logos img{height:110px;max-width:280px;object-fit:contain;display:block}
 .footer-bottom{padding-top:30px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
 .footer-bottom p{color:var(--muted);font-size:13px;font-family:'JetBrains Mono',monospace}
@@ -355,6 +358,124 @@ h2.section-title{font-family:'Archivo Black',sans-serif;font-size:clamp(40px,5vw
 .br-det>summary{padding:12px 14px;cursor:pointer;font-weight:600;display:flex;justify-content:space-between;align-items:center}
 .lb-preview{margin:-14px 0 18px;padding:8px 12px;border-radius:10px;background:rgba(255,200,0,.12);color:#ffd666;font-size:13px}
 .lb-preview a{color:#fff;text-decoration:underline;cursor:pointer}
+.ucz-hero{margin:4px 0 14px;padding:18px 20px;border-radius:10px;background:linear-gradient(135deg,#008a3f,#0a5c2f);color:#fff}
+.ucz-hero small{display:block;font-size:13px;opacity:.85}.ucz-hero b{display:block;font-size:34px;font-weight:800;letter-spacing:-.02em;margin:2px 0;font-variant-numeric:tabular-nums}.ucz-hero span{font-size:13.5px;opacity:.9}
+.ucz-hero,.ucz-box,#hvSheet .hv-note{flex-shrink:0}
+.ucz-box{background:#fff;border-radius:10px;margin-bottom:12px;overflow:hidden;border:1px solid rgba(60,60,67,.1)}
+.ucz-t{font-size:12.5px;color:#6e6e73;text-transform:uppercase;letter-spacing:.05em;padding:12px 16px 4px}
+.ucz-r{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:46px;padding:0 16px;border-bottom:1px solid rgba(60,60,67,.1);font-size:15px}
+.ucz-r:last-child{border-bottom:0}.ucz-r b{font-variant-numeric:tabular-nums;text-align:right}.ucz-r.warn b{color:#c25e00}
+/* ===== Admin okna ve stylu A (decentní zaoblení): produkt, slevový kód, náhled e-mailu ===== */
+.aw-bg{--p:1;background:rgba(0,0,0,calc(.28*var(--p)));-webkit-backdrop-filter:blur(calc(8px*var(--p)));backdrop-filter:blur(calc(8px*var(--p)));z-index:5000}
+.aw-bg.show{animation:awBgIn .32s cubic-bezier(.32,.72,0,1)}
+@keyframes awBgIn{from{background-color:rgba(0,0,0,0);-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0)}}
+/* zavírání: stejnou cestou zpět, pozadí se odmlží */
+.aw-bg.aw-out{display:flex!important;pointer-events:none;animation:awBgOut .26s cubic-bezier(.32,.72,0,1) forwards}
+@keyframes awBgOut{to{background-color:rgba(0,0,0,0);-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0)}}
+.aw-bg.aw-out .aw{animation:none;transition:transform .26s cubic-bezier(.32,.72,0,1),opacity .2s ease;transform:translateY(16px) scale(.985);opacity:0}
+.aw-grab{display:none}
+.aw-h,.aw-grab{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.aw{width:min(580px,100%);max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);display:flex;flex-direction:column;background:#f2f2f7;border-radius:12px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.3);color:#000;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;animation:awIn .28s cubic-bezier(.2,.8,.2,1)}
+@keyframes awIn{from{opacity:0;transform:translateY(16px) scale(.985)}}
+.aw-h{display:grid;grid-template-columns:100px 1fr 100px;align-items:center;padding:8px 12px;background:rgba(249,249,251,.94);border-bottom:1px solid rgba(60,60,67,.12)}
+.aw-h h3{margin:0;text-align:center;font:600 17px -apple-system,BlinkMacSystemFont,Inter,sans-serif;letter-spacing:0;text-transform:none;color:#000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.aw-lnk{height:44px;padding:0 10px;touch-action:manipulation;border:0;background:none;color:#008a3f;font:500 16px -apple-system,BlinkMacSystemFont,Inter,sans-serif;cursor:pointer;text-align:left;border-radius:6px}
+.aw-lnk.b{font-weight:700;text-align:right}
+.aw-lnk:hover{background:rgba(0,138,63,.08)}
+.aw-lnk:disabled{opacity:.4}
+.aw-lnk:active,.aw-st button:active,.aw-photos .mgallery-add:active{transform:scale(.97);transition:transform .1s ease-out}
+.aw-danger:active{background:#ffecec}
+.aw :focus-visible{outline:2px solid #008a3f;outline-offset:2px}
+.aw-row input:focus-visible,.aw-row select:focus-visible,.aw-row textarea:focus-visible{outline:0}
+.aw-b{padding:18px 20px 26px;overflow-y:auto;display:flex;flex-direction:column;gap:22px;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.aw-b>*{flex-shrink:0}
+.aw-sec>small{display:block;font-size:12.5px;color:#6e6e73;text-transform:uppercase;letter-spacing:.05em;margin:0 0 7px 16px;font-weight:500}
+.aw-foot{font-size:13px;color:#6e6e73;margin:7px 16px 0;line-height:1.4}
+.aw-grp{background:#fff;border-radius:10px;overflow:hidden}
+.aw-row{display:flex;align-items:center;gap:12px;min-height:50px;padding:0 16px;border:0;border-bottom:1px solid rgba(60,60,67,.12);margin:0;background:#fff;width:100%;cursor:text;font:15.5px -apple-system,BlinkMacSystemFont,Inter,sans-serif;color:#000;text-transform:none;letter-spacing:0}
+.aw-grp>.aw-row:last-child,.aw-grp>div:last-child>.aw-row{border-bottom:0}
+.aw-row>span{flex:0 0 auto;white-space:nowrap;font-size:15.5px;color:#000;font-family:inherit;letter-spacing:0;text-transform:none}
+.aw-row input,.aw-row select{flex:1;min-width:0;height:46px;border:0!important;background:transparent!important;text-align:right;font:15.5px -apple-system,BlinkMacSystemFont,Inter,sans-serif!important;color:#000;padding:0!important;margin:0!important;box-shadow:none!important;outline:0;border-radius:0}
+.aw-row select{-webkit-appearance:none;appearance:none;padding-right:18px!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23c7c7cc' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='m9 6 6 6-6 6'/%3E%3C/svg%3E") right center no-repeat!important;cursor:pointer;text-align-last:right}
+.aw-row input::placeholder{color:#c7c7cc}
+.aw-row input[type=number]{-moz-appearance:textfield}.aw-row input::-webkit-outer-spin-button,.aw-row input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.aw-row input:focus{color:#008a3f}
+.aw-row em{font-style:normal;color:#8e8e93;font-size:15px}
+.aw-row.col{flex-direction:column;align-items:stretch;padding:13px 16px;gap:6px}
+.aw-row.col>span{font-size:13px;color:#6e6e73}
+.aw-row textarea{border:0!important;background:transparent!important;padding:0!important;margin:0!important;font:15.5px/1.45 -apple-system,BlinkMacSystemFont,Inter,sans-serif!important;resize:vertical;min-height:84px;color:#000;outline:0;box-shadow:none!important;width:100%}
+.aw-row:focus-within{background:#fbfffc}
+.aw-danger{justify-content:center;color:#d70015;font-weight:600;font-size:16px;cursor:pointer;border-radius:0}
+.aw-danger:hover{background:#fff5f5}
+.aw-photos{display:flex!important;flex-wrap:wrap;gap:10px;padding:14px 16px;margin:0!important;grid-template-columns:none!important}
+.aw-photos .mgallery-item{width:108px;height:108px;border-radius:8px;border:0;background:#f5f5f7;flex:0 0 auto}
+.aw-photos .mgallery-item-del{top:6px;right:6px;width:24px;height:24px;line-height:24px;background:rgba(0,0,0,.55);font-size:15px}
+.aw-main{position:absolute;left:6px;bottom:6px;font-size:11px;font-weight:700;background:rgba(0,0,0,.62);color:#fff;border-radius:4px;padding:2px 6px}
+.aw-photos .mgallery-add{width:108px;height:108px;aspect-ratio:auto;border-radius:8px;border:1.5px dashed #c7c7cc;background:#fff;color:#008a3f;font:600 13px -apple-system,BlinkMacSystemFont,Inter,sans-serif;flex:0 0 auto}
+.aw-photos .mgallery-add:hover{background:#f5fbf7;border-color:#008a3f}
+.aw-photos .mgallery-add-icon{font-size:26px;font-weight:400;line-height:1;color:#008a3f}
+.aw-photos .mgallery-uploading{display:grid;place-items:center;height:100%;font-size:12px;color:#6e6e73}
+.aw-margin{display:flex;gap:12px;padding:14px 16px;background:linear-gradient(180deg,#f0faf3,#e6f6eb)}
+.aw-margin>div{flex:1;min-width:0}
+.aw-margin b{display:block;font-size:19px;font-weight:700;letter-spacing:-.01em;color:#000}
+.aw-margin small{font-size:12px;color:#3a6b4b}
+.aw-margin .g b{color:#008a3f}.aw-margin .r b{color:#d70015}
+.aw-m-empty{font-size:13px;color:#3a6b4b}
+.aw-sz{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;padding:14px 16px}
+.aw-szc{border-radius:8px;background:#f2f2f7;padding:8px 6px 9px;text-align:center}
+.aw-szc b{display:block;font-size:14px;margin-bottom:4px}
+.aw-st{display:flex;align-items:center;justify-content:center;gap:4px}
+.aw-st button{width:28px;height:28px;border-radius:6px;border:0;background:#fff;color:#008a3f;font-weight:700;font-size:16px;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.1);padding:0}
+.aw-st input{width:40px;height:28px;border:0;background:transparent;text-align:center;font:600 15px -apple-system,BlinkMacSystemFont,Inter,sans-serif;color:#000;padding:0;-moz-appearance:textfield}
+.aw-st input::-webkit-outer-spin-button,.aw-st input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.aw-szc{transition:background-color .25s ease}.aw-szc input{transition:color .25s ease}
+.aw-szc.out{background:#fff0f0}.aw-szc.out input{color:#d70015}
+/* živá čísla: změněná hodnota se jemně „dopíše“ */
+.aw-margin b,.aw-st input{will-change:auto}
+.tick{animation:awTick .24s cubic-bezier(.32,.72,0,1)}
+@keyframes awTick{from{opacity:.35;transform:translateY(4px);filter:blur(1.5px)}}
+.aw-margin{transition:background .3s ease}
+.aw-seg{display:flex;background:rgba(118,118,128,.12);border-radius:8px;padding:2px;margin:14px 16px}
+.aw-seg button{flex:1;height:32px;padding:0 12px;white-space:nowrap;border:0;background:transparent;border-radius:6px;font:600 13.5px -apple-system,BlinkMacSystemFont,Inter,sans-serif;color:#000;cursor:pointer}
+.aw-seg button.on{background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.12)}
+.aw-seg button:active{opacity:.6}
+/* posuvná pilulka segmentu (2 volby) */
+@supports selector(:has(a)){
+  .aw-seg{position:relative;isolation:isolate}
+  .aw-seg button{position:relative;min-width:0;overflow:hidden;text-overflow:ellipsis;transition:opacity .15s}
+  .aw-seg button.on{background:transparent;box-shadow:none}
+  .aw-seg::before{content:"";position:absolute;z-index:-1;top:2px;bottom:2px;left:2px;width:calc(50% - 2px);border-radius:6px;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04);transition:transform .34s cubic-bezier(.32,.72,0,1)}
+  .aw-seg:has(>button:nth-of-type(2).on)::before{transform:translateX(100%)}
+}
+.aw-code{padding:18px 20px;text-align:center;color:#fff;background:linear-gradient(135deg,#008a3f,#0a5c2f);border-radius:10px}
+.aw-code small{display:block;font-size:11.5px;letter-spacing:.14em;opacity:.8;font-weight:700}
+.aw-code b{display:block;font:800 28px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;margin:4px 0;word-break:break-all}
+.aw-code span{font-size:14px;opacity:.92}
+.aw-check{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 16px;border-bottom:1px solid rgba(60,60,67,.12);font-size:15px;cursor:pointer}
+.aw-check:last-child{border-bottom:0}
+.aw-check input{width:20px;height:20px;accent-color:#008a3f;flex:0 0 auto}
+.aw-check img{width:32px;height:32px;border-radius:6px;object-fit:cover;background:#f2f2f7}
+.aw-mail{flex:1;min-height:0;background:#fff;border:0;width:100%}
+@media (max-width:640px){
+  .aw-b{padding:16px 16px 24px}
+  .aw-bg,.modal-backdrop.aw-bg{padding:0;align-items:flex-end}
+  .aw{width:100%;max-height:calc(100dvh - 24px);border-radius:12px 12px 0 0}
+  .aw-b{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+  .aw-h{grid-template-columns:80px 1fr 80px;touch-action:none}
+  .aw{animation:awUp .38s cubic-bezier(.32,.72,0,1)}
+  .aw-bg.aw-out .aw{transform:translateY(100%);opacity:1}
+  .aw-grab{display:flex;justify-content:center;padding:6px 0 0;background:rgba(249,249,251,.94);touch-action:none;cursor:grab}
+  .aw-grab i{width:36px;height:5px;border-radius:3px;background:rgba(60,60,67,.3)}
+  .aw-grab+.aw-h{padding-top:2px}
+}
+@keyframes awUp{from{transform:translateY(100%)}}
+@media (prefers-reduced-motion:reduce){
+  .aw,.aw-bg.show{animation:hvFade .2s ease}
+  .aw-bg.aw-out .aw{transform:none!important;transition:opacity .16s ease}
+  .aw-seg::before,.aw-szc,.aw-szc input{transition:none}
+  .tick{animation:none}
+}
 .product-badge{position:absolute;top:12px;left:12px;background:var(--green-btn);color:#fff;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;padding:5px 10px;letter-spacing:0.1em;text-transform:uppercase;z-index:2}
 .product-info{padding:20px}
 .product-category{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--green-glow);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px}
@@ -1155,6 +1276,60 @@ body.ac-lock{overflow:hidden}
   .ac-modal .form-row-2{grid-template-columns:1fr 1fr;gap:10px}
 }
 @media (prefers-reduced-motion:reduce){.ac-bg,.ac-modal,.ac-box::after{transition:none}.ac-spin{animation-duration:1.6s}}
+
+/* ===== přihlášení / registrace zákazníka – varianta D (sklo, decentní zaoblení) ===== */
+.ac-modal{max-width:440px;background:rgba(16,22,18,.92);border:1px solid rgba(255,255,255,.09);border-top:1px solid rgba(255,255,255,.09);border-radius:10px;padding:0 30px 26px;
+  box-shadow:0 40px 90px -30px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.06);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.ac-modal::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:3px;border-radius:10px 10px 0 0;background:linear-gradient(90deg,var(--lb-accent-dark,#007a37),#3ddc84,var(--lb-hi,#a3e86b))}
+.ac-x{top:14px;right:14px;width:38px;height:38px;border-radius:6px;background:rgba(255,255,255,.06);border:0}
+.ac-x:hover{background:rgba(255,255,255,.1);border:0}
+.ac-logo{position:relative;display:flex;justify-content:center;padding:28px 0 16px}
+.ac-logo::after{content:"";position:absolute;width:180px;height:90px;left:50%;top:16px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(0,138,63,.35),transparent);pointer-events:none}
+.ac-logo img{position:relative;z-index:1;width:56px;height:56px;border-radius:10px;background:#fff;padding:3px;object-fit:contain;box-shadow:0 14px 34px -12px rgba(0,160,70,.7)}
+.ac-modal h2{text-align:center;font-size:25px}
+.ac-sub{text-align:center}
+.ac-perks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:-6px 0 18px}
+.ac-perks[hidden]{display:none}
+.ac-perks span{display:flex;gap:6px;align-items:center;font-size:12.5px;font-weight:600;padding:6px 10px;border-radius:4px;background:rgba(61,220,132,.1);color:#9ff0c3}
+.ac-steps{display:flex;gap:8px;margin:0 0 18px}
+.ac-steps>div{flex:1}
+.ac-steps span{display:block;height:4px;border-radius:1px;background:rgba(255,255,255,.12);transition:background .3s}
+.ac-steps .on span{background:#3ddc84}
+.ac-steps small{display:block;margin-top:6px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.45);font-weight:700}
+.ac-steps .on small{color:#fff}
+#acForm[data-step="1"] .ac-step[data-s="2"],#acForm[data-step="2"] .ac-step[data-s="1"]{display:none}
+.ac-step{animation:acStep .28s cubic-bezier(.2,.8,.2,1)}
+@keyframes acStep{from{opacity:0;transform:translateX(10px)}}
+.ac-modal .form-label{font-family:'Archivo',sans-serif;font-size:13px;font-weight:600;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.82);display:flex;justify-content:space-between}
+.ac-modal .form-label em{font-family:'Archivo',sans-serif;letter-spacing:0;font-weight:500;color:rgba(255,255,255,.4)}
+.ac-in{position:relative}
+.ac-in>svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:rgba(255,255,255,.42);pointer-events:none}
+.ac-modal .form-input{border-radius:6px;background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12);height:48px}
+.ac-modal .phone-input-wrap{border-radius:6px;background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12);min-height:48px}
+.ac-modal .phone-input-wrap:focus-within{border-color:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.16)}
+.ac-modal .phone-prefix{border-right-color:rgba(255,255,255,.12);border-radius:6px 0 0 6px}
+.ac-modal .form-input{padding:0 14px 0 42px;font-size:15px}
+.ac-in.noic .form-input{padding-left:14px}
+.ac-modal .form-input:focus{border-color:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.16);background:rgba(255,255,255,.07)}
+.ac-modal .ac-in .form-input[type=password],.ac-modal .ac-in .form-input#acPass,.ac-modal .ac-in .form-input#acNew1,.ac-modal .ac-in .form-input#acNew2{padding-right:48px}
+.ac-eye{right:6px;height:38px;min-width:38px;width:38px;padding:0;display:grid;place-items:center;color:rgba(255,255,255,.6);border-radius:6px}
+.ac-eye:hover{background:rgba(255,255,255,.06);color:#fff}
+.ac-box{border-radius:4px;border-color:rgba(255,255,255,.3);background:transparent}
+.ac-check{font-size:13.5px}
+.ac-check a{text-decoration:none}
+.ac-submit{border-radius:6px;background:linear-gradient(180deg,#0c9a4a,#007a37);box-shadow:0 10px 30px -10px rgba(0,180,80,.6);text-transform:uppercase;letter-spacing:.04em}
+.ac-submit:hover{background:linear-gradient(180deg,#0fae54,#008a3f)}
+.ac-row{margin:-6px 0 14px}
+.ac-alt{text-align:center;margin:16px 0 0;font-size:14px;color:rgba(255,255,255,.6)}
+.ac-alt .ac-link{padding:0;min-height:0;font-size:14px;font-weight:700;color:#3ddc84}
+.ac-back{text-align:center;margin:12px auto 0}
+.ac-msg{border-radius:6px}
+.ac-ico{border-radius:10px}
+@media (max-width:560px){
+  .ac-modal{border-radius:12px 12px 0 0;padding:0 18px calc(22px + env(safe-area-inset-bottom));border-left:1px solid rgba(255,255,255,.09);border-right:1px solid rgba(255,255,255,.09)}
+  .ac-logo{padding:22px 0 12px}.ac-logo img{width:52px;height:52px}
+}
+@media (prefers-reduced-motion:reduce){.ac-step{animation:none}}
 
 /* navbar – účet */
 .hv-acct{position:relative}
@@ -7122,7 +7297,7 @@ window.openAuth=function(mode,opts){
     requestAnimationFrame(()=>m.classList.add('show'));
   }
   m.innerHTML=`<div class="ac-modal">${_acMode==='newpass'?'':'<button type="button" class="ac-x" aria-label="Zavřít" onclick="closeAuth()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>'}
-    <div class="ac-mark">HOPI<span>VIRTUAL</span></div>
+    <div class="ac-logo"><img src="${escapeHtml(hvBrand().logoNav)}" alt="${escapeHtml(hvBrand().name)}" width="56" height="56"></div>
     ${hvAcBody(_acMode,opts)}
   </div>`;
   setTimeout(()=>{const f=m.querySelector('[data-autofocus]')||m.querySelector('input:not([type=checkbox])');if(f)f.focus()},60);
@@ -7134,36 +7309,78 @@ function hvAcTabs(active){
   </div>`;
 }
 function hvAcEmail(){const e=document.getElementById('acEmail');return e?e.value.trim():''}
+const HV_AC_IC={mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',lock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',gift:'<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v9h14v-9M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/>',
+  eye:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',eyeOff:'<path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3 3.9M6.6 6.6C3.8 8.4 2 12 2 12s3.5 7 10 7a9.8 9.8 0 0 0 4.4-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
+  zap:'<path d="M13 2 4 14h7l-1 8 9-12h-7Z"/>',box:'<path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="m3 8 9 5 9-5M12 13v8"/>',star:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/>',pin:'<path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/>'};
+function hvAcSvg(n,sz){return `<svg width="${sz||18}" height="${sz||18}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${HV_AC_IC[n]||''}</svg>`}
+function hvAcInput(id,label,icon,attrs,extra){
+  return `<div class="form-group"><label class="form-label" for="${id}">${label}</label><div class="ac-in${icon?'':' noic'}">${icon?hvAcSvg(icon):''}<input class="form-input" id="${id}" ${attrs||''}>${extra||''}</div></div>`;
+}
+window.hvAcEye=function(id,btn){const i=document.getElementById(id);if(!i)return;const s=i.type==='password';i.type=s?'text':'password';btn.innerHTML=hvAcSvg(s?'eyeOff':'eye',20);btn.setAttribute('aria-label',s?'Skrýt heslo':'Zobrazit heslo')};
+// Nejvyšší věrnostní sleva (jen když je program zapnutý a nastavení je k dispozici)
+function hvAcLoyaltyMax(){try{const c=getAppSetting('hopi_loyalty',null);if(!c||typeof HOPI_PRICING==='undefined')return 0;const n=HOPI_PRICING.normLoyalty(c);if(!n.enabled)return 0;return Math.max(0,...n.tiers.filter(t=>t.active!==false).map(t=>Number(t.percent)||0))}catch(e){return 0}}
+function hvAcPerks(){
+  const max=hvAcLoyaltyMax();
+  return `<div class="ac-perks"><span>${hvAcSvg('zap',14)}Rychlejší nákup</span><span>${hvAcSvg('box',14)}Přehled objednávek</span>${max>0?`<span>${hvAcSvg('star',14)}Sleva až ${max} %</span>`:`<span>${hvAcSvg('pin',14)}Adresa na příště</span>`}</div>`;
+}
+function hvAcSteps(n){return `<div class="ac-steps" aria-label="Krok ${n} ze 2"><div class="on"><span></span><small>1 · Přístup</small></div><div class="${n>1?'on':''}"><span></span><small>2 · Kontakt</small></div></div>`}
+// Registrace na 2 kroky: krok 1 (e-mail, heslo, podmínky) → krok 2 (jméno, telefon, zvací kód, novinky)
+window.hvAcRegStep=function(n){
+  const f=document.getElementById('acForm');if(!f)return;
+  if(n===2){
+    const email=document.getElementById('acEmail').value.trim().toLowerCase(),pass=document.getElementById('acPass').value;
+    if(!HV_EMAIL_RE.test(email))return hvAcBad('acEmail','Zadej e-mail ve tvaru jmeno@domena.cz.');
+    if(pass.length<6)return hvAcBad('acPass','Heslo musí mít aspoň 6 znaků.');
+    if(!document.getElementById('acTerms').checked)return hvAcBad('acTerms','Pro registraci je potřeba přijmout obchodní podmínky.');
+    if(hvIsListedAdmin(email))return hvAcBad('acEmail','Tenhle e-mail patří do administrace HOPI. Zákaznický účet si založ na jiný e-mail.');
+  }
+  f.dataset.step=n;
+  const m=document.getElementById('acMsg');if(m)m.hidden=true;
+  const t=document.getElementById('acTitle'),sub=document.getElementById('acRegSub'),st=document.getElementById('acStepsBox');
+  if(t)t.textContent=n===2?'Skoro hotovo':'Vytvoř si účet';
+  if(sub)sub.textContent=n===2?'Ještě pár údajů k doručení.':'Zabere to minutu.';
+  if(st)st.innerHTML=hvAcSteps(n);
+  const p=document.getElementById('acPerksBox');if(p)p.hidden=n===2;
+  setTimeout(()=>{const i=document.getElementById(n===2?'acFirst':'acEmail');if(i)i.focus()},40);
+};
 function hvPwField(id,label,ph,auto){
-  return `<div class="form-group"><label class="form-label" for="${id}">${label}</label>
-    <div class="ac-pw"><input type="password" class="form-input" id="${id}" placeholder="${ph}" autocomplete="${auto}">
-    <button type="button" class="ac-eye" aria-label="Zobrazit heslo" onclick="const i=document.getElementById('${id}');const s=i.type==='password';i.type=s?'text':'password';this.textContent=s?'Skrýt':'Zobrazit';this.setAttribute('aria-label',s?'Skrýt heslo':'Zobrazit heslo')">Zobrazit</button></div></div>`;
+  return hvAcInput(id,label,'lock',`type="password" placeholder="${ph}" autocomplete="${auto}"`,`<button type="button" class="ac-eye" aria-label="Zobrazit heslo" onclick="hvAcEye('${id}',this)">${hvAcSvg('eye',20)}</button>`);
 }
 function hvAcBody(mode,o){
   const msg=o.error?`<div class="ac-msg bad" id="acMsg" role="alert"><b>${escapeHtml(o.error)}</b></div>`:`<div class="ac-msg" id="acMsg" role="alert" hidden></div>`;
-  if(mode==='register')return `${hvAcTabs('register')}
+  if(mode==='register')return `
     <h2 id="acTitle">Vytvoř si účet</h2>
-    <p class="ac-sub">Rychlejší nákup, přehled objednávek a adresa uložená na příště.</p>
+    <p class="ac-sub" id="acRegSub">Zabere to minutu.</p>
+    <div id="acPerksBox">${hvAcPerks()}</div>
+    <div id="acStepsBox">${hvAcSteps(1)}</div>
     ${msg}
-    <form id="acForm" novalidate onsubmit="event.preventDefault();hvDoRegister()">
-      <div class="form-row-2">
-        <div class="form-group"><label class="form-label" for="acFirst">Křestní jméno</label><input class="form-input" id="acFirst" autocomplete="given-name" data-autofocus></div>
-        <div class="form-group"><label class="form-label" for="acLast">Příjmení</label><input class="form-input" id="acLast" autocomplete="family-name"></div>
+    <form id="acForm" data-step="1" novalidate onsubmit="event.preventDefault();this.dataset.step==='1'?hvAcRegStep(2):hvDoRegister()">
+      <div class="ac-step" data-s="1">
+        ${hvAcInput('acEmail','E-mail','mail',`type="email" autocomplete="email" inputmode="email" value="${escapeHtml(o.email||'')}" placeholder="jmeno@email.cz" data-autofocus`)}
+        ${hvPwField('acPass','Heslo','aspoň 6 znaků','new-password')}
+        <label class="ac-check"><input type="checkbox" id="acTerms"><span class="ac-box" aria-hidden="true"></span><span>Přijímám <a href="#info?t=obchodni-podminky" target="_blank" rel="noopener">obchodní podmínky</a></span></label>
+        <button type="submit" class="btn btn-primary ac-submit" id="acNext">Pokračovat <span class="arrow">→</span></button>
       </div>
-      <div class="form-group"><label class="form-label" for="acEmail">E-mail</label><input type="email" class="form-input" id="acEmail" autocomplete="email" inputmode="email" value="${escapeHtml(o.email||'')}" placeholder="jmeno@email.cz"></div>
-      ${hvPwField('acPass','Heslo','aspoň 6 znaků','new-password')}
-      <div class="form-group"><label class="form-label" for="acPhone">Telefon</label>${renderPhoneInput('acPhone','',true)}</div>
-      <div class="form-group"><label class="form-label" for="acInvite">Zvací kód <em>nepovinné</em></label><input class="form-input" id="acInvite" autocomplete="off" placeholder="máš-li ho od kamaráda"></div>
-      <label class="ac-check"><input type="checkbox" id="acTerms"><span class="ac-box" aria-hidden="true"></span><span>Přijímám všeobecné smluvní podmínky. <a href="#info?t=obchodni-podminky" target="_blank" rel="noopener">Přečíst víc</a></span></label>
-      <label class="ac-check"><input type="checkbox" id="acMarketing"><span class="ac-box" aria-hidden="true"></span><span>Chci dostávat nabídky a slevy e-mailem. <small>Odhlásit se jde kdykoliv v profilu.</small></span></label>
-      <button type="submit" class="btn btn-primary ac-submit" id="acBtn">Vytvořit účet <span class="arrow">→</span></button>
-    </form>`;
+      <div class="ac-step" data-s="2">
+        <div class="form-row-2">
+          ${hvAcInput('acFirst','Jméno','user','autocomplete="given-name" placeholder="Jan"')}
+          ${hvAcInput('acLast','Příjmení','','autocomplete="family-name" placeholder="Novák"')}
+        </div>
+        <div class="form-group"><label class="form-label" for="acPhone">Telefon</label>${renderPhoneInput('acPhone','',true)}</div>
+        ${hvAcInput('acInvite','Zvací kód <em>nepovinné</em>','gift','autocomplete="off" placeholder="máš-li ho od kamaráda"')}
+        <label class="ac-check"><input type="checkbox" id="acMarketing"><span class="ac-box" aria-hidden="true"></span><span>Chci dostávat nabídky a slevy e-mailem <small>Odhlásit se jde kdykoliv v profilu.</small></span></label>
+        <button type="submit" class="btn btn-primary ac-submit" id="acBtn">Vytvořit účet <span class="arrow">→</span></button>
+        <button type="button" class="ac-link ac-back" onclick="hvAcRegStep(1)">← Zpět na krok 1</button>
+      </div>
+    </form>
+    <p class="ac-alt">Už máš účet? <button type="button" class="ac-link" onclick="openAuth('login',{email:hvAcEmail()})">Přihlas se</button></p>`;
   if(mode==='forgot')return `
     <h2 id="acTitle">Zapomenuté heslo</h2>
     <p class="ac-sub">Zadej e-mail z registrace. Pošleme ti odkaz, přes který si nastavíš nové heslo.</p>
     ${msg}
     <form id="acForm" novalidate onsubmit="event.preventDefault();hvDoForgot()">
-      <div class="form-group"><label class="form-label" for="acEmail">E-mail</label><input type="email" class="form-input" id="acEmail" autocomplete="email" inputmode="email" value="${escapeHtml(o.email||'')}" placeholder="jmeno@email.cz" data-autofocus></div>
+      ${hvAcInput('acEmail','E-mail','mail',`type="email" autocomplete="email" inputmode="email" value="${escapeHtml(o.email||'')}" placeholder="jmeno@email.cz" data-autofocus`)}
       <button type="submit" class="btn btn-primary ac-submit" id="acBtn">Poslat odkaz <span class="arrow">→</span></button>
     </form>
     <button type="button" class="ac-link ac-back" onclick="openAuth('login',{email:hvAcEmail()})">← Zpět na přihlášení</button>`;
@@ -7183,23 +7400,24 @@ function hvAcBody(mode,o){
     </form>
     <button type="button" class="ac-link ac-back" onclick="hvCancelRecovery()">Zrušit</button>`;
   // login
-  return `${hvAcTabs('login')}
+  return `
     <h2 id="acTitle">Vítej zpátky</h2>
     <p class="ac-sub">Přihlas se ke svému účtu HOPI.</p>
     ${msg}
     <form id="acForm" novalidate onsubmit="event.preventDefault();hvDoLogin()">
-      <div class="form-group"><label class="form-label" for="acEmail">E-mail</label><input type="email" class="form-input" id="acEmail" autocomplete="username" inputmode="email" value="${escapeHtml(o.email||'')}" placeholder="jmeno@email.cz" ${o.email?'':'data-autofocus'}></div>
-      ${hvPwField('acPass','Heslo','••••••••','current-password')}
-      <div class="ac-row"><button type="button" class="ac-link" onclick="openAuth('forgot',{email:hvAcEmail()})">Zapomněli jste heslo?</button></div>
+      ${hvAcInput('acEmail','E-mail','mail',`type="email" autocomplete="username" inputmode="email" value="${escapeHtml(o.email||'')}" placeholder="jmeno@email.cz" ${o.email?'':'data-autofocus'}`)}
+      ${hvPwField('acPass','Heslo','Tvoje heslo','current-password')}
+      <div class="ac-row"><button type="button" class="ac-link" onclick="openAuth('forgot',{email:hvAcEmail()})">Zapomněl jsi heslo?</button></div>
       <button type="submit" class="btn btn-primary ac-submit" id="acBtn">Přihlásit se <span class="arrow">→</span></button>
-    </form>`;
+    </form>
+    <p class="ac-alt">Nemáš účet? <button type="button" class="ac-link" onclick="openAuth('register',{email:hvAcEmail()})">Vytvoř si ho za minutu</button></p>`;
 }
 function hvAcIcon(n){
   const p={mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',check:'<path d="M20 6 9 17l-5-5"/>'}[n];
   return `<span class="ac-ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg></span>`;
 }
 function hvAcMsg(html,kind){const m=document.getElementById('acMsg');if(!m)return;m.className='ac-msg '+(kind||'bad');m.innerHTML=html;m.hidden=false}
-function hvAcBad(id,text){const el=document.getElementById(id);if(el){el.classList.add('ac-bad');el.focus();el.addEventListener('input',()=>el.classList.remove('ac-bad'),{once:true})}hvAcMsg(`<b>${escapeHtml(text)}</b>`)}
+function hvAcBad(id,text){const el0=document.getElementById(id),st=el0&&el0.closest('.ac-step'),f=document.getElementById('acForm');if(st&&f&&f.dataset.step!==st.dataset.s)hvAcRegStep(Number(st.dataset.s));const el=document.getElementById(id);if(el){el.classList.add('ac-bad');el.focus();el.addEventListener('input',()=>el.classList.remove('ac-bad'),{once:true})}hvAcMsg(`<b>${escapeHtml(text)}</b>`)}
 function hvAcBusy(on,label){
   const b=document.getElementById('acBtn'); if(!b)return;
   if(on){b.dataset.label=b.innerHTML;b.disabled=true;b.innerHTML=`<span class="ac-spin"></span>${label}`}
@@ -7241,7 +7459,7 @@ window.hvDoRegister=async function(){
     if(au&&au.id&&(!Array.isArray(au.identities)||au.identities.length))hvNotify('new_registration',au.id);
     // Supabase u už existujícího e-mailu vrací uživatele bez identit – nic neprozrazujeme
     openAuth('sent',{title:'Potvrď svůj e-mail',text:`Poslali jsme odkaz na <b>${escapeHtml(email)}</b>. Klikni na něj a účet se aktivuje. Nic nepřišlo? Mrkni do spamu.<br><br><small>Pokud už u nás účet máš, prostě se přihlas, případně si obnov heslo.</small>`});
-  }catch(e){hvAcBusy(false);hvAcMsg(hvAuthErrHtml(e))}
+  }catch(e){hvAcBusy(false);if(/mail|password|registered|already|weak|heslo/i.test((e&&e.message)||''))hvAcRegStep(1);hvAcMsg(hvAuthErrHtml(e))}
 };
 
 window.hvDoLogin=async function(){
@@ -11023,7 +11241,7 @@ input.an-in[type=datetime-local]{-webkit-appearance:none;appearance:none;display
 .nt-w b{font-size:14.5px}
 .nt-w small{font-size:12.5px;color:rgba(60,60,67,.6);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .od-refund{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-.od-refund .sh-kc input{width:110px}
+.od-refund .sh-kc{width:120px}.od-refund .sh-kc input{width:100%}.sh-kc em{white-space:nowrap;flex:0 0 auto}
 @media (max-width:760px){
   .ly-head{display:none}
   .ly-row{grid-template-columns:1fr 1fr;row-gap:8px;padding:10px 0}
@@ -12034,39 +12252,37 @@ function viewAdmin(){
         )}
       </main>
     </div>
-    <div class="modal-backdrop" id="productModal">
-      <div class="modal">
-        <div class="modal-head"><h3 id="modalTitle">Produkt</h3><button class="modal-close" onclick="closeModal()">×</button></div>
-        <div class="modal-body">
+    <div class="modal-backdrop aw-bg" id="productModal" onclick="if(event.target===this)closeModal()">
+      <div class="aw" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="aw-h"><button type="button" class="aw-lnk" onclick="closeModal()">Zrušit</button><h3 id="modalTitle">Produkt</h3><button type="button" class="aw-lnk b" onclick="saveFromModal()">Uložit</button></div>
+        <div class="aw-b">
           <input type="hidden" id="mId">
-          <label>Fotky produktu</label>
-          <div class="mgallery-grid" id="mGalleryGrid"></div>
-          <input type="file" id="mPhoto" accept="image/*" multiple style="display:none" onchange="handleModalPhoto(event)">
-          <div style="font-size:11px;color:#888;margin-bottom:16px;font-family:'JetBrains Mono',monospace">Max 5 MB / fotka · Nahrajte libovolný počet fotek</div>
-          <label>Název</label><input type="text" id="mName">
-          <label>Kategorie</label><select id="mCat">${getCategories().filter(c=>c.visible!==false).map(c=>`<option value="${c.slug}">${c.label}</option>`).join('')}</select>
-          <label>Cena (Kč)</label><input type="number" id="mPrice" min="0">
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:4px">
-            <div><label style="display:block;margin-bottom:6px">Náklady na produkt (Kč)</label><input type="number" id="mProductCost" min="0" step="0.01" placeholder="Výroba / nákup" style="width:100%"><div style="font-size:11px;color:#888;margin-top:3px">Cena výroby nebo nákupu</div></div>
-            <div><label style="display:block;margin-bottom:6px">Náklady na balení (Kč)</label><input type="number" id="mPackagingCost" min="0" step="0.01" placeholder="Krabička, výplň…" style="width:100%"><div style="font-size:11px;color:#888;margin-top:3px">Balicí materiál</div></div>
+          <div class="aw-sec"><small>Fotky</small>
+            <div class="aw-grp"><div class="mgallery-grid aw-photos" id="mGalleryGrid"></div></div>
+            <input type="file" id="mPhoto" accept="image/*" multiple style="display:none" onchange="handleModalPhoto(event)">
+            <div class="aw-foot">První fotka je hlavní · zmenší se samy na WebP</div>
           </div>
-          <label>Skladem (počet kusů)</label><input type="number" id="mStock" min="0" placeholder="např. 25">
-          <label>Velikosti</label><input type="text" id="mSizes" placeholder="S / M / L / XL" oninput="onModalSizesChange(this.value)">
-          <div id="mStockSizes" style="display:none;margin-bottom:12px;padding:12px;background:rgba(0,138,63,0.05);border:1px solid rgba(0,138,63,0.2)">
-            <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--green-glow);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:10px">Skladem po velikostech</div>
-            <div id="mStockSizesInner"></div>
-          </div>
-          <label>Badge</label><input type="text" id="mBadge">
-          <label>Popisek produktu</label><textarea id="mDesc" rows="3" placeholder="Krátký popis produktu zobrazený na stránce produktu…" style="width:100%;padding:10px 12px;border:1px solid #ddd;font-family:'Archivo',sans-serif;font-size:14px;background:#fff;color:#111;resize:vertical"></textarea>
-          <label>Typ mock grafiky (bez fotky)</label>
-          <select id="mMock"><option value="tee">Tričko černé</option><option value="tee-green">Tričko zelené</option><option value="hoodie">Mikina černá</option><option value="hoodie-green">Mikina zelená</option><option value="cap">Kšiltovka</option><option value="beanie">Beanie</option><option value="mug">Hrnek</option><option value="sticker">Samolepky</option></select>
-        </div>
-        <div class="modal-footer">
-          <button class="abtn abtn-danger" id="mDelete" style="display:none" onclick="deleteFromModal()">Smazat</button>
-          <div style="margin-left:auto;display:flex;gap:10px">
-            <button class="abtn" onclick="closeModal()">Zrušit</button>
-            <button class="abtn abtn-primary" onclick="saveFromModal()">Uložit</button>
-          </div>
+          <div class="aw-sec"><small>Základ</small><div class="aw-grp">
+            <label class="aw-row"><span>Název</span><input type="text" id="mName" placeholder="např. Tričko HOPI Classic"></label>
+            <label class="aw-row"><span>Kategorie</span><select id="mCat">${getCategories().filter(c=>c.visible!==false).map(c=>`<option value="${c.slug}">${c.label}</option>`).join('')}</select></label>
+            <label class="aw-row"><span>Cena</span><input type="number" id="mPrice" min="0" inputmode="numeric" placeholder="0" oninput="hvPmMargin()"><em>Kč</em></label>
+            <label class="aw-row"><span>Štítek</span><input type="text" id="mBadge" placeholder="např. Novinka"></label>
+          </div></div>
+          <div class="aw-sec"><small>Náklady a marže</small><div class="aw-grp">
+            <label class="aw-row"><span>Výroba / nákup</span><input type="number" id="mProductCost" min="0" step="0.01" inputmode="decimal" placeholder="0" oninput="hvPmMargin()"><em>Kč</em></label>
+            <label class="aw-row"><span>Balení</span><input type="number" id="mPackagingCost" min="0" step="0.01" inputmode="decimal" placeholder="0" oninput="hvPmMargin()"><em>Kč</em></label>
+            <div class="aw-margin" id="mMargin"></div>
+          </div></div>
+          <div class="aw-sec"><small id="mStockTitle">Sklad</small><div class="aw-grp">
+            <label class="aw-row"><span>Velikosti</span><input type="text" id="mSizes" placeholder="S / M / L / XL" oninput="onModalSizesChange(this.value)"></label>
+            <label class="aw-row" id="mStockRow"><span>Skladem</span><input type="number" id="mStock" min="0" inputmode="numeric" placeholder="nesledovat" oninput="hvPmMargin()"><em>ks</em></label>
+            <div id="mStockSizes" style="display:none"><div id="mStockSizesInner" class="aw-sz"></div></div>
+          </div><div class="aw-foot">Velikosti odděluj lomítkem. U více velikostí se sklad zadává pro každou zvlášť.</div></div>
+          <div class="aw-sec"><small>Na webu</small><div class="aw-grp">
+            <label class="aw-row col"><span>Popis produktu</span><textarea id="mDesc" rows="4" placeholder="Materiál, gramáž, střih, jak padne velikost…"></textarea></label>
+            <label class="aw-row"><span>Obrázek bez fotky</span><select id="mMock"><option value="tee">Tričko černé</option><option value="tee-green">Tričko zelené</option><option value="hoodie">Mikina černá</option><option value="hoodie-green">Mikina zelená</option><option value="cap">Kšiltovka</option><option value="beanie">Beanie</option><option value="mug">Hrnek</option><option value="sticker">Samolepky</option></select></label>
+          </div></div>
+          <div class="aw-grp" id="mDelete" style="display:none"><button type="button" class="aw-row aw-danger" onclick="deleteFromModal()">Smazat produkt</button></div>
         </div>
       </div>
     </div>
@@ -13100,6 +13316,7 @@ window.hvSaveRefund=function(id){
   const v=Math.max(0,Math.round(Number(document.getElementById('odRefund').value)||0));
   const goodsNet=(Number(o.subtotal)||0)-(Number(o.promo&&o.promo.discount)||0);
   if(v>goodsNet){showToast('❌ Vratka nemůže být vyšší než cena zboží po slevě ('+formatPrice(goodsNet)+' Kč)','error');return}
+  if(v!==(Number(o.refundAmount)||0))o.refundAt=v?Date.now():undefined;
   o.refundAmount=v; setOrders(orders);
   hvAudit('orders','Vratka',id+' · '+formatPrice(v)+' Kč');
   showToast(v?'✅ Vratka '+formatPrice(v)+' Kč uložená':'Vratka zrušená');
@@ -14368,7 +14585,7 @@ function viewSales(){
   const minus=v=>Math.round(v)?`<b class="neg">− ${k(v)}</b>`:`<b>${k(0)}</b>`;
   return `
   <div class="hv-dash sl">
-    ${hvPageHead('Prodeje','Tržby, zisk a co se prodává',`<button class="ovw-btn" onclick="hvSalesExportOrders()">${hvIcon('download',16)} Export CSV</button>`)}
+    ${hvPageHead('Prodeje','Tržby, zisk a co se prodává',`<button class="ovw-btn" onclick="hvSalesExportOrders()">${hvIcon('download',16)} Export CSV</button><button class="ovw-btn primary" onclick="hvAcctOpen()">${hvIcon('download',16)} Podklady pro účetní</button>`)}
 
     <div class="sl-period">
       <div class="sl-chips" role="tablist" aria-label="Období">${chips.map(([v,l])=>`<button type="button" role="tab" aria-selected="${hvSales.p===v}" class="${hvSales.p===v?'on':''}" onclick="hvSalesSet('p','${v}')">${l}</button>`).join('')}</div>
@@ -16235,31 +16452,29 @@ window.previewLoggedEmail=function(emailId){
 }
 
 function showEmailPreview(subject,html){
+  document.getElementById('emailPreviewModal')?.remove();
   const modal=document.createElement('div');
   modal.id='emailPreviewModal';
-  modal.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:2000;display:flex;align-items:center;justify-content:center;padding:20px';
+  modal.className='modal-backdrop aw-bg show';
   modal.innerHTML=`
-    <div style="background:#fff;max-width:720px;width:100%;max-height:90vh;display:flex;flex-direction:column">
-      <div style="padding:16px 20px;border-bottom:1px solid #eee;display:flex;justify-content:space-between;align-items:center;gap:14px">
-        <div style="min-width:0;flex:1">
-          <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;font-family:'JetBrains Mono',monospace">Náhled e-mailu · Předmět:</div>
-          <div style="font-weight:700;font-size:14px;color:#111;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${escapeHtml(subject)}</div>
+    <div class="aw" role="dialog" aria-modal="true" aria-label="Náhled e-mailu" style="width:min(760px,100%);height:min(860px,calc(100dvh - 40px))">
+      <div class="aw-h"><span></span><h3>Náhled e-mailu</h3><button type="button" class="aw-lnk b" onclick="hvAwCloseId('emailPreviewModal')">Hotovo</button></div>
+      <div style="padding:12px 16px;background:#fff;border-bottom:1px solid rgba(60,60,67,.12);display:flex;gap:12px;align-items:center">
+        <div style="min-width:0;flex:1"><div style="font-size:12.5px;color:#6e6e73">Předmět</div><div style="font-weight:600;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${escapeHtml(subject)}</div></div>
+        <div class="aw-seg" style="margin:0;flex:0 0 auto" role="radiogroup" aria-label="Šířka náhledu">
+          <button type="button" class="on" onclick="hvMailPrevW(this,'100%')">Počítač</button><button type="button" onclick="hvMailPrevW(this,'390px')">Mobil</button>
         </div>
-        <button onclick="document.getElementById('emailPreviewModal').remove()" style="background:none;border:none;font-size:24px;cursor:pointer;color:#999;width:36px;height:36px">×</button>
       </div>
-      <div style="padding:10px 20px;background:#fafafa;border-bottom:1px solid #eee;display:flex;gap:10px;align-items:center;font-size:12px;color:#666;font-family:'JetBrains Mono',monospace">
-        📱 <span>Responzivní náhled — lze otevřít i na mobilu</span>
+      <div style="flex:1;min-height:0;overflow:auto;background:#e9e9ee;display:flex;justify-content:center">
+        <iframe id="previewIframe" class="aw-mail" title="Náhled e-mailu" style="height:100%;transition:width .25s"></iframe>
       </div>
-      <div style="flex:1;overflow:auto;background:#f4f4f4">
-        <iframe id="previewIframe" style="width:100%;height:600px;border:none;display:block;background:#f4f4f4"></iframe>
-      </div>
-    </div>
-  `;
+    </div>`;
   document.body.appendChild(modal);
-  const iframe=document.getElementById('previewIframe');
-  iframe.srcdoc=html;
-  modal.onclick=e=>{if(e.target===modal)modal.remove()};
+  document.getElementById('previewIframe').srcdoc=html;
+  modal.onclick=e=>{if(e.target===modal)hvAwCloseId('emailPreviewModal')};
+  hvAwDrag(modal,inst=>{const m=document.getElementById('emailPreviewModal');if(m){m.id='emailPreviewModal-out';hvAwClose(m,null,{remove:true,instant:inst===true})}});
 }
+window.hvMailPrevW=function(btn,w){btn.parentElement.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===btn));const f=document.getElementById('previewIframe');if(f)f.style.width=w};
 
 window.setMode=async function(mode){
   const c=getEmailConfig();
@@ -17340,7 +17555,7 @@ function viewFinance(){
   const k=v=>formatPrice(Math.round(v))+' Kč';
   return `
   <div class="hv-dash">
-    ${hvPageHead('Finance','Obrat, náklady a zisk z objednávek',`<button class="ovw-btn" onclick="exportFinanceCSV()">${hvIcon('download',16)} Export CSV</button>`)}
+    ${hvPageHead('Finance','Obrat, náklady a zisk z objednávek',`<button class="ovw-btn" onclick="exportFinanceCSV()">${hvIcon('download',16)} Export CSV</button><button class="ovw-btn primary" onclick="hvAcctOpen()">${hvIcon('download',16)} Podklady pro účetní</button>`)}
 
     <div class="fin-hero">
       <div class="fin-glow"></div>
@@ -17411,6 +17626,94 @@ window.saveCosts=function(){
   viewAdmin();
 }
 
+// ===== Podklady pro účetní (měsíční Excel: příjmy podle data přijetí platby, pohledávky, vratky) =====
+function hvAcctMonth(ym){const [y,m]=ym.split('-').map(Number);return {from:new Date(y,m-1,1).getTime(),to:new Date(y,m,1).getTime()-1,label:new Date(y,m-1,1).toLocaleDateString('cs-CZ',{month:'long',year:'numeric'})}}
+function hvAcctPrevYm(){const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-1);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')}
+function hvAcctHist(o,st){const h=(o.statusHistory||[]).filter(x=>x.status===st).pop();return h?Number(new Date(h.at)):null}
+// Kdy peníze opravdu přišly (a odkud to víme)
+function hvAcctPaid(o){
+  if(o.status==='cancelled')return null;
+  const ps=getPaymentStatus(o),t0=Number(new Date(o.date))||null,paidAt=o.paidAt?Number(new Date(o.paidAt)):null;
+  if(['card','applepay','googlepay'].includes(o.pay)){if(ps!=='paid')return null;return paidAt?{at:paidAt,src:'zaplaceno (GoPay)'}:{at:t0,src:'datum objednávky (GoPay)'}}
+  if(o.pay==='cod'){const d=hvAcctHist(o,'delivered');if(ps==='paid'&&paidAt)return {at:paidAt,src:'označeno jako zaplaceno'};return d?{at:d,src:'doručeno = vybraná dobírka'}:null}
+  if(ps==='paid')return paidAt?{at:paidAt,src:'označeno jako zaplaceno'}:{at:t0,src:'zaplaceno – datum objednávky'};
+  return null;
+}
+function hvAcctData(ym){
+  const M=hvAcctMonth(ym),orders=getOrders(),inM=t=>t!=null&&t>=M.from&&t<=M.to;
+  const name=o=>[o.customer&&o.customer.firstName,o.customer&&o.customer.lastName].filter(Boolean).join(' ');
+  const payG=o=>['card','applepay','googlepay'].includes(o.pay)?'GoPay':o.pay==='cod'?'Dobírka':o.pay==='transfer'?'Převod':(o.pay||'Jiné');
+  const inv=o=>o.invoiceNumber||(o.invoiceId?String(o.invoiceId):'');
+  const N=v=>Math.round((Number(v)||0)*100)/100;
+  const income=[],receiv=[],refunds=[],cancelled=[],missing=[];
+  orders.forEach(o=>{
+    const p=hvAcctPaid(o),t0=Number(new Date(o.date));
+    if(p&&inM(p.at)){
+      const disc=N(o.discount)||N(o.promo&&o.promo.discount);
+      income.push({at:p.at,src:p.src,id:o.id,inv:inv(o),name:name(o),firm:o.invoice&&o.invoice.companyName?o.invoice.companyName+(o.invoice.ico?' · IČO '+o.invoice.ico:''):'',
+        pay:HV_PAY_LABEL[o.pay]||o.pay||'',grp:payG(o),goods:N(o.subtotal),disc,ship:N(o.shipPrice),cod:N(o.codFee),tip:N(o.tip),total:N(o.total)});
+      if(!inv(o))missing.push(o);
+    }
+    if(o.status!=='cancelled'&&t0<=M.to&&!(p&&p.at<=M.to))receiv.push({id:o.id,at:t0,name:name(o),pay:HV_PAY_LABEL[o.pay]||o.pay||'',st:(STATUSES[o.status||'new']||{}).label||o.status,total:N(o.total)});
+    const r=N(o.refundAmount);
+    if(r>0){const ra=o.refundAt?Number(new Date(o.refundAt)):(p?p.at:t0);if(inM(ra))refunds.push({at:ra,known:!!o.refundAt,id:o.id,name:name(o),inv:inv(o),amount:r})}
+    if(o.status==='cancelled'){const ca=hvAcctHist(o,'cancelled')||t0;if(inM(ca))cancelled.push({at:ca,id:o.id,name:name(o),pay:HV_PAY_LABEL[o.pay]||o.pay||'',wasPaid:getPaymentStatus(o)==='paid'&&o.pay!=='cod',total:N(o.total)})}
+  });
+  income.sort((a,b)=>a.at-b.at);receiv.sort((a,b)=>a.at-b.at);refunds.sort((a,b)=>a.at-b.at);cancelled.sort((a,b)=>a.at-b.at);
+  const sum=(a,k)=>N(a.reduce((x,y)=>x+(Number(y[k])||0),0));
+  const byPay={};income.forEach(r=>{byPay[r.grp]=N((byPay[r.grp]||0)+r.total)});
+  const total=sum(income,'total'),ref=sum(refunds,'amount');
+  return {ym,M,income,receiv,refunds,cancelled,missing,byPay,total,ref,net:N(total-ref),recv:sum(receiv,'total')};
+}
+window.hvAcctOpen=function(ym){
+  ym=ym||hvAcctPrevYm();
+  const D=hvAcctData(ym),K=v=>formatPrice(Math.round(v))+'\u00a0Kč';
+  const pays=Object.entries(D.byPay).map(([k,v])=>`<div class="ucz-r"><span>${escapeHtml(k)}</span><b>${K(v)}</b></div>`).join('')||'<div class="ucz-r"><span>Žádné platby</span><b>—</b></div>';
+  hvSheet('Podklady pro účetní',`
+    <div class="cf"><label for="acYm">Měsíc</label><input type="month" id="acYm" value="${ym}" max="${new Date().toISOString().slice(0,7)}" onchange="if(this.value)hvAcctOpen(this.value)"></div>
+    <div class="ucz-hero"><small>Příjmy za ${escapeHtml(D.M.label)}</small><b>${K(D.net)}</b><span>${D.income.length} ${D.income.length===1?'platba':D.income.length>=2&&D.income.length<=4?'platby':'plateb'}${D.ref?' · vratky −'+K(D.ref):''}</span></div>
+    <div class="ucz-box"><div class="ucz-t">Podle způsobu platby</div>${pays}</div>
+    <div class="ucz-box">
+      <div class="ucz-r"><span>Nezaplaceno k ${new Date(D.M.to).toLocaleDateString('cs-CZ')}</span><b>${D.receiv.length?K(D.recv)+' · '+D.receiv.length+'×':'nic'}</b></div>
+      <div class="ucz-r"><span>Zrušené objednávky</span><b>${D.cancelled.length||'žádné'}</b></div>
+      <div class="ucz-r${D.missing.length?' warn':''}"><span>Zaplaceno bez faktury</span><b>${D.missing.length?'chybí '+D.missing.length+'×':'vše má fakturu'}</b></div>
+    </div>
+    <p class="hv-note">Příjmy jsou podle data, kdy peníze přišly: karta (GoPay) podle zaplacení, dobírka podle doručení, převod podle označení jako zaplaceno. Excel obsahuje listy Souhrn, Příjmy, Nezaplacené, Vratky, Zrušené a Kontrola. Faktury posíláš účetní zvlášť.</p>`,
+    `<span class="hv-sheet-sp"></span><button class="ovw-btn primary" id="acDl" onclick="hvAcctExport('${ym}')">Stáhnout Excel</button>`);
+};
+window.hvAcctExport=async function(ym){
+  const btn=document.getElementById('acDl');if(btn){btn.disabled=true;btn.textContent='Připravuji…'}
+  let XLSX;try{XLSX=await ovwLoadXLSX()}catch(e){showToast('❌ '+e.message,'error');if(btn){btn.disabled=false;btn.textContent='Stáhnout Excel'}return}
+  const D=hvAcctData(ym),KC='#,##0.00" Kč"',dt=t=>t?new Date(t).toLocaleDateString('cs-CZ'):'';
+  const B={top:{style:'thin',color:{rgb:'D9D9D9'}},bottom:{style:'thin',color:{rgb:'D9D9D9'}},left:{style:'thin',color:{rgb:'D9D9D9'}},right:{style:'thin',color:{rgb:'D9D9D9'}}};
+  const H={font:{name:'Roboto',bold:true},fill:{fgColor:{rgb:'E8F5E9'}},border:B,alignment:{horizontal:'center',vertical:'center',wrapText:true}};
+  const C={font:{name:'Roboto'},border:B},CB={font:{name:'Roboto',bold:true},border:B,fill:{fgColor:{rgb:'F5F5F5'}}};
+  const cell=(v,st)=>typeof v==='number'?{v,t:'n',z:KC,s:{...st,numFmt:KC}}:{v:v==null?'':String(v),t:'s',s:st};
+  const sheet=(head,rows,cols,totalRow)=>{const ws={};head.forEach((h,c)=>ws[XLSX.utils.encode_cell({r:0,c})]={v:h,t:'s',s:H});
+    rows.forEach((row,r)=>row.forEach((v,c)=>ws[XLSX.utils.encode_cell({r:r+1,c})]=cell(v,C)));
+    let last=rows.length;if(totalRow&&rows.length){last++;totalRow.forEach((v,c)=>{const col=XLSX.utils.encode_col(c);ws[XLSX.utils.encode_cell({r:last,c})]=v==='SUM'?{t:'n',f:`SUM(${col}2:${col}${rows.length+1})`,z:KC,s:{...CB,numFmt:KC}}:cell(v,CB)})}
+    if(!rows.length)ws[XLSX.utils.encode_cell({r:1,c:0})]=cell('Nic za tento měsíc',C);
+    ws['!ref']=XLSX.utils.encode_range({s:{r:0,c:0},e:{r:Math.max(last,1),c:head.length-1}});ws['!cols']=cols.map(w=>({wch:w}));ws['!rows']=[{hpt:30}];return ws};
+  const wb=XLSX.utils.book_new(),shop=(hvBrand&&hvBrand().name)||'HOPI VIRTUAL';
+  const sum=[['Období',D.M.label],['Příjmy (přijaté platby)',D.total],['Vratky zákazníkům',D.ref?-D.ref:0],['Příjmy po vratkách',D.net],['',''],
+    ...Object.entries(D.byPay).map(([k,v])=>['z toho '+k,v]),['',''],['Počet plateb',String(D.income.length)],['Nezaplaceno k '+dt(D.M.to),D.recv],['Zaplaceno bez faktury',String(D.missing.length)],['',''],
+    ['Jak se počítá datum','Karta/Apple Pay/Google Pay přes GoPay: den zaplacení. Dobírka: den doručení (peníze vybrala Zásilkovna). Převod: den označení jako zaplaceno.'],
+    ['Částky','Konečné ceny pro zákazníka včetně dopravy, poplatku za dobírku a spropitného. Poplatky GoPay ani Zásilkovny nejsou odečtené.'],
+    ['Vystaveno',new Date().toLocaleString('cs-CZ')+' · '+shop]];
+  const ws0={};sum.forEach((r,i)=>r.forEach((v,c)=>ws0[XLSX.utils.encode_cell({r:i,c})]=cell(v,c===0?CB:C)));
+  ws0['!ref']=XLSX.utils.encode_range({s:{r:0,c:0},e:{r:sum.length-1,c:1}});ws0['!cols']=[{wch:30},{wch:80}];
+  XLSX.utils.book_append_sheet(wb,ws0,'Souhrn');
+  XLSX.utils.book_append_sheet(wb,sheet(['Datum přijetí','Objednávka','Faktura','Zákazník','Firma','Platba','Zboží','Sleva','Doprava','Dobírka','Spropitné','Celkem','Odkud datum'],
+    D.income.map(r=>[dt(r.at),r.id,r.inv||'chybí',r.name,r.firm,r.pay,r.goods,r.disc?-r.disc:0,r.ship,r.cod,r.tip,r.total,r.src]),[13,16,14,24,26,16,12,11,11,10,11,13,26],
+    ['Celkem','','','','','','SUM','SUM','SUM','SUM','SUM','SUM','']),'Příjmy');
+  XLSX.utils.book_append_sheet(wb,sheet(['Objednávka','Datum objednávky','Zákazník','Platba','Stav','Částka'],D.receiv.map(r=>[r.id,dt(r.at),r.name,r.pay,r.st,r.total]),[16,16,24,16,16,13],['Celkem','','','','','SUM']),'Nezaplacené');
+  XLSX.utils.book_append_sheet(wb,sheet(['Datum','Objednávka','Faktura','Zákazník','Vráceno','Poznámka'],D.refunds.map(r=>[dt(r.at),r.id,r.inv,r.name,r.amount,r.known?'':'datum vrácení neevidováno – použito datum platby']),[13,16,14,24,13,40],['Celkem','','','','SUM','']),'Vratky');
+  XLSX.utils.book_append_sheet(wb,sheet(['Zrušeno','Objednávka','Zákazník','Platba','Částka','Poznámka'],D.cancelled.map(r=>[dt(r.at),r.id,r.name,r.pay,r.total,r.wasPaid?'byla zaplacena – ověř vrácení peněz':'nezaplaceno, do příjmů se nepočítá']),[13,16,24,16,13,38]),'Zrušené');
+  XLSX.utils.book_append_sheet(wb,sheet(['Objednávka','Zákazník','Částka','Co chybí'],D.missing.map(o=>[o.id,[o.customer&&o.customer.firstName,o.customer&&o.customer.lastName].filter(Boolean).join(' '),Number(o.total)||0,'faktura (vystav v adminu → Faktury)']),[16,24,13,38]),'Kontrola');
+  XLSX.writeFile(wb,`hopi-podklady-ucetni-${ym}.xlsx`);
+  if(btn){btn.disabled=false;btn.textContent='Stáhnout Excel'}
+  showToast('✅ Podklady za '+D.M.label+' stažené');
+};
 window.exportFinanceCSV=function(){
   const orders=getOrders().filter(o=>o.status!=='cancelled');
   let csv='ID,Datum,Zakaznik,Obrat,Naklady,Zisk,Marze\n';
@@ -17464,115 +17767,70 @@ function setNotifSettings(n){
 
 
 window.addPromo=function(existingCode){
-  // Modal overlay
   let overlay=document.getElementById('promoModal');
   if(overlay)overlay.remove();
-  const existing=existingCode?getPromos().find(p=>p.code===existingCode):null;
-  const promoProducts=getProducts();
-
+  const ex=existingCode?getPromos().find(p=>p.code===existingCode):null;
+  const prods=getProducts(),E=escapeHtml,isF=ex&&ex.type==='fixed';
+  const exSet=new Set((ex&&ex.excludedProducts)||[]);
   overlay=document.createElement('div');
   overlay.id='promoModal';
-  overlay.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:10000;display:flex;align-items:center;justify-content:center;padding:20px';
+  overlay.className='modal-backdrop aw-bg show';
   overlay.innerHTML=`
-    <div style="background:#fff;max-width:500px;width:100%;max-height:90vh;overflow-y:auto;border-radius:2px">
-      <div style="padding:22px 24px;border-bottom:1px solid #eee;display:flex;justify-content:space-between;align-items:center">
-        <h3 style="font-family:'Archivo Black',sans-serif;font-size:18px;text-transform:uppercase">🎟️ ${existing?'Upravit kód':'Nový slevový kód'}</h3>
-        <button onclick="document.getElementById('promoModal').remove()" style="background:none;border:none;font-size:28px;cursor:pointer;color:#666;line-height:1">×</button>
-      </div>
-      <div style="padding:24px">
-        <div style="margin-bottom:18px">
-          <label style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;color:#666;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;font-weight:700">Kód (automaticky velká písmena)</label>
-          <input type="text" id="promoCode" value="${existing?escapeHtml(existing.code):''}" placeholder="napr. LETO2026" style="width:100%;padding:12px 14px;border:2px solid #ddd;font-family:'JetBrains Mono',monospace;font-size:16px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--green)" ${existing?'readonly':''} maxlength="20">
-          <div style="font-size:11px;color:#999;margin-top:4px">Použij krátký a zapamatovatelný kód. Bez mezer, jen písmena a čísla.</div>
-        </div>
-
-        <div style="margin-bottom:18px">
-          <label style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;color:#666;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;font-weight:700">Typ slevy</label>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
-            <label style="padding:14px;border:2px solid #ddd;cursor:pointer;display:flex;align-items:center;gap:10px;transition:all .2s" id="typeP">
-              <input type="radio" name="promoType" value="percent" ${!existing||existing.type==='percent'?'checked':''} onchange="updatePromoType()" style="accent-color:var(--green)">
-              <div>
-                <strong style="display:block">Procenta</strong>
-                <span style="font-size:11px;color:#999">např. 10% sleva</span>
-              </div>
-            </label>
-            <label style="padding:14px;border:2px solid #ddd;cursor:pointer;display:flex;align-items:center;gap:10px;transition:all .2s" id="typeF">
-              <input type="radio" name="promoType" value="fixed" ${existing&&existing.type==='fixed'?'checked':''} onchange="updatePromoType()" style="accent-color:var(--green)">
-              <div>
-                <strong style="display:block">Pevná Kč</strong>
-                <span style="font-size:11px;color:#999">např. 200 Kč dolů</span>
-              </div>
-            </label>
+    <div class="aw" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
+      <div class="aw-h"><button type="button" class="aw-lnk" onclick="hvAwCloseId('promoModal')">Zrušit</button><h3 id="promoTitle">${ex?'Upravit kód':'Nový slevový kód'}</h3><button type="button" class="aw-lnk b" onclick="savePromoFromModal('${ex?E(ex.code):''}')">${ex?'Uložit':'Vytvořit'}</button></div>
+      <div class="aw-b">
+        <div class="aw-code" aria-live="polite"><small>KÓD</small><b id="promoPrevCode">${ex?E(ex.code):'KÓD'}</b><span id="promoPrevText"></span></div>
+        <div class="aw-sec"><small>Kód</small><div class="aw-grp">
+          <label class="aw-row"><span>Kód</span><input type="text" id="promoCode" value="${ex?E(ex.code):''}" placeholder="např. LETO2026" autocomplete="off" autocapitalize="characters" spellcheck="false" ${ex?'readonly':''} oninput="this.value=this.value.toUpperCase().replace(/[^A-Z0-9]/g,'');hvPromoPreview()" style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace!important;font-weight:700;letter-spacing:.05em"></label>
+        </div><div class="aw-foot">${ex?'Kód už nejde přejmenovat – vytvoř nový.':'Krátký a zapamatovatelný, jen písmena a čísla (aspoň 3 znaky).'}</div></div>
+        <div class="aw-sec"><small>Sleva</small><div class="aw-grp">
+          <div class="aw-seg" role="radiogroup" aria-label="Typ slevy">
+            <label style="display:none"><input type="radio" name="promoType" value="percent" ${!isF?'checked':''}></label><label style="display:none"><input type="radio" name="promoType" value="fixed" ${isF?'checked':''}></label>
+            <button type="button" id="typeP" role="radio" onclick="hvPromoType('percent')">Procenta</button>
+            <button type="button" id="typeF" role="radio" onclick="hvPromoType('fixed')">Pevná částka v Kč</button>
           </div>
-        </div>
-
-        <div style="margin-bottom:18px">
-          <label style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;color:#666;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;font-weight:700">Hodnota slevy <span id="promoValueUnit">(%)</span></label>
-          <input type="number" id="promoValue" value="${existing?existing.value:''}" placeholder="10" min="1" max="99" style="width:100%;padding:12px 14px;border:2px solid #ddd;font-size:16px;font-weight:700">
-          <div style="font-size:11px;color:#999;margin-top:4px" id="promoValueHint">Kolik procent slevy chceš dát? (1-99)</div>
-        </div>
-
-        <div style="margin-bottom:18px">
-          <label style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;color:#666;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;font-weight:700">Minimální objednávka (volitelné)</label>
-          <input type="number" id="promoMin" value="${existing?existing.minAmount||'':''}" placeholder="0 = bez limitu" min="0" style="width:100%;padding:12px 14px;border:2px solid #ddd;font-size:16px">
-          <div style="font-size:11px;color:#999;margin-top:4px">Kolik Kč musí být v košíku aby se dal kód použít. 0 = použitelný vždy.</div>
-        </div>
-
-        <div style="margin-bottom:18px">
-          <label style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;color:#666;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;font-weight:700">Max. použití (volitelné)</label>
-          <input type="number" id="promoMaxUses" value="${existing&&existing.maxUses?existing.maxUses:''}" placeholder="prázdné = neomezeno" min="1" style="width:100%;padding:12px 14px;border:2px solid #ddd;font-size:16px">
-          <div style="font-size:11px;color:#999;margin-top:4px">Kolikrát lze kód maximálně použít. Pro jednorázové kódy zadej 1.</div>
-        </div>
-
-        <div style="margin-bottom:18px">
-          <label style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;color:#666;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;font-weight:700">Vyloučené produkty (volitelné)</label>
-          <div style="max-height:180px;overflow-y:auto;border:2px solid #ddd;padding:10px 14px">
-            ${promoProducts.length===0?'<div style="font-size:13px;color:#999">Zatím žádné produkty</div>':promoProducts.map(pr=>`
-              <label style="display:flex;align-items:center;gap:8px;padding:6px 0;font-size:14px;cursor:pointer">
-                <input type="checkbox" class="promoExcludeProduct" value="${pr.id}" ${existing&&existing.excludedProducts&&existing.excludedProducts.includes(pr.id)?'checked':''} style="accent-color:var(--red)">
-                <span>${escapeHtml(pr.name)}</span>
-              </label>
-            `).join('')}
-          </div>
-          <div style="font-size:11px;color:#999;margin-top:4px">Zaškrtnuté produkty NEBUDOU touto slevou zvýhodněny (např. produkty s nízkou marží).</div>
-        </div>
-
-        <div style="display:flex;gap:10px;margin-top:24px">
-          <button onclick="document.getElementById('promoModal').remove()" class="abtn" style="flex:1">Zrušit</button>
-          <button onclick="savePromoFromModal('${existing?existing.code:''}')" class="abtn abtn-primary" style="flex:2">💾 ${existing?'Uložit změny':'Vytvořit kód'}</button>
-        </div>
+          <label class="aw-row"><span>Hodnota</span><input type="number" id="promoValue" value="${ex?ex.value:''}" placeholder="10" min="1" inputmode="numeric" oninput="hvPromoPreview()"><em id="promoValueUnit">%</em></label>
+          <label class="aw-row"><span>Min. objednávka</span><input type="number" id="promoMin" value="${ex&&ex.minAmount?ex.minAmount:''}" placeholder="bez limitu" min="0" inputmode="numeric" oninput="hvPromoPreview()"><em>Kč</em></label>
+        </div><div class="aw-foot" id="promoValueHint"></div></div>
+        <div class="aw-sec"><small>Omezení</small><div class="aw-grp">
+          <label class="aw-row"><span>Max. použití</span><input type="number" id="promoMaxUses" value="${ex&&ex.maxUses?ex.maxUses:''}" placeholder="neomezeně" min="1" inputmode="numeric"><em>×</em></label>
+        </div><div class="aw-foot">Pro jednorázový kód zadej 1.</div></div>
+        <div class="aw-sec"><small>Neplatí na produkty <span id="promoExCount"></span></small><div class="aw-grp" style="max-height:240px;overflow-y:auto">
+          ${prods.length===0?'<div class="aw-row" style="color:#8e8e93">Zatím žádné produkty</div>':prods.map(pr=>`
+            <label class="aw-check"><input type="checkbox" class="promoExcludeProduct" value="${pr.id}" ${exSet.has(pr.id)?'checked':''} onchange="hvPromoPreview()">${(pr.images&&pr.images[0])||pr.photo?`<img src="${E((pr.images&&pr.images[0])||pr.photo)}" alt="">`:''}<span>${E(pr.name)}</span></label>`).join('')}
+        </div><div class="aw-foot">Zaškrtnuté produkty se slevou nezlevní (třeba zboží s nízkou marží).</div></div>
       </div>
-    </div>
-  `;
+    </div>`;
   document.body.appendChild(overlay);
-  overlay.onclick=e=>{if(e.target===overlay)overlay.remove()};
+  overlay.onclick=e=>{if(e.target===overlay)hvAwCloseId('promoModal')};
+  hvAwDrag(overlay,inst=>{const m=document.getElementById('promoModal');if(m){m.id='promoModal-out';hvAwClose(m,null,{remove:true,instant:inst===true})}});
   updatePromoType();
-  setTimeout(()=>document.getElementById('promoCode')?.focus(),100);
+  setTimeout(()=>{const i=document.getElementById(ex?'promoValue':'promoCode');if(i)i.focus()},100);
 }
-
+window.hvPromoType=function(t){const r=document.querySelector(`input[name="promoType"][value="${t}"]`);if(r)r.checked=true;updatePromoType()};
+window.hvPromoPreview=function(){
+  const code=(document.getElementById('promoCode')||{}).value||'';
+  const t=(document.querySelector('input[name="promoType"]:checked')||{}).value||'percent';
+  const v=Number((document.getElementById('promoValue')||{}).value)||0,min=Number((document.getElementById('promoMin')||{}).value)||0;
+  const nEx=document.querySelectorAll('.promoExcludeProduct:checked').length;
+  const pc=document.getElementById('promoPrevCode'),pt=document.getElementById('promoPrevText'),ec=document.getElementById('promoExCount');
+  if(pc)pc.textContent=code||'KÓD';
+  if(ec)ec.textContent=nEx?'· '+nEx:'';
+  if(pt)pt.textContent=v>0?('−'+(t==='percent'?v+' %':formatPrice(v)+' Kč')+(nEx?' na košík kromě '+nEx+' '+(nEx===1?'produktu':'produktů'):' na celý košík')+(min>0?' · nad '+formatPrice(min)+' Kč':'')):'Zadej hodnotu slevy';
+};
 window.updatePromoType=function(){
   const type=document.querySelector('input[name="promoType"]:checked')?.value||'percent';
-  const unit=document.getElementById('promoValueUnit');
-  const hint=document.getElementById('promoValueHint');
-  const input=document.getElementById('promoValue');
-  const tP=document.getElementById('typeP');
-  const tF=document.getElementById('typeF');
+  const unit=document.getElementById('promoValueUnit'),hint=document.getElementById('promoValueHint'),input=document.getElementById('promoValue');
+  const tP=document.getElementById('typeP'),tF=document.getElementById('typeF');
   if(!unit)return;
-  if(type==='percent'){
-    unit.textContent='(%)';
-    hint.textContent='Kolik procent slevy chceš dát? (1-99)';
-    input.max=99;
-    input.placeholder='10';
-    tP.style.borderColor='var(--green)';tP.style.background='rgba(0,138,63,0.05)';
-    tF.style.borderColor='#ddd';tF.style.background='#fff';
-  }else{
-    unit.textContent='(Kč)';
-    hint.textContent='Kolik Kč slevy chceš dát?';
-    input.removeAttribute('max');
-    input.placeholder='200';
-    tF.style.borderColor='var(--green)';tF.style.background='rgba(0,138,63,0.05)';
-    tP.style.borderColor='#ddd';tP.style.background='#fff';
-  }
+  const p=type==='percent';
+  unit.textContent=p?'%':'Kč';
+  hint.textContent=p?'Kolik procent slevy (1–99).':'Kolik Kč se odečte z objednávky.';
+  if(p)input.max=99;else input.removeAttribute('max');
+  input.placeholder=p?'10':'200';
+  tP.classList.toggle('on',p);tF.classList.toggle('on',!p);
+  tP.setAttribute('aria-checked',p);tF.setAttribute('aria-checked',!p);
+  hvPromoPreview();
 }
 
 window.savePromoFromModal=function(existingCode){
@@ -17604,7 +17862,7 @@ window.savePromoFromModal=function(existingCode){
     });
   }
   setPromos(promos);
-  document.getElementById('promoModal')?.remove();
+  hvAwCloseId('promoModal');
   showToast('✅ Kód '+code+' '+(existingCode?'upraven':'vytvořen'));
   viewAdmin();
 }
@@ -17643,39 +17901,38 @@ let _modalSizesTimer=null;
 function renderModalSizeInputs(sizes){
   const inner=document.getElementById('mStockSizesInner');
   if(!inner)return;
-  inner.innerHTML=sizes.map(sz=>`
-    <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
-      <span style="font-family:'JetBrains Mono',monospace;font-size:12px;min-width:48px;text-transform:uppercase">${escapeHtml(sz)}</span>
-      <input type="number" min="0" placeholder="0"
-        value="${_modalSizeStocks[sz]!==undefined?_modalSizeStocks[sz]:0}"
-        oninput="_modalSizeStocks['${escapeHtml(sz).replace(/'/g,"\\'")}'] = Math.max(0,parseInt(this.value)||0)"
-        style="width:100px;padding:8px 10px;background:#0a0a0a;border:1px solid var(--border);color:#fff;font-family:'Archivo',sans-serif;font-size:14px">
-      <span style="font-size:12px;color:var(--muted)">ks</span>
-      ${(_modalSizeStocks[sz]||0)===0?'<span style="font-size:10px;color:var(--red)">0 = vyprodáno</span>':''}
-    </div>`).join('');
+  inner.innerHTML=sizes.map((sz,i)=>{const v=Number(_modalSizeStocks[sz])||0;return `
+    <div class="aw-szc${v===0?' out':''}" data-sz="${i}">
+      <b>${escapeHtml(sz)}</b>
+      <div class="aw-st"><button type="button" aria-label="Ubrat ${escapeHtml(sz)}" onclick="hvPmSz(${i},-1)">−</button>
+      <input type="number" min="0" inputmode="numeric" value="${v}" aria-label="Skladem ${escapeHtml(sz)}" oninput="hvPmSzSet(${i},this.value)">
+      <button type="button" aria-label="Přidat ${escapeHtml(sz)}" onclick="hvPmSz(${i},1)">+</button></div>
+    </div>`}).join('');
+  hvPmMargin();
 }
-
+function hvPmSizes(){return (document.getElementById('mSizes').value||'').split('/').map(s=>s.trim()).filter(Boolean)}
+window.hvPmSzSet=function(i,val){const sz=hvPmSizes()[i];if(sz===undefined)return;_modalSizeStocks[sz]=Math.max(0,parseInt(val)||0);const c=document.querySelector(`.aw-szc[data-sz="${i}"]`);if(c)c.classList.toggle('out',_modalSizeStocks[sz]===0);hvPmMargin()};
+window.hvPmSz=function(i,d){const sz=hvPmSizes()[i];if(sz===undefined)return;const v=Math.max(0,(Number(_modalSizeStocks[sz])||0)+d);_modalSizeStocks[sz]=v;const c=document.querySelector(`.aw-szc[data-sz="${i}"]`);if(c){const inp=c.querySelector('input');inp.value=v;c.classList.toggle('out',v===0);inp.classList.remove('tick');void inp.offsetWidth;inp.classList.add('tick')}hvPmMargin()};
+// Živá marže + hodnota skladu
+window.hvPmMargin=function(){
+  const box=document.getElementById('mMargin');if(!box)return;
+  const n=id=>parseFloat((document.getElementById(id)||{}).value)||0;
+  const price=n('mPrice'),cost=n('mProductCost')+n('mPackagingCost');
+  const sizes=hvPmSizes();
+  const qty=sizes.length>1?sizes.reduce((a,sz)=>a+(Number(_modalSizeStocks[sz])||0),0):((document.getElementById('mStock')||{}).value===''?null:n('mStock'));
+  const t=document.getElementById('mStockTitle');if(t)t.textContent='Sklad'+(qty!=null?' · '+qty+' ks':'');
+  if(!price){box.innerHTML='<div class="aw-m-empty">Zadej cenu a náklady – marže se spočítá sama.</div>';return}
+  const m=price-cost,pct=Math.round(m/price*100);
+  const prev=[...box.querySelectorAll('b')].map(x=>x.textContent);
+  box.innerHTML=`<div class="${m>0?'g':'r'}"><b>${formatPrice(Math.round(m))} Kč</b><small>marže na kus</small></div><div><b>${pct} %</b><small>z ceny</small></div>${qty!=null?`<div><b>${formatPrice(Math.round(qty*cost))} Kč</b><small>hodnota skladu</small></div>`:''}`;
+  if(prev.length)box.querySelectorAll('b').forEach((x,i)=>{if(prev[i]!==x.textContent)x.classList.add('tick')});
+};
 // Přepne zobrazení mStock ↔ mStockSizes podle počtu velikostí
 function syncModalStockUI(sizes){
-  const mStockEl=document.getElementById('mStock');
-  const mStockSizesEl=document.getElementById('mStockSizes');
-  if(!mStockEl||!mStockSizesEl)return;
-  if(sizes.length>1){
-    // Multi-size: skrýt jednopolíčkový stock, zobrazit per-size tabulku
-    mStockEl.closest('label') && (mStockEl.previousElementSibling||mStockEl.parentElement);
-    // Skrýt label + input mStock
-    mStockEl.style.display='none';
-    const prevLabel=mStockEl.previousElementSibling;
-    if(prevLabel&&prevLabel.tagName==='LABEL')prevLabel.style.display='none';
-    mStockSizesEl.style.display='';
-    renderModalSizeInputs(sizes);
-  } else {
-    // Single-size: zobrazit mStock, skrýt per-size tabulku
-    mStockEl.style.display='';
-    const prevLabel=mStockEl.previousElementSibling;
-    if(prevLabel&&prevLabel.tagName==='LABEL')prevLabel.style.display='';
-    mStockSizesEl.style.display='none';
-  }
+  const row=document.getElementById('mStockRow'),box=document.getElementById('mStockSizes');
+  if(!row||!box)return;
+  if(sizes.length>1){row.style.display='none';box.style.display='';renderModalSizeInputs(sizes)}
+  else{row.style.display='';box.style.display='none';hvPmMargin()}
 }
 
 // Handler pro oninput na poli mSizes — s debounce 400ms a confirm dialogem
@@ -17735,10 +17992,7 @@ window.openProductModal=function(id=null){
   ['mId','mName','mPrice','mSizes','mBadge','mStock','mProductCost','mPackagingCost'].forEach(f=>{const el=document.getElementById(f);if(el)el.value=''});
   const mDescEl=document.getElementById('mDesc');if(mDescEl)mDescEl.value='';
   // Resetovat viditelnost stock polí
-  const mStockEl=document.getElementById('mStock');
-  if(mStockEl){mStockEl.style.display='';const pl=mStockEl.previousElementSibling;if(pl&&pl.tagName==='LABEL')pl.style.display='';}
-  const mStockSizesEl=document.getElementById('mStockSizes');
-  if(mStockSizesEl)mStockSizesEl.style.display='none';
+  syncModalStockUI([]);
   document.getElementById('mCat').value='trika';
   document.getElementById('mMock').value='tee';
   document.getElementById('mDelete').style.display='none';
@@ -17779,9 +18033,68 @@ window.openProductModal=function(id=null){
       document.getElementById('modalTitle').innerText='Upravit produkt';
     }
   }
-  document.getElementById('productModal').classList.add('show');
+  hvPmMargin();
+  const pmEl=document.getElementById('productModal');hvAwCancelOut(pmEl);hvAwDrag(pmEl,closeModal);
+  pmEl.classList.add('show');
+  const b=document.querySelector('#productModal .aw-b');if(b)b.scrollTop=0;
 }
-window.closeModal=function(){document.getElementById('productModal').classList.remove('show')}
+// ===== Pohyb admin oken: zavírání stejnou cestou, stažení prstem (pružina), živá čísla =====
+function hvSpring({from,to,velocity=0,response=.35,damping=1,onUpdate,onDone}){
+  const w=2*Math.PI/response,z=Math.min(damping,1),d0=from-to,wd=w*Math.sqrt(Math.max(1-z*z,0));
+  const at=t=>z>=1?Math.exp(-w*t)*(d0+(velocity+w*d0)*t):Math.exp(-z*w*t)*(d0*Math.cos(wd*t)+((velocity+z*w*d0)/wd)*Math.sin(wd*t));
+  const start=performance.now();let id,x=from,v=velocity;
+  const step=now=>{const t=Math.max(0,(now-start)/1000),d=at(t);v=(at(t+.001)-d)/.001;x=to+d;onUpdate(x);
+    if(Math.abs(d)<.5&&Math.abs(v)<2){onUpdate(to);onDone&&onDone();return}id=requestAnimationFrame(step)};
+  id=requestAnimationFrame(step);
+  return{stop(){cancelAnimationFrame(id);return{x,v}}};
+}
+const hvProject=(v,r=.998)=>(v/1000)*r/(1-r);
+const hvRubber=(o,dim,c=.55)=>(o*dim*c)/(dim+c*Math.abs(o));
+const hvReduce=()=>window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Zavře okno: stav (show/ID) se změní hned, vzhled dojede animací
+window.hvAwClose=function(bg,after,opt){
+  if(!bg)return;opt=opt||{};
+  after&&after();
+  const aw=bg.querySelector('.aw');
+  const fin=()=>{clearTimeout(bg._awT);bg.classList.remove('aw-out');if(aw)aw.style.transform='';bg.style.removeProperty('--p');if(opt.remove)bg.remove()};
+  if(opt.instant){fin();return}
+  bg.classList.add('aw-out');clearTimeout(bg._awT);bg._awT=setTimeout(fin,hvReduce()?170:270);
+};
+window.hvAwCloseId=function(id){const el=document.getElementById(id);if(!el)return;el.id=id+'-out';hvAwClose(el,null,{remove:true})};
+window.hvAwCancelOut=function(bg){if(!bg)return;clearTimeout(bg._awT);bg.classList.remove('aw-out');const aw=bg.querySelector('.aw');if(aw)aw.style.transform='';bg.style.removeProperty('--p')};
+// Na telefonu jde okno chytit za úchyt nebo hlavičku a stáhnout dolů
+window.hvAwDrag=function(bg,close){
+  const aw=bg&&bg.querySelector('.aw');if(!aw||aw.dataset.drag)return;aw.dataset.drag='1';
+  aw.insertAdjacentHTML('afterbegin','<div class="aw-grab" aria-hidden="true"><i></i></div>');
+  let st=null,anim=null;
+  const set=y=>{aw.style.transform=y?`translate3d(0,${y}px,0)`:'';const H=aw.offsetHeight||1;bg.style.setProperty('--p',Math.max(0,Math.min(1,1-y/H)).toFixed(3))};
+  aw.addEventListener('pointerdown',e=>{
+    if(!matchMedia('(max-width:640px)').matches||hvReduce())return;
+    if(!e.target.closest('.aw-grab,.aw-h')||e.target.closest('button,input,select,textarea,a'))return;
+    const cur=anim?anim.stop().x:0;anim=null;
+    if(e.cancelable)e.preventDefault();
+    st={id:e.pointerId,y0:e.clientY,base:cur,y:cur,h:[{t:e.timeStamp,y:cur}],moved:false};
+    try{aw.setPointerCapture(e.pointerId)}catch(_){}
+  });
+  aw.addEventListener('pointermove',e=>{
+    if(!st||e.pointerId!==st.id)return;
+    const dy=e.clientY-st.y0;if(!st.moved&&Math.abs(dy)<8)return;st.moved=true;
+    let y=st.base+dy;if(y<0)y=-hvRubber(-y,aw.offsetHeight);
+    st.y=y;set(y);st.h.push({t:e.timeStamp,y});if(st.h.length>6)st.h.shift();
+  });
+  const up=e=>{
+    if(!st||e.pointerId!==st.id)return;const s=st;st=null;if(!s.moved){if(s.base)set(0);return}
+    const b=s.h[s.h.length-1],a=s.h.find(p=>b.t-p.t<=100)||b,dt=Math.max(16,b.t-a.t);
+    let v=e.type==='pointercancel'||e.timeStamp-b.t>120?0:(b.y-a.y)/dt*1000;v=Math.max(-4000,Math.min(4000,v));
+    const H=aw.offsetHeight,goOut=e.type!=='pointercancel'&&s.y+hvProject(v)>H*.45&&v>-200;
+    anim=hvSpring({from:s.y,to:goOut?H+24:0,velocity:v,response:goOut?.3:.32,damping:goOut?1:(Math.abs(v)>300?.8:1),onUpdate:set,
+      onDone:()=>{anim=null;if(goOut)close(true)}});
+  };
+  aw.addEventListener('pointerup',up);aw.addEventListener('pointercancel',up);
+};
+window.closeModal=function(instant){const pm=document.getElementById('productModal');if(!pm||!pm.classList.contains('show'))return;hvAwClose(pm,()=>pm.classList.remove('show'),{instant:instant===true})}
+// Esc zavře okna adminu (produkt, slevový kód, náhled e-mailu)
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(document.getElementById('emailPreviewModal')){hvAwCloseId('emailPreviewModal');return}if(document.getElementById('promoModal')){hvAwCloseId('promoModal');return}const pm=document.getElementById('productModal');if(pm&&pm.classList.contains('show'))closeModal()});
 
 // --- Galerie fotek produktu (admin modal) ---
 function renderModalGallery(){
@@ -17789,9 +18102,9 @@ function renderModalGallery(){
   if(!grid)return;
   let html='';
   modalImages.forEach((url,i)=>{
-    html+=`<div class="mgallery-item"><img src="${url}" alt=""><button class="mgallery-item-del" onclick="removeModalImage(${i})" title="Smazat">×</button></div>`;
+    html+=`<div class="mgallery-item"><img src="${url}" alt="">${i===0?'<span class="aw-main">Hlavní</span>':''}<button type="button" class="mgallery-item-del" onclick="removeModalImage(${i})" title="Smazat fotku" aria-label="Smazat fotku">×</button></div>`;
   });
-  html+=`<div class="mgallery-add" onclick="document.getElementById('mPhoto').click()"><span class="mgallery-add-icon">+</span><span>Přidat</span></div>`;
+  html+=`<button type="button" class="mgallery-add" onclick="document.getElementById('mPhoto').click()"><span class="mgallery-add-icon">+</span><span>${modalImages.length?'Přidat':'Přidat fotky'}</span></button>`;
   grid.innerHTML=html;
 }
 
@@ -17859,7 +18172,7 @@ window.saveFromModal=function(){
   viewAdmin();
 }
 window.deleteFromModal=function(){
-  if(!editingId||!confirm('Smazat?'))return;
+  if(!editingId||!confirm('Opravdu smazat produkt „'+(document.getElementById('mName').value||'')+'“? Nejde to vrátit.'))return;
   const delId = editingId;
   setProductsLS(getProducts().filter(p=>p.id!==delId));
   if(_supabaseReady) deleteProductFromSupabase(delId);
