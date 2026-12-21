@@ -11,18 +11,18 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!--seo-->
-<title>HOPI VIRTUAL merch – trička, kšiltovky a doplňky | e-shop</title>
-<meta name="description" content="Oficiální merch HOPI VIRTUAL – trička, kšiltovky a doplňky virtuální kamionové firmy z ETS2. Prémiové materiály a rychlé doručení po ČR a SR.">
+<title>HOPI VIRTUAL – oficiální e-shop | trička a kšiltovky z ETS2</title>
+<meta name="description" content="Oficiální e-shop virtuální kamionové firmy HOPI VIRTUAL z Euro Truck Simulatoru 2. Trička, kšiltovky a doplňky s logem HOPI, rychlé doručení po ČR i SR.">
 <link rel="canonical" href="https://eshophopivirtual.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HOPI VIRTUAL">
 <meta property="og:locale" content="cs_CZ">
-<meta property="og:title" content="HOPI VIRTUAL merch – trička, kšiltovky a doplňky | e-shop">
-<meta property="og:description" content="Oficiální merch HOPI VIRTUAL – trička, kšiltovky a doplňky virtuální kamionové firmy z ETS2. Prémiové materiály a rychlé doručení po ČR a SR.">
+<meta property="og:title" content="HOPI VIRTUAL – oficiální e-shop | trička a kšiltovky z ETS2">
+<meta property="og:description" content="Oficiální e-shop virtuální kamionové firmy HOPI VIRTUAL z Euro Truck Simulatoru 2. Trička, kšiltovky a doplňky s logem HOPI, rychlé doručení po ČR i SR.">
 <meta property="og:url" content="https://eshophopivirtual.com/">
 <meta property="og:image" content="https://eshophopivirtual.com/logo-hero.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json" id="hvLdSite">{"@context":"https://schema.org","@graph":[{"@type":["Organization","OnlineStore"],"@id":"https://eshophopivirtual.com/#org","name":"HOPI VIRTUAL","url":"https://eshophopivirtual.com/","logo":"https://eshophopivirtual.com/logo-hero.png","image":"https://eshophopivirtual.com/logo-hero.png","description":"HOPI VIRTUAL je česká virtuální kamionová firma (VTC) v Euro Truck Simulator 2. Jezdíme společné konvoje, pořádáme eventy a nabíráme nové řidiče. V oficiálním e-shopu prodáváme merch firmy: trička, kšiltovky, samolepky a další doplňky – pro řidiče, fanoušky i jako dárek pro hráče ETS2.","email":"eshophopivirtual@gmail.com","areaServed":["CZ","SK"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"eshophopivirtual@gmail.com","availableLanguage":["cs","sk"]}},{"@type":"WebSite","@id":"https://eshophopivirtual.com/#web","name":"HOPI VIRTUAL","url":"https://eshophopivirtual.com/","inLanguage":"cs","publisher":{"@id":"https://eshophopivirtual.com/#org"}}]}</script>
+<script type="application/ld+json" id="hvLdSite">{"@context":"https://schema.org","@graph":[{"@type":["Organization","OnlineStore"],"@id":"https://eshophopivirtual.com/#org","name":"HOPI VIRTUAL","url":"https://eshophopivirtual.com/","logo":"https://eshophopivirtual.com/logo-hero.png","image":"https://eshophopivirtual.com/logo-hero.png","description":"HOPI VIRTUAL je česká virtuální kamionová firma (VTC) v Euro Truck Simulator 2. Jezdíme společné konvoje, pořádáme eventy a nabíráme nové řidiče. V oficiálním e-shopu prodáváme merch firmy: trička, kšiltovky, samolepky a další doplňky – pro řidiče, fanoušky i jako dárek pro hráče ETS2.","email":"eshophopivirtual@gmail.com","areaServed":["CZ","SK"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"eshophopivirtual@gmail.com","availableLanguage":["cs","sk"]}},{"@type":"WebSite","@id":"https://eshophopivirtual.com/#web","name":"HOPI VIRTUAL","alternateName":["HOPI VIRTUAL e-shop","HOPI VIRTUAL merch","eshophopivirtual.com"],"url":"https://eshophopivirtual.com/","inLanguage":"cs","publisher":{"@id":"https://eshophopivirtual.com/#org"}}]}</script>
 <!--/seo-->
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -4082,7 +4082,7 @@ const HV_FAQ=[{"q": "Co je HOPI VIRTUAL?", "a": "HOPI VIRTUAL je česká virtuá
 const HV_SEO_INDEX=['home','product','info','spoluprace/ridic','spoluprace/firma','odstoupeni'];
 // Titulek produktu do ~60 znaků: značka jen když v názvu chybí (stejně jako productTitle v seo.ts)
 function hvProductTitle(n){if(!/hopi/i.test(n))return n+' | HOPI VIRTUAL merch';return n.length<=42?n+' | oficiální merch':n}
-const HV_SEO_DESC='Oficiální merch HOPI VIRTUAL – trička, kšiltovky a doplňky virtuální kamionové firmy z ETS2. Prémiové materiály a rychlé doručení po ČR a SR.';
+const HV_SEO_DESC='Oficiální e-shop virtuální kamionové firmy HOPI VIRTUAL z Euro Truck Simulatoru 2. Trička, kšiltovky a doplňky s logem HOPI, rychlé doručení po ČR i SR.';
 function hvSeoMeta(sel,attr,name,val){
   let el=document.head.querySelector(sel);
   if(val==null){if(el)el.remove();return}
@@ -4116,7 +4116,7 @@ function hvMerchantLd(price,settings,sc,root){
 }
 function hvSeoApply(path,params){
   const root=location.origin+hvRoot();
-  let title='HOPI VIRTUAL merch – trička, kšiltovky a doplňky | e-shop',desc=HV_SEO_DESC,canon=root,img=root+'logo-hero.png',type='website',ld=null;
+  let title='HOPI VIRTUAL – oficiální e-shop | trička a kšiltovky z ETS2',desc=HV_SEO_DESC,canon=root,img=root+'logo-hero.png',type='website',ld=null;
   if(path==='product'){
     const p=getProduct(params&&params.id);
     if(p){
@@ -9153,7 +9153,7 @@ function hvSpIcon(n,s=22){return `<svg width="${s}" height="${s}" viewBox="0 0 2
 const HV_SP={
   ridic:{
     tag:'Nábor řidičů', h1a:'Jezdi s námi', h1b:'v HOPI VIRTUAL.',
-    lead:'Jsme česko-slovenská virtuální firma v Euro Truck Simulatoru 2. Hledáme řidiče, kteří rádi jezdí v partě, chodí na konvoje a drží se pravidel.',
+    lead:'Jsme česko-slovenská virtuální firma v Euro Truck Simulatoru 2. Hledáme aktivní hráče, kteří rádi jezdí v partě, chodí na konvoje a drží se pravidel.',
     img:'spoluprace-ridic.jpg',
     perks:[['route','Pravidelné konvoje','Firemní jízdy po Evropě. Přidáš se, kdykoli máš čas.'],['chat','Parta na Discordu','CZ/SK komunita, rady pro nováčky a pokec i mimo jízdu.'],['chart','Statistiky v Trucky','Zakázky a najeté kilometry se ti počítají do firemních statistik.'],['shirt','Vlastní merch','Oblečení HOPI VIRTUAL přímo z našeho e-shopu.']],
     title:'Přihláška do firmy', sub:'Zabere to asi tři minuty.', send:'Odeslat přihlášku',
@@ -9432,7 +9432,7 @@ window.hvSpSubmit=async function(){
 function hvSpTeaser(){
   return `<section class="sp-teaser" aria-label="Spolupráce">
     <div class="sp-teaser-in">
-      <a class="sp-tc" href="spoluprace/ridic" onclick="event.preventDefault();go('spoluprace/ridic')"><span><b>Hledáme řidiče do firmy</b><span>Jezdi s námi konvoje v ETS2.</span></span><i class="sp-ta-btn">${hvSpIcon('arrow',24)}</i></a>
+      <a class="sp-tc" href="spoluprace/ridic" onclick="event.preventDefault();go('spoluprace/ridic')"><span><b>Hledáme aktivní hráče do firmy</b><span>Jezdi s námi konvoje v ETS2.</span></span><i class="sp-ta-btn">${hvSpIcon('arrow',24)}</i></a>
       <a class="sp-tc alt" href="spoluprace/firma" onclick="event.preventDefault();go('spoluprace/firma')"><span><b>Máte virtuální firmu?</b><span>Pojeďme spolu – konvoje, propagace, eventy.</span></span><i class="sp-ta-btn">${hvSpIcon('arrow',24)}</i></a>
     </div></section>`;
 }
